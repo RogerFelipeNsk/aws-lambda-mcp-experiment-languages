@@ -1,0 +1,8 @@
+[
+  {"query": "how long does shipping take", "expected_any": ["k-001"]},
+  {"query": "I want my money back for a product I sent back", "expected_any": ["k-005", "k-006"]},
+  {"query": "how to wash a yoga mat", "expected_any": ["k-017"]},
+  {"query": "is a laptop battery covered by warranty", "expected_any": ["k-008", "k-009"]},
+  {"query": "turn food waste into fertilizer", "expected_any": ["k-028"]},
+  {"query": "I forgot my login credentials", "expected_any": ["k-029"]}
+]

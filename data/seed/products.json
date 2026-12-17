@@ -1,0 +1,7511 @@
+[
+  {
+    "id": "p-0001",
+    "name": "Delta Speaker One",
+    "category": "audio",
+    "description": "A noise-cancelling, portable speaker made of recycled plastic, designed for beginners.",
+    "tags": [
+      "noise-cancelling",
+      "portable",
+      "studio"
+    ],
+    "price_cents": 22290,
+    "currency": "BRL",
+    "stock": 24,
+    "rating": 3.8
+  },
+  {
+    "id": "p-0002",
+    "name": "Harbor Headphones X",
+    "category": "audio",
+    "description": "A portable, studio headphones made of oak, designed for rainy days.",
+    "tags": [
+      "portable",
+      "studio"
+    ],
+    "price_cents": 153390,
+    "currency": "BRL",
+    "stock": 115,
+    "rating": 3.3
+  },
+  {
+    "id": "p-0003",
+    "name": "Cedar Speaker X",
+    "category": "audio",
+    "description": "A portable, studio speaker made of steel, designed for professionals.",
+    "tags": [
+      "portable",
+      "studio"
+    ],
+    "price_cents": 125990,
+    "currency": "BRL",
+    "stock": 38,
+    "rating": 3.9
+  },
+  {
+    "id": "p-0004",
+    "name": "Lumen Soundbar Lite",
+    "category": "audio",
+    "description": "A bluetooth, portable soundbar made of steel, designed for long trips.",
+    "tags": [
+      "bluetooth",
+      "portable",
+      "studio"
+    ],
+    "price_cents": 86890,
+    "currency": "BRL",
+    "stock": 0,
+    "rating": 3.7
+  },
+  {
+    "id": "p-0005",
+    "name": "Vertex Headphones One",
+    "category": "audio",
+    "description": "A bluetooth, noise-cancelling headphones made of silicone, designed for professionals.",
+    "tags": [
+      "bluetooth",
+      "noise-cancelling",
+      "studio",
+      "wireless"
+    ],
+    "price_cents": 187890,
+    "currency": "BRL",
+    "stock": 0,
+    "rating": 3.2
+  },
+  {
+    "id": "p-0006",
+    "name": "Juniper Soundbar One",
+    "category": "audio",
+    "description": "A bass, bluetooth soundbar made of aluminum, designed for families.",
+    "tags": [
+      "bass",
+      "bluetooth"
+    ],
+    "price_cents": 161490,
+    "currency": "BRL",
+    "stock": 83,
+    "rating": 3.2
+  },
+  {
+    "id": "p-0007",
+    "name": "Juniper Soundbar Classic",
+    "category": "audio",
+    "description": "A noise-cancelling, wireless soundbar made of nylon, designed for everyday use.",
+    "tags": [
+      "noise-cancelling",
+      "wireless"
+    ],
+    "price_cents": 171890,
+    "currency": "BRL",
+    "stock": 36,
+    "rating": 4.2
+  },
+  {
+    "id": "p-0008",
+    "name": "Orion Microphone Air",
+    "category": "audio",
+    "description": "A portable, studio microphone made of recycled plastic, designed for families.",
+    "tags": [
+      "portable",
+      "studio",
+      "wireless"
+    ],
+    "price_cents": 161390,
+    "currency": "BRL",
+    "stock": 0,
+    "rating": 5.0
+  },
+  {
+    "id": "p-0009",
+    "name": "Vertex Headphones Mini",
+    "category": "audio",
+    "description": "A bluetooth, studio headphones made of nylon, designed for busy mornings.",
+    "tags": [
+      "bluetooth",
+      "studio"
+    ],
+    "price_cents": 47890,
+    "currency": "BRL",
+    "stock": 207,
+    "rating": 4.4
+  },
+  {
+    "id": "p-0010",
+    "name": "Willow Soundbar Lite",
+    "category": "audio",
+    "description": "A bass, bluetooth soundbar made of silicone, designed for everyday use.",
+    "tags": [
+      "bass",
+      "bluetooth"
+    ],
+    "price_cents": 70790,
+    "currency": "BRL",
+    "stock": 156,
+    "rating": 3.5
+  },
+  {
+    "id": "p-0011",
+    "name": "Umber Soundbar One",
+    "category": "audio",
+    "description": "A bluetooth, noise-cancelling soundbar made of aluminum, designed for small apartments.",
+    "tags": [
+      "bluetooth",
+      "noise-cancelling",
+      "portable",
+      "studio"
+    ],
+    "price_cents": 142390,
+    "currency": "BRL",
+    "stock": 46,
+    "rating": 4.2
+  },
+  {
+    "id": "p-0012",
+    "name": "Basalt Headphones Plus",
+    "category": "audio",
+    "description": "A bass, bluetooth headphones made of aluminum, designed for rainy days.",
+    "tags": [
+      "bass",
+      "bluetooth",
+      "studio"
+    ],
+    "price_cents": 145590,
+    "currency": "BRL",
+    "stock": 89,
+    "rating": 3.7
+  },
+  {
+    "id": "p-0013",
+    "name": "Indigo Headphones Mini",
+    "category": "audio",
+    "description": "A noise-cancelling, portable headphones made of recycled plastic, designed for professionals.",
+    "tags": [
+      "noise-cancelling",
+      "portable",
+      "studio",
+      "wireless"
+    ],
+    "price_cents": 35790,
+    "currency": "BRL",
+    "stock": 18,
+    "rating": 4.6
+  },
+  {
+    "id": "p-0014",
+    "name": "Lumen Speaker Air",
+    "category": "audio",
+    "description": "A bass, noise-cancelling speaker made of nylon, designed for beginners.",
+    "tags": [
+      "bass",
+      "noise-cancelling",
+      "wireless"
+    ],
+    "price_cents": 164590,
+    "currency": "BRL",
+    "stock": 50,
+    "rating": 2.6
+  },
+  {
+    "id": "p-0015",
+    "name": "Fjord Speaker Pro",
+    "category": "audio",
+    "description": "A bluetooth, portable speaker made of bamboo, designed for small apartments.",
+    "tags": [
+      "bluetooth",
+      "portable",
+      "studio",
+      "wireless"
+    ],
+    "price_cents": 38190,
+    "currency": "BRL",
+    "stock": 116,
+    "rating": 3.3
+  },
+  {
+    "id": "p-0016",
+    "name": "Orion Speaker Classic",
+    "category": "audio",
+    "description": "A portable, wireless speaker made of recycled plastic, designed for weekend projects.",
+    "tags": [
+      "portable",
+      "wireless"
+    ],
+    "price_cents": 136490,
+    "currency": "BRL",
+    "stock": 57,
+    "rating": 3.3
+  },
+  {
+    "id": "p-0017",
+    "name": "Orion Soundbar X",
+    "category": "audio",
+    "description": "A bass, wireless soundbar made of cotton, designed for families.",
+    "tags": [
+      "bass",
+      "wireless"
+    ],
+    "price_cents": 143490,
+    "currency": "BRL",
+    "stock": 175,
+    "rating": 4.2
+  },
+  {
+    "id": "p-0018",
+    "name": "Basalt Earbuds One",
+    "category": "audio",
+    "description": "A bluetooth, noise-cancelling earbuds made of cotton, designed for families.",
+    "tags": [
+      "bluetooth",
+      "noise-cancelling"
+    ],
+    "price_cents": 67290,
+    "currency": "BRL",
+    "stock": 187,
+    "rating": 3.5
+  },
+  {
+    "id": "p-0019",
+    "name": "Meridian Speaker Max",
+    "category": "audio",
+    "description": "A noise-cancelling, portable speaker made of bamboo, designed for quiet evenings.",
+    "tags": [
+      "noise-cancelling",
+      "portable"
+    ],
+    "price_cents": 117990,
+    "currency": "BRL",
+    "stock": 41,
+    "rating": 3.2
+  },
+  {
+    "id": "p-0020",
+    "name": "Ridge Microphone Lite",
+    "category": "audio",
+    "description": "A bass, portable microphone made of recycled plastic, designed for beginners.",
+    "tags": [
+      "bass",
+      "portable",
+      "studio",
+      "wireless"
+    ],
+    "price_cents": 55690,
+    "currency": "BRL",
+    "stock": 227,
+    "rating": 4.4
+  },
+  {
+    "id": "p-0021",
+    "name": "Pioneer Soundbar Lite",
+    "category": "audio",
+    "description": "A noise-cancelling, studio soundbar made of recycled plastic, designed for busy mornings.",
+    "tags": [
+      "noise-cancelling",
+      "studio"
+    ],
+    "price_cents": 52490,
+    "currency": "BRL",
+    "stock": 171,
+    "rating": 4.7
+  },
+  {
+    "id": "p-0022",
+    "name": "Umber Earbuds Pro",
+    "category": "audio",
+    "description": "A bluetooth, portable earbuds made of steel, designed for beginners.",
+    "tags": [
+      "bluetooth",
+      "portable",
+      "wireless"
+    ],
+    "price_cents": 125490,
+    "currency": "BRL",
+    "stock": 51,
+    "rating": 4.9
+  },
+  {
+    "id": "p-0023",
+    "name": "Pioneer Microphone Lite",
+    "category": "audio",
+    "description": "A noise-cancelling, wireless microphone made of steel, designed for professionals.",
+    "tags": [
+      "noise-cancelling",
+      "wireless"
+    ],
+    "price_cents": 122290,
+    "currency": "BRL",
+    "stock": 92,
+    "rating": 4.0
+  },
+  {
+    "id": "p-0024",
+    "name": "Lumen Headphones Plus",
+    "category": "audio",
+    "description": "A bluetooth, wireless headphones made of silicone, designed for busy mornings.",
+    "tags": [
+      "bluetooth",
+      "wireless"
+    ],
+    "price_cents": 185790,
+    "currency": "BRL",
+    "stock": 82,
+    "rating": 4.9
+  },
+  {
+    "id": "p-0025",
+    "name": "Quartz Earbuds Lite",
+    "category": "audio",
+    "description": "A noise-cancelling, portable earbuds made of aluminum, designed for beginners.",
+    "tags": [
+      "noise-cancelling",
+      "portable",
+      "wireless"
+    ],
+    "price_cents": 124490,
+    "currency": "BRL",
+    "stock": 120,
+    "rating": 3.4
+  },
+  {
+    "id": "p-0026",
+    "name": "Fjord Speaker Plus",
+    "category": "audio",
+    "description": "A bluetooth, noise-cancelling speaker made of oak, designed for weekend projects.",
+    "tags": [
+      "bluetooth",
+      "noise-cancelling",
+      "portable"
+    ],
+    "price_cents": 97090,
+    "currency": "BRL",
+    "stock": 216,
+    "rating": 3.6
+  },
+  {
+    "id": "p-0027",
+    "name": "Vertex Soundbar S2",
+    "category": "audio",
+    "description": "A portable, studio soundbar made of aluminum, designed for busy mornings.",
+    "tags": [
+      "portable",
+      "studio"
+    ],
+    "price_cents": 19790,
+    "currency": "BRL",
+    "stock": 64,
+    "rating": 3.7
+  },
+  {
+    "id": "p-0028",
+    "name": "Quartz Microphone Plus",
+    "category": "audio",
+    "description": "A bass, portable microphone made of cotton, designed for beginners.",
+    "tags": [
+      "bass",
+      "portable",
+      "wireless"
+    ],
+    "price_cents": 18390,
+    "currency": "BRL",
+    "stock": 0,
+    "rating": 3.3
+  },
+  {
+    "id": "p-0029",
+    "name": "Delta Soundbar Mini",
+    "category": "audio",
+    "description": "A bass, noise-cancelling soundbar made of silicone, designed for small apartments.",
+    "tags": [
+      "bass",
+      "noise-cancelling"
+    ],
+    "price_cents": 15090,
+    "currency": "BRL",
+    "stock": 106,
+    "rating": 4.7
+  },
+  {
+    "id": "p-0030",
+    "name": "Basalt Headphones S2",
+    "category": "audio",
+    "description": "A bass, noise-cancelling headphones made of oak, designed for quiet evenings.",
+    "tags": [
+      "bass",
+      "noise-cancelling"
+    ],
+    "price_cents": 114390,
+    "currency": "BRL",
+    "stock": 57,
+    "rating": 4.4
+  },
+  {
+    "id": "p-0031",
+    "name": "Meridian Soundbar One",
+    "category": "audio",
+    "description": "A bass, bluetooth soundbar made of bamboo, designed for everyday use.",
+    "tags": [
+      "bass",
+      "bluetooth",
+      "studio",
+      "wireless"
+    ],
+    "price_cents": 188790,
+    "currency": "BRL",
+    "stock": 8,
+    "rating": 4.9
+  },
+  {
+    "id": "p-0032",
+    "name": "Ember Soundbar Air",
+    "category": "audio",
+    "description": "A noise-cancelling, studio soundbar made of silicone, designed for busy mornings.",
+    "tags": [
+      "noise-cancelling",
+      "studio",
+      "wireless"
+    ],
+    "price_cents": 16390,
+    "currency": "BRL",
+    "stock": 120,
+    "rating": 3.1
+  },
+  {
+    "id": "p-0033",
+    "name": "Basalt Soundbar S2",
+    "category": "audio",
+    "description": "A bluetooth, noise-cancelling soundbar made of oak, designed for weekend projects.",
+    "tags": [
+      "bluetooth",
+      "noise-cancelling",
+      "wireless"
+    ],
+    "price_cents": 107390,
+    "currency": "BRL",
+    "stock": 80,
+    "rating": 3.1
+  },
+  {
+    "id": "p-0034",
+    "name": "Meridian Headphones One",
+    "category": "audio",
+    "description": "A bass, portable headphones made of silicone, designed for weekend projects.",
+    "tags": [
+      "bass",
+      "portable",
+      "studio"
+    ],
+    "price_cents": 185990,
+    "currency": "BRL",
+    "stock": 9,
+    "rating": 4.4
+  },
+  {
+    "id": "p-0035",
+    "name": "Indigo Speaker Air",
+    "category": "audio",
+    "description": "A studio, wireless speaker made of nylon, designed for long trips.",
+    "tags": [
+      "studio",
+      "wireless"
+    ],
+    "price_cents": 116690,
+    "currency": "BRL",
+    "stock": 234,
+    "rating": 2.7
+  },
+  {
+    "id": "p-0036",
+    "name": "Tidal Earbuds Lite",
+    "category": "audio",
+    "description": "A bass, portable earbuds made of nylon, designed for busy mornings.",
+    "tags": [
+      "bass",
+      "portable"
+    ],
+    "price_cents": 147190,
+    "currency": "BRL",
+    "stock": 172,
+    "rating": 2.6
+  },
+  {
+    "id": "p-0037",
+    "name": "Vertex Microphone X",
+    "category": "audio",
+    "description": "A portable, wireless microphone made of cotton, designed for everyday use.",
+    "tags": [
+      "portable",
+      "wireless"
+    ],
+    "price_cents": 145990,
+    "currency": "BRL",
+    "stock": 82,
+    "rating": 2.9
+  },
+  {
+    "id": "p-0038",
+    "name": "Ridge Speaker Plus",
+    "category": "audio",
+    "description": "A bass, noise-cancelling speaker made of bamboo, designed for beginners.",
+    "tags": [
+      "bass",
+      "noise-cancelling",
+      "wireless"
+    ],
+    "price_cents": 66490,
+    "currency": "BRL",
+    "stock": 95,
+    "rating": 4.8
+  },
+  {
+    "id": "p-0039",
+    "name": "Basalt Microphone Mini",
+    "category": "audio",
+    "description": "A bass, noise-cancelling microphone made of silicone, designed for quiet evenings.",
+    "tags": [
+      "bass",
+      "noise-cancelling",
+      "wireless"
+    ],
+    "price_cents": 96890,
+    "currency": "BRL",
+    "stock": 195,
+    "rating": 4.9
+  },
+  {
+    "id": "p-0040",
+    "name": "Vertex Speaker Air",
+    "category": "audio",
+    "description": "A bluetooth, portable speaker made of silicone, designed for weekend projects.",
+    "tags": [
+      "bluetooth",
+      "portable",
+      "studio"
+    ],
+    "price_cents": 45690,
+    "currency": "BRL",
+    "stock": 165,
+    "rating": 5.0
+  },
+  {
+    "id": "p-0041",
+    "name": "Harbor Microphone Pro",
+    "category": "audio",
+    "description": "A bass, noise-cancelling microphone made of aluminum, designed for professionals.",
+    "tags": [
+      "bass",
+      "noise-cancelling",
+      "wireless"
+    ],
+    "price_cents": 107690,
+    "currency": "BRL",
+    "stock": 211,
+    "rating": 4.0
+  },
+  {
+    "id": "p-0042",
+    "name": "Meridian Soundbar Classic",
+    "category": "audio",
+    "description": "A bluetooth, noise-cancelling soundbar made of oak, designed for beginners.",
+    "tags": [
+      "bluetooth",
+      "noise-cancelling"
+    ],
+    "price_cents": 72190,
+    "currency": "BRL",
+    "stock": 19,
+    "rating": 4.6
+  },
+  {
+    "id": "p-0043",
+    "name": "Ember Microphone Classic",
+    "category": "audio",
+    "description": "A bluetooth, noise-cancelling microphone made of cotton, designed for beginners.",
+    "tags": [
+      "bluetooth",
+      "noise-cancelling",
+      "wireless"
+    ],
+    "price_cents": 59090,
+    "currency": "BRL",
+    "stock": 227,
+    "rating": 3.3
+  },
+  {
+    "id": "p-0044",
+    "name": "Fjord Earbuds Max",
+    "category": "audio",
+    "description": "A bass, bluetooth earbuds made of bamboo, designed for professionals.",
+    "tags": [
+      "bass",
+      "bluetooth",
+      "studio",
+      "wireless"
+    ],
+    "price_cents": 55490,
+    "currency": "BRL",
+    "stock": 216,
+    "rating": 3.1
+  },
+  {
+    "id": "p-0045",
+    "name": "Aurora Speaker Max",
+    "category": "audio",
+    "description": "A bluetooth, noise-cancelling speaker made of silicone, designed for families.",
+    "tags": [
+      "bluetooth",
+      "noise-cancelling",
+      "portable",
+      "studio"
+    ],
+    "price_cents": 108390,
+    "currency": "BRL",
+    "stock": 189,
+    "rating": 2.7
+  },
+  {
+    "id": "p-0046",
+    "name": "Meridian Microphone Classic",
+    "category": "audio",
+    "description": "A bass, bluetooth microphone made of oak, designed for quiet evenings.",
+    "tags": [
+      "bass",
+      "bluetooth",
+      "noise-cancelling",
+      "studio"
+    ],
+    "price_cents": 79790,
+    "currency": "BRL",
+    "stock": 144,
+    "rating": 3.9
+  },
+  {
+    "id": "p-0047",
+    "name": "Granite Microphone Pro",
+    "category": "audio",
+    "description": "A bass, bluetooth microphone made of oak, designed for everyday use.",
+    "tags": [
+      "bass",
+      "bluetooth",
+      "portable",
+      "studio"
+    ],
+    "price_cents": 43490,
+    "currency": "BRL",
+    "stock": 181,
+    "rating": 3.6
+  },
+  {
+    "id": "p-0048",
+    "name": "Granite Soundbar S2",
+    "category": "audio",
+    "description": "A bass, noise-cancelling soundbar made of silicone, designed for quiet evenings.",
+    "tags": [
+      "bass",
+      "noise-cancelling",
+      "portable",
+      "wireless"
+    ],
+    "price_cents": 185590,
+    "currency": "BRL",
+    "stock": 201,
+    "rating": 3.2
+  },
+  {
+    "id": "p-0049",
+    "name": "Basalt Headphones X",
+    "category": "audio",
+    "description": "A studio, wireless headphones made of oak, designed for busy mornings.",
+    "tags": [
+      "studio",
+      "wireless"
+    ],
+    "price_cents": 121290,
+    "currency": "BRL",
+    "stock": 116,
+    "rating": 3.9
+  },
+  {
+    "id": "p-0050",
+    "name": "Fjord Speaker One",
+    "category": "audio",
+    "description": "A noise-cancelling, portable speaker made of silicone, designed for busy mornings.",
+    "tags": [
+      "noise-cancelling",
+      "portable"
+    ],
+    "price_cents": 38990,
+    "currency": "BRL",
+    "stock": 120,
+    "rating": 2.7
+  },
+  {
+    "id": "p-0051",
+    "name": "Juniper Laptop Pro",
+    "category": "computers",
+    "description": "A 4k, gaming laptop made of bamboo, designed for small apartments.",
+    "tags": [
+      "4k",
+      "gaming",
+      "office",
+      "usb-c"
+    ],
+    "price_cents": 543690,
+    "currency": "BRL",
+    "stock": 0,
+    "rating": 3.7
+  },
+  {
+    "id": "p-0052",
+    "name": "Meridian Laptop Lite",
+    "category": "computers",
+    "description": "A gaming, mechanical laptop made of cotton, designed for professionals.",
+    "tags": [
+      "gaming",
+      "mechanical",
+      "office",
+      "usb-c"
+    ],
+    "price_cents": 497190,
+    "currency": "BRL",
+    "stock": 125,
+    "rating": 3.4
+  },
+  {
+    "id": "p-0053",
+    "name": "Summit Keyboard Lite",
+    "category": "computers",
+    "description": "A ergonomic, office keyboard made of cotton, designed for professionals.",
+    "tags": [
+      "ergonomic",
+      "office",
+      "usb-c"
+    ],
+    "price_cents": 565490,
+    "currency": "BRL",
+    "stock": 167,
+    "rating": 2.8
+  },
+  {
+    "id": "p-0054",
+    "name": "Willow Laptop Max",
+    "category": "computers",
+    "description": "A 4k, ergonomic laptop made of aluminum, designed for families.",
+    "tags": [
+      "4k",
+      "ergonomic",
+      "mechanical",
+      "usb-c"
+    ],
+    "price_cents": 430990,
+    "currency": "BRL",
+    "stock": 142,
+    "rating": 2.9
+  },
+  {
+    "id": "p-0055",
+    "name": "Willow Mouse S2",
+    "category": "computers",
+    "description": "A 4k, ergonomic mouse made of recycled plastic, designed for long trips.",
+    "tags": [
+      "4k",
+      "ergonomic",
+      "usb-c"
+    ],
+    "price_cents": 404390,
+    "currency": "BRL",
+    "stock": 204,
+    "rating": 4.3
+  },
+  {
+    "id": "p-0056",
+    "name": "Aurora Monitor Air",
+    "category": "computers",
+    "description": "A gaming, office monitor made of recycled plastic, designed for beginners.",
+    "tags": [
+      "gaming",
+      "office"
+    ],
+    "price_cents": 216690,
+    "currency": "BRL",
+    "stock": 163,
+    "rating": 3.3
+  },
+  {
+    "id": "p-0057",
+    "name": "Lumen Keyboard Pro",
+    "category": "computers",
+    "description": "A 4k, mechanical keyboard made of oak, designed for beginners.",
+    "tags": [
+      "4k",
+      "mechanical",
+      "office",
+      "usb-c"
+    ],
+    "price_cents": 341590,
+    "currency": "BRL",
+    "stock": 0,
+    "rating": 3.4
+  },
+  {
+    "id": "p-0058",
+    "name": "Delta Dock Mini",
+    "category": "computers",
+    "description": "A ergonomic, gaming dock made of silicone, designed for rainy days.",
+    "tags": [
+      "ergonomic",
+      "gaming",
+      "office"
+    ],
+    "price_cents": 132090,
+    "currency": "BRL",
+    "stock": 164,
+    "rating": 3.6
+  },
+  {
+    "id": "p-0059",
+    "name": "Cedar Keyboard Mini",
+    "category": "computers",
+    "description": "A gaming, office keyboard made of cotton, designed for professionals.",
+    "tags": [
+      "gaming",
+      "office"
+    ],
+    "price_cents": 118390,
+    "currency": "BRL",
+    "stock": 208,
+    "rating": 3.2
+  },
+  {
+    "id": "p-0060",
+    "name": "Lumen Laptop Plus",
+    "category": "computers",
+    "description": "A ergonomic, office laptop made of bamboo, designed for families.",
+    "tags": [
+      "ergonomic",
+      "office",
+      "usb-c"
+    ],
+    "price_cents": 645090,
+    "currency": "BRL",
+    "stock": 219,
+    "rating": 3.2
+  },
+  {
+    "id": "p-0061",
+    "name": "Juniper Laptop Pro",
+    "category": "computers",
+    "description": "A gaming, mechanical laptop made of nylon, designed for everyday use.",
+    "tags": [
+      "gaming",
+      "mechanical",
+      "office",
+      "usb-c"
+    ],
+    "price_cents": 153690,
+    "currency": "BRL",
+    "stock": 202,
+    "rating": 3.6
+  },
+  {
+    "id": "p-0062",
+    "name": "Granite Monitor Plus",
+    "category": "computers",
+    "description": "A 4k, mechanical monitor made of silicone, designed for long trips.",
+    "tags": [
+      "4k",
+      "mechanical",
+      "office",
+      "usb-c"
+    ],
+    "price_cents": 452790,
+    "currency": "BRL",
+    "stock": 173,
+    "rating": 3.3
+  },
+  {
+    "id": "p-0063",
+    "name": "Orion Mouse Pro",
+    "category": "computers",
+    "description": "A 4k, ergonomic mouse made of bamboo, designed for busy mornings.",
+    "tags": [
+      "4k",
+      "ergonomic",
+      "office"
+    ],
+    "price_cents": 562590,
+    "currency": "BRL",
+    "stock": 139,
+    "rating": 3.8
+  },
+  {
+    "id": "p-0064",
+    "name": "Granite Monitor S2",
+    "category": "computers",
+    "description": "A 4k, gaming monitor made of cotton, designed for everyday use.",
+    "tags": [
+      "4k",
+      "gaming",
+      "mechanical",
+      "usb-c"
+    ],
+    "price_cents": 808190,
+    "currency": "BRL",
+    "stock": 104,
+    "rating": 3.9
+  },
+  {
+    "id": "p-0065",
+    "name": "Pioneer Laptop Plus",
+    "category": "computers",
+    "description": "A ergonomic, mechanical laptop made of aluminum, designed for weekend projects.",
+    "tags": [
+      "ergonomic",
+      "mechanical",
+      "office",
+      "usb-c"
+    ],
+    "price_cents": 781790,
+    "currency": "BRL",
+    "stock": 83,
+    "rating": 3.2
+  },
+  {
+    "id": "p-0066",
+    "name": "Harbor Dock Mini",
+    "category": "computers",
+    "description": "A ergonomic, gaming dock made of steel, designed for weekend projects.",
+    "tags": [
+      "ergonomic",
+      "gaming"
+    ],
+    "price_cents": 715790,
+    "currency": "BRL",
+    "stock": 221,
+    "rating": 4.6
+  },
+  {
+    "id": "p-0067",
+    "name": "Lumen Laptop Classic",
+    "category": "computers",
+    "description": "A office, usb-c laptop made of cotton, designed for beginners.",
+    "tags": [
+      "office",
+      "usb-c"
+    ],
+    "price_cents": 51690,
+    "currency": "BRL",
+    "stock": 97,
+    "rating": 3.8
+  },
+  {
+    "id": "p-0068",
+    "name": "Pioneer Laptop Plus",
+    "category": "computers",
+    "description": "A 4k, ergonomic laptop made of silicone, designed for weekend projects.",
+    "tags": [
+      "4k",
+      "ergonomic",
+      "gaming",
+      "office"
+    ],
+    "price_cents": 624890,
+    "currency": "BRL",
+    "stock": 230,
+    "rating": 4.7
+  },
+  {
+    "id": "p-0069",
+    "name": "Willow Laptop Air",
+    "category": "computers",
+    "description": "A mechanical, office laptop made of silicone, designed for quiet evenings.",
+    "tags": [
+      "mechanical",
+      "office",
+      "usb-c"
+    ],
+    "price_cents": 837990,
+    "currency": "BRL",
+    "stock": 59,
+    "rating": 2.9
+  },
+  {
+    "id": "p-0070",
+    "name": "Vertex Laptop Air",
+    "category": "computers",
+    "description": "A gaming, mechanical laptop made of oak, designed for weekend projects.",
+    "tags": [
+      "gaming",
+      "mechanical"
+    ],
+    "price_cents": 846590,
+    "currency": "BRL",
+    "stock": 141,
+    "rating": 3.6
+  },
+  {
+    "id": "p-0071",
+    "name": "Kestrel Monitor Max",
+    "category": "computers",
+    "description": "A gaming, mechanical monitor made of silicone, designed for quiet evenings.",
+    "tags": [
+      "gaming",
+      "mechanical",
+      "usb-c"
+    ],
+    "price_cents": 347490,
+    "currency": "BRL",
+    "stock": 183,
+    "rating": 2.9
+  },
+  {
+    "id": "p-0072",
+    "name": "Fjord Keyboard Lite",
+    "category": "computers",
+    "description": "A gaming, mechanical keyboard made of cotton, designed for professionals.",
+    "tags": [
+      "gaming",
+      "mechanical",
+      "office"
+    ],
+    "price_cents": 414390,
+    "currency": "BRL",
+    "stock": 156,
+    "rating": 2.5
+  },
+  {
+    "id": "p-0073",
+    "name": "Aurora Keyboard Classic",
+    "category": "computers",
+    "description": "A 4k, ergonomic keyboard made of oak, designed for rainy days.",
+    "tags": [
+      "4k",
+      "ergonomic",
+      "gaming"
+    ],
+    "price_cents": 625490,
+    "currency": "BRL",
+    "stock": 91,
+    "rating": 4.3
+  },
+  {
+    "id": "p-0074",
+    "name": "Fjord Keyboard Mini",
+    "category": "computers",
+    "description": "A 4k, ergonomic keyboard made of silicone, designed for everyday use.",
+    "tags": [
+      "4k",
+      "ergonomic",
+      "office"
+    ],
+    "price_cents": 333690,
+    "currency": "BRL",
+    "stock": 54,
+    "rating": 4.9
+  },
+  {
+    "id": "p-0075",
+    "name": "Indigo Dock One",
+    "category": "computers",
+    "description": "A 4k, ergonomic dock made of aluminum, designed for busy mornings.",
+    "tags": [
+      "4k",
+      "ergonomic",
+      "gaming",
+      "usb-c"
+    ],
+    "price_cents": 784890,
+    "currency": "BRL",
+    "stock": 50,
+    "rating": 2.7
+  },
+  {
+    "id": "p-0076",
+    "name": "Pioneer Monitor Classic",
+    "category": "computers",
+    "description": "A mechanical, usb-c monitor made of nylon, designed for busy mornings.",
+    "tags": [
+      "mechanical",
+      "usb-c"
+    ],
+    "price_cents": 437790,
+    "currency": "BRL",
+    "stock": 27,
+    "rating": 4.3
+  },
+  {
+    "id": "p-0077",
+    "name": "Meridian Keyboard Max",
+    "category": "computers",
+    "description": "A 4k, gaming keyboard made of recycled plastic, designed for everyday use.",
+    "tags": [
+      "4k",
+      "gaming",
+      "mechanical"
+    ],
+    "price_cents": 846190,
+    "currency": "BRL",
+    "stock": 240,
+    "rating": 3.2
+  },
+  {
+    "id": "p-0078",
+    "name": "Umber Laptop Air",
+    "category": "computers",
+    "description": "A 4k, ergonomic laptop made of cotton, designed for everyday use.",
+    "tags": [
+      "4k",
+      "ergonomic",
+      "mechanical",
+      "usb-c"
+    ],
+    "price_cents": 695290,
+    "currency": "BRL",
+    "stock": 98,
+    "rating": 5.0
+  },
+  {
+    "id": "p-0079",
+    "name": "Harbor Mouse One",
+    "category": "computers",
+    "description": "A ergonomic, gaming mouse made of steel, designed for everyday use.",
+    "tags": [
+      "ergonomic",
+      "gaming",
+      "mechanical",
+      "office"
+    ],
+    "price_cents": 694490,
+    "currency": "BRL",
+    "stock": 200,
+    "rating": 3.9
+  },
+  {
+    "id": "p-0080",
+    "name": "Meridian Mouse Air",
+    "category": "computers",
+    "description": "A ergonomic, gaming mouse made of aluminum, designed for weekend projects.",
+    "tags": [
+      "ergonomic",
+      "gaming",
+      "mechanical",
+      "office"
+    ],
+    "price_cents": 12390,
+    "currency": "BRL",
+    "stock": 0,
+    "rating": 4.7
+  },
+  {
+    "id": "p-0081",
+    "name": "Kestrel Dock Max",
+    "category": "computers",
+    "description": "A 4k, gaming dock made of cotton, designed for everyday use.",
+    "tags": [
+      "4k",
+      "gaming",
+      "office",
+      "usb-c"
+    ],
+    "price_cents": 407590,
+    "currency": "BRL",
+    "stock": 212,
+    "rating": 4.0
+  },
+  {
+    "id": "p-0082",
+    "name": "Aurora Keyboard S2",
+    "category": "computers",
+    "description": "A 4k, gaming keyboard made of silicone, designed for small apartments.",
+    "tags": [
+      "4k",
+      "gaming",
+      "mechanical"
+    ],
+    "price_cents": 389790,
+    "currency": "BRL",
+    "stock": 94,
+    "rating": 4.4
+  },
+  {
+    "id": "p-0083",
+    "name": "Vertex Dock Air",
+    "category": "computers",
+    "description": "A ergonomic, gaming dock made of nylon, designed for quiet evenings.",
+    "tags": [
+      "ergonomic",
+      "gaming",
+      "usb-c"
+    ],
+    "price_cents": 38190,
+    "currency": "BRL",
+    "stock": 209,
+    "rating": 4.5
+  },
+  {
+    "id": "p-0084",
+    "name": "Fjord Keyboard Plus",
+    "category": "computers",
+    "description": "A 4k, ergonomic keyboard made of bamboo, designed for professionals.",
+    "tags": [
+      "4k",
+      "ergonomic",
+      "mechanical"
+    ],
+    "price_cents": 616890,
+    "currency": "BRL",
+    "stock": 79,
+    "rating": 3.5
+  },
+  {
+    "id": "p-0085",
+    "name": "Juniper Monitor Mini",
+    "category": "computers",
+    "description": "A 4k, ergonomic monitor made of steel, designed for long trips.",
+    "tags": [
+      "4k",
+      "ergonomic",
+      "mechanical",
+      "usb-c"
+    ],
+    "price_cents": 364690,
+    "currency": "BRL",
+    "stock": 0,
+    "rating": 4.9
+  },
+  {
+    "id": "p-0086",
+    "name": "Aurora Dock X",
+    "category": "computers",
+    "description": "A 4k, ergonomic dock made of steel, designed for everyday use.",
+    "tags": [
+      "4k",
+      "ergonomic",
+      "office",
+      "usb-c"
+    ],
+    "price_cents": 681490,
+    "currency": "BRL",
+    "stock": 61,
+    "rating": 2.8
+  },
+  {
+    "id": "p-0087",
+    "name": "Kestrel Mouse X",
+    "category": "computers",
+    "description": "A ergonomic, gaming mouse made of bamboo, designed for busy mornings.",
+    "tags": [
+      "ergonomic",
+      "gaming",
+      "mechanical",
+      "usb-c"
+    ],
+    "price_cents": 400990,
+    "currency": "BRL",
+    "stock": 12,
+    "rating": 5.0
+  },
+  {
+    "id": "p-0088",
+    "name": "Quartz Mouse Classic",
+    "category": "computers",
+    "description": "A 4k, ergonomic mouse made of oak, designed for everyday use.",
+    "tags": [
+      "4k",
+      "ergonomic",
+      "mechanical",
+      "usb-c"
+    ],
+    "price_cents": 506390,
+    "currency": "BRL",
+    "stock": 117,
+    "rating": 5.0
+  },
+  {
+    "id": "p-0089",
+    "name": "Fjord Mouse One",
+    "category": "computers",
+    "description": "A 4k, office mouse made of recycled plastic, designed for quiet evenings.",
+    "tags": [
+      "4k",
+      "office"
+    ],
+    "price_cents": 350290,
+    "currency": "BRL",
+    "stock": 145,
+    "rating": 3.7
+  },
+  {
+    "id": "p-0090",
+    "name": "Juniper Dock X",
+    "category": "computers",
+    "description": "A gaming, mechanical dock made of steel, designed for quiet evenings.",
+    "tags": [
+      "gaming",
+      "mechanical"
+    ],
+    "price_cents": 456090,
+    "currency": "BRL",
+    "stock": 64,
+    "rating": 3.6
+  },
+  {
+    "id": "p-0091",
+    "name": "Granite Laptop X",
+    "category": "computers",
+    "description": "A 4k, ergonomic laptop made of steel, designed for small apartments.",
+    "tags": [
+      "4k",
+      "ergonomic",
+      "gaming",
+      "office"
+    ],
+    "price_cents": 791490,
+    "currency": "BRL",
+    "stock": 0,
+    "rating": 4.5
+  },
+  {
+    "id": "p-0092",
+    "name": "Orion Keyboard Mini",
+    "category": "computers",
+    "description": "A mechanical, office keyboard made of steel, designed for everyday use.",
+    "tags": [
+      "mechanical",
+      "office"
+    ],
+    "price_cents": 710490,
+    "currency": "BRL",
+    "stock": 154,
+    "rating": 4.2
+  },
+  {
+    "id": "p-0093",
+    "name": "Cedar Keyboard Max",
+    "category": "computers",
+    "description": "A 4k, office keyboard made of oak, designed for weekend projects.",
+    "tags": [
+      "4k",
+      "office",
+      "usb-c"
+    ],
+    "price_cents": 163990,
+    "currency": "BRL",
+    "stock": 142,
+    "rating": 4.0
+  },
+  {
+    "id": "p-0094",
+    "name": "Vertex Keyboard X",
+    "category": "computers",
+    "description": "A ergonomic, gaming keyboard made of recycled plastic, designed for everyday use.",
+    "tags": [
+      "ergonomic",
+      "gaming",
+      "mechanical",
+      "usb-c"
+    ],
+    "price_cents": 786890,
+    "currency": "BRL",
+    "stock": 174,
+    "rating": 3.3
+  },
+  {
+    "id": "p-0095",
+    "name": "Vertex Monitor S2",
+    "category": "computers",
+    "description": "A gaming, mechanical monitor made of aluminum, designed for small apartments.",
+    "tags": [
+      "gaming",
+      "mechanical",
+      "office",
+      "usb-c"
+    ],
+    "price_cents": 417090,
+    "currency": "BRL",
+    "stock": 128,
+    "rating": 3.0
+  },
+  {
+    "id": "p-0096",
+    "name": "Quartz Monitor One",
+    "category": "computers",
+    "description": "A 4k, office monitor made of recycled plastic, designed for rainy days.",
+    "tags": [
+      "4k",
+      "office"
+    ],
+    "price_cents": 862290,
+    "currency": "BRL",
+    "stock": 106,
+    "rating": 4.6
+  },
+  {
+    "id": "p-0097",
+    "name": "Basalt Dock Air",
+    "category": "computers",
+    "description": "A 4k, gaming dock made of silicone, designed for weekend projects.",
+    "tags": [
+      "4k",
+      "gaming",
+      "mechanical"
+    ],
+    "price_cents": 208090,
+    "currency": "BRL",
+    "stock": 66,
+    "rating": 4.5
+  },
+  {
+    "id": "p-0098",
+    "name": "Fjord Monitor Max",
+    "category": "computers",
+    "description": "A 4k, ergonomic monitor made of bamboo, designed for quiet evenings.",
+    "tags": [
+      "4k",
+      "ergonomic",
+      "gaming",
+      "usb-c"
+    ],
+    "price_cents": 598590,
+    "currency": "BRL",
+    "stock": 222,
+    "rating": 4.1
+  },
+  {
+    "id": "p-0099",
+    "name": "Tidal Monitor Lite",
+    "category": "computers",
+    "description": "A ergonomic, gaming monitor made of silicone, designed for everyday use.",
+    "tags": [
+      "ergonomic",
+      "gaming",
+      "mechanical"
+    ],
+    "price_cents": 42790,
+    "currency": "BRL",
+    "stock": 80,
+    "rating": 3.4
+  },
+  {
+    "id": "p-0100",
+    "name": "Kestrel Monitor Plus",
+    "category": "computers",
+    "description": "A ergonomic, gaming monitor made of recycled plastic, designed for busy mornings.",
+    "tags": [
+      "ergonomic",
+      "gaming",
+      "mechanical",
+      "office"
+    ],
+    "price_cents": 141190,
+    "currency": "BRL",
+    "stock": 250,
+    "rating": 3.7
+  },
+  {
+    "id": "p-0101",
+    "name": "Meridian Blender One",
+    "category": "kitchen",
+    "description": "A dishwasher-safe, electric blender made of recycled plastic, designed for small apartments.",
+    "tags": [
+      "dishwasher-safe",
+      "electric",
+      "induction",
+      "nonstick"
+    ],
+    "price_cents": 117390,
+    "currency": "BRL",
+    "stock": 59,
+    "rating": 2.9
+  },
+  {
+    "id": "p-0102",
+    "name": "Umber Frying Pan Mini",
+    "category": "kitchen",
+    "description": "A dishwasher-safe, nonstick frying pan made of steel, designed for beginners.",
+    "tags": [
+      "dishwasher-safe",
+      "nonstick"
+    ],
+    "price_cents": 119390,
+    "currency": "BRL",
+    "stock": 11,
+    "rating": 3.3
+  },
+  {
+    "id": "p-0103",
+    "name": "Kestrel Coffee Grinder Lite",
+    "category": "kitchen",
+    "description": "A nonstick, stainless coffee grinder made of oak, designed for quiet evenings.",
+    "tags": [
+      "nonstick",
+      "stainless"
+    ],
+    "price_cents": 12090,
+    "currency": "BRL",
+    "stock": 165,
+    "rating": 4.1
+  },
+  {
+    "id": "p-0104",
+    "name": "Harbor Frying Pan Air",
+    "category": "kitchen",
+    "description": "A dishwasher-safe, electric frying pan made of nylon, designed for professionals.",
+    "tags": [
+      "dishwasher-safe",
+      "electric"
+    ],
+    "price_cents": 135290,
+    "currency": "BRL",
+    "stock": 69,
+    "rating": 4.3
+  },
+  {
+    "id": "p-0105",
+    "name": "Aurora Blender Max",
+    "category": "kitchen",
+    "description": "A induction, nonstick blender made of steel, designed for long trips.",
+    "tags": [
+      "induction",
+      "nonstick",
+      "stainless"
+    ],
+    "price_cents": 100890,
+    "currency": "BRL",
+    "stock": 0,
+    "rating": 4.6
+  },
+  {
+    "id": "p-0106",
+    "name": "Nimbus Coffee Grinder Plus",
+    "category": "kitchen",
+    "description": "A dishwasher-safe, electric coffee grinder made of cotton, designed for busy mornings.",
+    "tags": [
+      "dishwasher-safe",
+      "electric",
+      "induction",
+      "stainless"
+    ],
+    "price_cents": 21990,
+    "currency": "BRL",
+    "stock": 153,
+    "rating": 4.1
+  },
+  {
+    "id": "p-0107",
+    "name": "Cedar Kettle Lite",
+    "category": "kitchen",
+    "description": "A compact, dishwasher-safe kettle made of oak, designed for professionals.",
+    "tags": [
+      "compact",
+      "dishwasher-safe",
+      "electric",
+      "nonstick"
+    ],
+    "price_cents": 35890,
+    "currency": "BRL",
+    "stock": 128,
+    "rating": 4.3
+  },
+  {
+    "id": "p-0108",
+    "name": "Umber Frying Pan Air",
+    "category": "kitchen",
+    "description": "A compact, induction frying pan made of steel, designed for long trips.",
+    "tags": [
+      "compact",
+      "induction"
+    ],
+    "price_cents": 59690,
+    "currency": "BRL",
+    "stock": 250,
+    "rating": 3.6
+  },
+  {
+    "id": "p-0109",
+    "name": "Kestrel Blender Plus",
+    "category": "kitchen",
+    "description": "A compact, dishwasher-safe blender made of nylon, designed for rainy days.",
+    "tags": [
+      "compact",
+      "dishwasher-safe",
+      "electric",
+      "stainless"
+    ],
+    "price_cents": 67890,
+    "currency": "BRL",
+    "stock": 176,
+    "rating": 3.7
+  },
+  {
+    "id": "p-0110",
+    "name": "Cedar Knife Set X",
+    "category": "kitchen",
+    "description": "A electric, induction knife set made of steel, designed for weekend projects.",
+    "tags": [
+      "electric",
+      "induction",
+      "nonstick",
+      "stainless"
+    ],
+    "price_cents": 83490,
+    "currency": "BRL",
+    "stock": 108,
+    "rating": 3.0
+  },
+  {
+    "id": "p-0111",
+    "name": "Umber Frying Pan Max",
+    "category": "kitchen",
+    "description": "A compact, nonstick frying pan made of bamboo, designed for professionals.",
+    "tags": [
+      "compact",
+      "nonstick",
+      "stainless"
+    ],
+    "price_cents": 78590,
+    "currency": "BRL",
+    "stock": 184,
+    "rating": 4.4
+  },
+  {
+    "id": "p-0112",
+    "name": "Lumen Kettle Air",
+    "category": "kitchen",
+    "description": "A compact, electric kettle made of oak, designed for everyday use.",
+    "tags": [
+      "compact",
+      "electric",
+      "stainless"
+    ],
+    "price_cents": 128490,
+    "currency": "BRL",
+    "stock": 0,
+    "rating": 4.9
+  },
+  {
+    "id": "p-0113",
+    "name": "Basalt Blender S2",
+    "category": "kitchen",
+    "description": "A induction, nonstick blender made of aluminum, designed for rainy days.",
+    "tags": [
+      "induction",
+      "nonstick",
+      "stainless"
+    ],
+    "price_cents": 145690,
+    "currency": "BRL",
+    "stock": 206,
+    "rating": 4.5
+  },
+  {
+    "id": "p-0114",
+    "name": "Summit Frying Pan Lite",
+    "category": "kitchen",
+    "description": "A electric, induction frying pan made of nylon, designed for small apartments.",
+    "tags": [
+      "electric",
+      "induction",
+      "nonstick"
+    ],
+    "price_cents": 60790,
+    "currency": "BRL",
+    "stock": 221,
+    "rating": 2.6
+  },
+  {
+    "id": "p-0115",
+    "name": "Vertex Coffee Grinder Air",
+    "category": "kitchen",
+    "description": "A compact, induction coffee grinder made of steel, designed for small apartments.",
+    "tags": [
+      "compact",
+      "induction"
+    ],
+    "price_cents": 137790,
+    "currency": "BRL",
+    "stock": 87,
+    "rating": 4.2
+  },
+  {
+    "id": "p-0116",
+    "name": "Aurora Knife Set Pro",
+    "category": "kitchen",
+    "description": "A compact, induction knife set made of bamboo, designed for families.",
+    "tags": [
+      "compact",
+      "induction",
+      "nonstick",
+      "stainless"
+    ],
+    "price_cents": 43390,
+    "currency": "BRL",
+    "stock": 193,
+    "rating": 4.2
+  },
+  {
+    "id": "p-0117",
+    "name": "Tidal Blender Pro",
+    "category": "kitchen",
+    "description": "A compact, nonstick blender made of steel, designed for professionals.",
+    "tags": [
+      "compact",
+      "nonstick"
+    ],
+    "price_cents": 154490,
+    "currency": "BRL",
+    "stock": 0,
+    "rating": 2.9
+  },
+  {
+    "id": "p-0118",
+    "name": "Cedar Frying Pan Pro",
+    "category": "kitchen",
+    "description": "A compact, induction frying pan made of recycled plastic, designed for busy mornings.",
+    "tags": [
+      "compact",
+      "induction",
+      "stainless"
+    ],
+    "price_cents": 72890,
+    "currency": "BRL",
+    "stock": 150,
+    "rating": 2.9
+  },
+  {
+    "id": "p-0119",
+    "name": "Orion Frying Pan Lite",
+    "category": "kitchen",
+    "description": "A induction, stainless frying pan made of cotton, designed for weekend projects.",
+    "tags": [
+      "induction",
+      "stainless"
+    ],
+    "price_cents": 76590,
+    "currency": "BRL",
+    "stock": 238,
+    "rating": 3.5
+  },
+  {
+    "id": "p-0120",
+    "name": "Fjord Kettle Pro",
+    "category": "kitchen",
+    "description": "A electric, stainless kettle made of bamboo, designed for long trips.",
+    "tags": [
+      "electric",
+      "stainless"
+    ],
+    "price_cents": 146690,
+    "currency": "BRL",
+    "stock": 75,
+    "rating": 4.1
+  },
+  {
+    "id": "p-0121",
+    "name": "Willow Frying Pan Air",
+    "category": "kitchen",
+    "description": "A electric, stainless frying pan made of cotton, designed for long trips.",
+    "tags": [
+      "electric",
+      "stainless"
+    ],
+    "price_cents": 74990,
+    "currency": "BRL",
+    "stock": 24,
+    "rating": 3.1
+  },
+  {
+    "id": "p-0122",
+    "name": "Indigo Frying Pan Mini",
+    "category": "kitchen",
+    "description": "A compact, induction frying pan made of oak, designed for professionals.",
+    "tags": [
+      "compact",
+      "induction",
+      "stainless"
+    ],
+    "price_cents": 132190,
+    "currency": "BRL",
+    "stock": 65,
+    "rating": 2.9
+  },
+  {
+    "id": "p-0123",
+    "name": "Basalt Knife Set Pro",
+    "category": "kitchen",
+    "description": "A compact, electric knife set made of oak, designed for families.",
+    "tags": [
+      "compact",
+      "electric",
+      "stainless"
+    ],
+    "price_cents": 129690,
+    "currency": "BRL",
+    "stock": 229,
+    "rating": 2.6
+  },
+  {
+    "id": "p-0124",
+    "name": "Orion Knife Set Air",
+    "category": "kitchen",
+    "description": "A compact, dishwasher-safe knife set made of aluminum, designed for busy mornings.",
+    "tags": [
+      "compact",
+      "dishwasher-safe",
+      "nonstick",
+      "stainless"
+    ],
+    "price_cents": 157190,
+    "currency": "BRL",
+    "stock": 249,
+    "rating": 3.7
+  },
+  {
+    "id": "p-0125",
+    "name": "Vertex Coffee Grinder X",
+    "category": "kitchen",
+    "description": "A compact, electric coffee grinder made of nylon, designed for everyday use.",
+    "tags": [
+      "compact",
+      "electric",
+      "induction"
+    ],
+    "price_cents": 134690,
+    "currency": "BRL",
+    "stock": 111,
+    "rating": 2.9
+  },
+  {
+    "id": "p-0126",
+    "name": "Lumen Blender Classic",
+    "category": "kitchen",
+    "description": "A induction, nonstick blender made of cotton, designed for everyday use.",
+    "tags": [
+      "induction",
+      "nonstick"
+    ],
+    "price_cents": 44890,
+    "currency": "BRL",
+    "stock": 15,
+    "rating": 4.6
+  },
+  {
+    "id": "p-0127",
+    "name": "Orion Blender S2",
+    "category": "kitchen",
+    "description": "A compact, nonstick blender made of cotton, designed for small apartments.",
+    "tags": [
+      "compact",
+      "nonstick",
+      "stainless"
+    ],
+    "price_cents": 47490,
+    "currency": "BRL",
+    "stock": 220,
+    "rating": 4.0
+  },
+  {
+    "id": "p-0128",
+    "name": "Basalt Knife Set Classic",
+    "category": "kitchen",
+    "description": "A compact, induction knife set made of cotton, designed for everyday use.",
+    "tags": [
+      "compact",
+      "induction",
+      "nonstick"
+    ],
+    "price_cents": 50290,
+    "currency": "BRL",
+    "stock": 160,
+    "rating": 2.9
+  },
+  {
+    "id": "p-0129",
+    "name": "Ridge Kettle One",
+    "category": "kitchen",
+    "description": "A dishwasher-safe, electric kettle made of aluminum, designed for beginners.",
+    "tags": [
+      "dishwasher-safe",
+      "electric",
+      "induction",
+      "stainless"
+    ],
+    "price_cents": 102390,
+    "currency": "BRL",
+    "stock": 0,
+    "rating": 4.6
+  },
+  {
+    "id": "p-0130",
+    "name": "Summit Blender Plus",
+    "category": "kitchen",
+    "description": "A electric, stainless blender made of nylon, designed for everyday use.",
+    "tags": [
+      "electric",
+      "stainless"
+    ],
+    "price_cents": 147990,
+    "currency": "BRL",
+    "stock": 43,
+    "rating": 4.7
+  },
+  {
+    "id": "p-0131",
+    "name": "Ridge Coffee Grinder Air",
+    "category": "kitchen",
+    "description": "A dishwasher-safe, electric coffee grinder made of steel, designed for weekend projects.",
+    "tags": [
+      "dishwasher-safe",
+      "electric",
+      "induction",
+      "nonstick"
+    ],
+    "price_cents": 88590,
+    "currency": "BRL",
+    "stock": 96,
+    "rating": 4.8
+  },
+  {
+    "id": "p-0132",
+    "name": "Summit Kettle Max",
+    "category": "kitchen",
+    "description": "A compact, dishwasher-safe kettle made of steel, designed for weekend projects.",
+    "tags": [
+      "compact",
+      "dishwasher-safe",
+      "electric"
+    ],
+    "price_cents": 97890,
+    "currency": "BRL",
+    "stock": 178,
+    "rating": 5.0
+  },
+  {
+    "id": "p-0133",
+    "name": "Granite Coffee Grinder Classic",
+    "category": "kitchen",
+    "description": "A compact, dishwasher-safe coffee grinder made of oak, designed for professionals.",
+    "tags": [
+      "compact",
+      "dishwasher-safe",
+      "electric",
+      "stainless"
+    ],
+    "price_cents": 82890,
+    "currency": "BRL",
+    "stock": 157,
+    "rating": 4.1
+  },
+  {
+    "id": "p-0134",
+    "name": "Nimbus Knife Set Mini",
+    "category": "kitchen",
+    "description": "A dishwasher-safe, induction knife set made of oak, designed for small apartments.",
+    "tags": [
+      "dishwasher-safe",
+      "induction"
+    ],
+    "price_cents": 136290,
+    "currency": "BRL",
+    "stock": 153,
+    "rating": 4.7
+  },
+  {
+    "id": "p-0135",
+    "name": "Kestrel Knife Set Air",
+    "category": "kitchen",
+    "description": "A dishwasher-safe, electric knife set made of silicone, designed for small apartments.",
+    "tags": [
+      "dishwasher-safe",
+      "electric",
+      "induction",
+      "nonstick"
+    ],
+    "price_cents": 82690,
+    "currency": "BRL",
+    "stock": 202,
+    "rating": 3.3
+  },
+  {
+    "id": "p-0136",
+    "name": "Tidal Coffee Grinder One",
+    "category": "kitchen",
+    "description": "A dishwasher-safe, induction coffee grinder made of oak, designed for weekend projects.",
+    "tags": [
+      "dishwasher-safe",
+      "induction"
+    ],
+    "price_cents": 155890,
+    "currency": "BRL",
+    "stock": 20,
+    "rating": 2.6
+  },
+  {
+    "id": "p-0137",
+    "name": "Ember Blender Lite",
+    "category": "kitchen",
+    "description": "A electric, nonstick blender made of oak, designed for small apartments.",
+    "tags": [
+      "electric",
+      "nonstick"
+    ],
+    "price_cents": 19490,
+    "currency": "BRL",
+    "stock": 67,
+    "rating": 3.0
+  },
+  {
+    "id": "p-0138",
+    "name": "Quartz Coffee Grinder Pro",
+    "category": "kitchen",
+    "description": "A dishwasher-safe, nonstick coffee grinder made of bamboo, designed for professionals.",
+    "tags": [
+      "dishwasher-safe",
+      "nonstick",
+      "stainless"
+    ],
+    "price_cents": 134390,
+    "currency": "BRL",
+    "stock": 172,
+    "rating": 4.7
+  },
+  {
+    "id": "p-0139",
+    "name": "Ember Frying Pan Pro",
+    "category": "kitchen",
+    "description": "A induction, nonstick frying pan made of aluminum, designed for long trips.",
+    "tags": [
+      "induction",
+      "nonstick",
+      "stainless"
+    ],
+    "price_cents": 34990,
+    "currency": "BRL",
+    "stock": 104,
+    "rating": 3.5
+  },
+  {
+    "id": "p-0140",
+    "name": "Indigo Coffee Grinder Max",
+    "category": "kitchen",
+    "description": "A dishwasher-safe, nonstick coffee grinder made of steel, designed for busy mornings.",
+    "tags": [
+      "dishwasher-safe",
+      "nonstick"
+    ],
+    "price_cents": 15890,
+    "currency": "BRL",
+    "stock": 180,
+    "rating": 2.7
+  },
+  {
+    "id": "p-0141",
+    "name": "Umber Knife Set Plus",
+    "category": "kitchen",
+    "description": "A induction, nonstick knife set made of oak, designed for professionals.",
+    "tags": [
+      "induction",
+      "nonstick",
+      "stainless"
+    ],
+    "price_cents": 71290,
+    "currency": "BRL",
+    "stock": 133,
+    "rating": 4.9
+  },
+  {
+    "id": "p-0142",
+    "name": "Ember Kettle Classic",
+    "category": "kitchen",
+    "description": "A dishwasher-safe, induction kettle made of aluminum, designed for beginners.",
+    "tags": [
+      "dishwasher-safe",
+      "induction",
+      "stainless"
+    ],
+    "price_cents": 65490,
+    "currency": "BRL",
+    "stock": 215,
+    "rating": 3.5
+  },
+  {
+    "id": "p-0143",
+    "name": "Quartz Coffee Grinder Plus",
+    "category": "kitchen",
+    "description": "A compact, dishwasher-safe coffee grinder made of oak, designed for long trips.",
+    "tags": [
+      "compact",
+      "dishwasher-safe"
+    ],
+    "price_cents": 53590,
+    "currency": "BRL",
+    "stock": 8,
+    "rating": 4.1
+  },
+  {
+    "id": "p-0144",
+    "name": "Lumen Knife Set Pro",
+    "category": "kitchen",
+    "description": "A electric, stainless knife set made of aluminum, designed for rainy days.",
+    "tags": [
+      "electric",
+      "stainless"
+    ],
+    "price_cents": 37390,
+    "currency": "BRL",
+    "stock": 138,
+    "rating": 2.8
+  },
+  {
+    "id": "p-0145",
+    "name": "Basalt Frying Pan Air",
+    "category": "kitchen",
+    "description": "A dishwasher-safe, nonstick frying pan made of oak, designed for busy mornings.",
+    "tags": [
+      "dishwasher-safe",
+      "nonstick",
+      "stainless"
+    ],
+    "price_cents": 54290,
+    "currency": "BRL",
+    "stock": 137,
+    "rating": 4.1
+  },
+  {
+    "id": "p-0146",
+    "name": "Delta Coffee Grinder Mini",
+    "category": "kitchen",
+    "description": "A electric, stainless coffee grinder made of steel, designed for everyday use.",
+    "tags": [
+      "electric",
+      "stainless"
+    ],
+    "price_cents": 64490,
+    "currency": "BRL",
+    "stock": 57,
+    "rating": 4.0
+  },
+  {
+    "id": "p-0147",
+    "name": "Basalt Kettle Lite",
+    "category": "kitchen",
+    "description": "A compact, dishwasher-safe kettle made of aluminum, designed for weekend projects.",
+    "tags": [
+      "compact",
+      "dishwasher-safe",
+      "nonstick"
+    ],
+    "price_cents": 105790,
+    "currency": "BRL",
+    "stock": 227,
+    "rating": 4.4
+  },
+  {
+    "id": "p-0148",
+    "name": "Vertex Blender Max",
+    "category": "kitchen",
+    "description": "A dishwasher-safe, induction blender made of oak, designed for quiet evenings.",
+    "tags": [
+      "dishwasher-safe",
+      "induction"
+    ],
+    "price_cents": 126590,
+    "currency": "BRL",
+    "stock": 110,
+    "rating": 4.5
+  },
+  {
+    "id": "p-0149",
+    "name": "Basalt Blender Air",
+    "category": "kitchen",
+    "description": "A dishwasher-safe, nonstick blender made of oak, designed for professionals.",
+    "tags": [
+      "dishwasher-safe",
+      "nonstick"
+    ],
+    "price_cents": 59190,
+    "currency": "BRL",
+    "stock": 23,
+    "rating": 2.8
+  },
+  {
+    "id": "p-0150",
+    "name": "Aurora Frying Pan Pro",
+    "category": "kitchen",
+    "description": "A compact, dishwasher-safe frying pan made of oak, designed for everyday use.",
+    "tags": [
+      "compact",
+      "dishwasher-safe",
+      "induction",
+      "nonstick"
+    ],
+    "price_cents": 82290,
+    "currency": "BRL",
+    "stock": 153,
+    "rating": 3.5
+  },
+  {
+    "id": "p-0151",
+    "name": "Basalt Headlamp Plus",
+    "category": "outdoor",
+    "description": "A hiking, lightweight headlamp made of silicone, designed for professionals.",
+    "tags": [
+      "hiking",
+      "lightweight",
+      "waterproof"
+    ],
+    "price_cents": 172490,
+    "currency": "BRL",
+    "stock": 74,
+    "rating": 4.6
+  },
+  {
+    "id": "p-0152",
+    "name": "Ember Water Filter Classic",
+    "category": "outdoor",
+    "description": "A camping, insulated water filter made of recycled plastic, designed for professionals.",
+    "tags": [
+      "camping",
+      "insulated",
+      "lightweight",
+      "waterproof"
+    ],
+    "price_cents": 175490,
+    "currency": "BRL",
+    "stock": 18,
+    "rating": 3.8
+  },
+  {
+    "id": "p-0153",
+    "name": "Orion Tent Air",
+    "category": "outdoor",
+    "description": "A camping, hiking tent made of cotton, designed for small apartments.",
+    "tags": [
+      "camping",
+      "hiking",
+      "insulated",
+      "waterproof"
+    ],
+    "price_cents": 16290,
+    "currency": "BRL",
+    "stock": 104,
+    "rating": 2.9
+  },
+  {
+    "id": "p-0154",
+    "name": "Quartz Tent Air",
+    "category": "outdoor",
+    "description": "A camping, hiking tent made of silicone, designed for weekend projects.",
+    "tags": [
+      "camping",
+      "hiking",
+      "lightweight"
+    ],
+    "price_cents": 189390,
+    "currency": "BRL",
+    "stock": 21,
+    "rating": 4.2
+  },
+  {
+    "id": "p-0155",
+    "name": "Lumen Sleeping Bag Lite",
+    "category": "outdoor",
+    "description": "A camping, insulated sleeping bag made of silicone, designed for small apartments.",
+    "tags": [
+      "camping",
+      "insulated",
+      "lightweight",
+      "waterproof"
+    ],
+    "price_cents": 175990,
+    "currency": "BRL",
+    "stock": 213,
+    "rating": 4.1
+  },
+  {
+    "id": "p-0156",
+    "name": "Cedar Sleeping Bag Plus",
+    "category": "outdoor",
+    "description": "A lightweight, waterproof sleeping bag made of oak, designed for busy mornings.",
+    "tags": [
+      "lightweight",
+      "waterproof"
+    ],
+    "price_cents": 33590,
+    "currency": "BRL",
+    "stock": 225,
+    "rating": 3.3
+  },
+  {
+    "id": "p-0157",
+    "name": "Orion Sleeping Bag S2",
+    "category": "outdoor",
+    "description": "A camping, waterproof sleeping bag made of cotton, designed for weekend projects.",
+    "tags": [
+      "camping",
+      "waterproof"
+    ],
+    "price_cents": 141290,
+    "currency": "BRL",
+    "stock": 164,
+    "rating": 4.5
+  },
+  {
+    "id": "p-0158",
+    "name": "Quartz Sleeping Bag Plus",
+    "category": "outdoor",
+    "description": "A camping, lightweight sleeping bag made of recycled plastic, designed for professionals.",
+    "tags": [
+      "camping",
+      "lightweight"
+    ],
+    "price_cents": 27990,
+    "currency": "BRL",
+    "stock": 0,
+    "rating": 2.8
+  },
+  {
+    "id": "p-0159",
+    "name": "Cedar Water Filter Classic",
+    "category": "outdoor",
+    "description": "A camping, trail water filter made of cotton, designed for busy mornings.",
+    "tags": [
+      "camping",
+      "trail",
+      "waterproof"
+    ],
+    "price_cents": 186390,
+    "currency": "BRL",
+    "stock": 47,
+    "rating": 3.8
+  },
+  {
+    "id": "p-0160",
+    "name": "Summit Backpack S2",
+    "category": "outdoor",
+    "description": "A camping, hiking backpack made of cotton, designed for everyday use.",
+    "tags": [
+      "camping",
+      "hiking",
+      "insulated"
+    ],
+    "price_cents": 214690,
+    "currency": "BRL",
+    "stock": 88,
+    "rating": 2.9
+  },
+  {
+    "id": "p-0161",
+    "name": "Summit Backpack Plus",
+    "category": "outdoor",
+    "description": "A insulated, lightweight backpack made of cotton, designed for small apartments.",
+    "tags": [
+      "insulated",
+      "lightweight",
+      "trail"
+    ],
+    "price_cents": 202990,
+    "currency": "BRL",
+    "stock": 135,
+    "rating": 3.5
+  },
+  {
+    "id": "p-0162",
+    "name": "Basalt Tent One",
+    "category": "outdoor",
+    "description": "A lightweight, trail tent made of aluminum, designed for quiet evenings.",
+    "tags": [
+      "lightweight",
+      "trail"
+    ],
+    "price_cents": 78690,
+    "currency": "BRL",
+    "stock": 0,
+    "rating": 4.9
+  },
+  {
+    "id": "p-0163",
+    "name": "Meridian Tent S2",
+    "category": "outdoor",
+    "description": "A lightweight, trail tent made of nylon, designed for quiet evenings.",
+    "tags": [
+      "lightweight",
+      "trail"
+    ],
+    "price_cents": 185190,
+    "currency": "BRL",
+    "stock": 229,
+    "rating": 3.3
+  },
+  {
+    "id": "p-0164",
+    "name": "Pioneer Tent One",
+    "category": "outdoor",
+    "description": "A trail, waterproof tent made of oak, designed for small apartments.",
+    "tags": [
+      "trail",
+      "waterproof"
+    ],
+    "price_cents": 233890,
+    "currency": "BRL",
+    "stock": 11,
+    "rating": 4.3
+  },
+  {
+    "id": "p-0165",
+    "name": "Summit Backpack X",
+    "category": "outdoor",
+    "description": "A camping, waterproof backpack made of silicone, designed for weekend projects.",
+    "tags": [
+      "camping",
+      "waterproof"
+    ],
+    "price_cents": 242790,
+    "currency": "BRL",
+    "stock": 215,
+    "rating": 4.7
+  },
+  {
+    "id": "p-0166",
+    "name": "Tidal Tent Air",
+    "category": "outdoor",
+    "description": "A camping, insulated tent made of bamboo, designed for families.",
+    "tags": [
+      "camping",
+      "insulated",
+      "waterproof"
+    ],
+    "price_cents": 87690,
+    "currency": "BRL",
+    "stock": 56,
+    "rating": 4.7
+  },
+  {
+    "id": "p-0167",
+    "name": "Quartz Backpack Pro",
+    "category": "outdoor",
+    "description": "A hiking, insulated backpack made of cotton, designed for beginners.",
+    "tags": [
+      "hiking",
+      "insulated",
+      "lightweight",
+      "trail"
+    ],
+    "price_cents": 160590,
+    "currency": "BRL",
+    "stock": 216,
+    "rating": 4.5
+  },
+  {
+    "id": "p-0168",
+    "name": "Cedar Tent Classic",
+    "category": "outdoor",
+    "description": "A hiking, lightweight tent made of cotton, designed for everyday use.",
+    "tags": [
+      "hiking",
+      "lightweight",
+      "waterproof"
+    ],
+    "price_cents": 146390,
+    "currency": "BRL",
+    "stock": 142,
+    "rating": 4.8
+  },
+  {
+    "id": "p-0169",
+    "name": "Ridge Water Filter S2",
+    "category": "outdoor",
+    "description": "A hiking, insulated water filter made of oak, designed for beginners.",
+    "tags": [
+      "hiking",
+      "insulated",
+      "lightweight",
+      "trail"
+    ],
+    "price_cents": 54590,
+    "currency": "BRL",
+    "stock": 93,
+    "rating": 2.7
+  },
+  {
+    "id": "p-0170",
+    "name": "Quartz Water Filter Max",
+    "category": "outdoor",
+    "description": "A camping, hiking water filter made of cotton, designed for small apartments.",
+    "tags": [
+      "camping",
+      "hiking",
+      "lightweight"
+    ],
+    "price_cents": 217290,
+    "currency": "BRL",
+    "stock": 247,
+    "rating": 4.8
+  },
+  {
+    "id": "p-0171",
+    "name": "Harbor Headlamp One",
+    "category": "outdoor",
+    "description": "A camping, lightweight headlamp made of recycled plastic, designed for professionals.",
+    "tags": [
+      "camping",
+      "lightweight",
+      "trail",
+      "waterproof"
+    ],
+    "price_cents": 215190,
+    "currency": "BRL",
+    "stock": 175,
+    "rating": 3.6
+  },
+  {
+    "id": "p-0172",
+    "name": "Ridge Sleeping Bag Lite",
+    "category": "outdoor",
+    "description": "A insulated, waterproof sleeping bag made of steel, designed for small apartments.",
+    "tags": [
+      "insulated",
+      "waterproof"
+    ],
+    "price_cents": 158690,
+    "currency": "BRL",
+    "stock": 71,
+    "rating": 4.0
+  },
+  {
+    "id": "p-0173",
+    "name": "Delta Headlamp S2",
+    "category": "outdoor",
+    "description": "A insulated, lightweight headlamp made of bamboo, designed for rainy days.",
+    "tags": [
+      "insulated",
+      "lightweight",
+      "waterproof"
+    ],
+    "price_cents": 170590,
+    "currency": "BRL",
+    "stock": 127,
+    "rating": 4.3
+  },
+  {
+    "id": "p-0174",
+    "name": "Willow Backpack X",
+    "category": "outdoor",
+    "description": "A camping, hiking backpack made of nylon, designed for professionals.",
+    "tags": [
+      "camping",
+      "hiking",
+      "insulated",
+      "lightweight"
+    ],
+    "price_cents": 205290,
+    "currency": "BRL",
+    "stock": 149,
+    "rating": 3.5
+  },
+  {
+    "id": "p-0175",
+    "name": "Umber Sleeping Bag Classic",
+    "category": "outdoor",
+    "description": "A camping, hiking sleeping bag made of silicone, designed for busy mornings.",
+    "tags": [
+      "camping",
+      "hiking",
+      "insulated",
+      "lightweight"
+    ],
+    "price_cents": 24790,
+    "currency": "BRL",
+    "stock": 182,
+    "rating": 3.9
+  },
+  {
+    "id": "p-0176",
+    "name": "Ridge Backpack Lite",
+    "category": "outdoor",
+    "description": "A camping, hiking backpack made of recycled plastic, designed for families.",
+    "tags": [
+      "camping",
+      "hiking",
+      "lightweight"
+    ],
+    "price_cents": 193290,
+    "currency": "BRL",
+    "stock": 27,
+    "rating": 4.0
+  },
+  {
+    "id": "p-0177",
+    "name": "Delta Tent One",
+    "category": "outdoor",
+    "description": "A camping, hiking tent made of silicone, designed for rainy days.",
+    "tags": [
+      "camping",
+      "hiking",
+      "insulated"
+    ],
+    "price_cents": 242890,
+    "currency": "BRL",
+    "stock": 45,
+    "rating": 4.9
+  },
+  {
+    "id": "p-0178",
+    "name": "Juniper Backpack Mini",
+    "category": "outdoor",
+    "description": "A camping, lightweight backpack made of aluminum, designed for busy mornings.",
+    "tags": [
+      "camping",
+      "lightweight",
+      "waterproof"
+    ],
+    "price_cents": 93590,
+    "currency": "BRL",
+    "stock": 220,
+    "rating": 2.6
+  },
+  {
+    "id": "p-0179",
+    "name": "Delta Tent Max",
+    "category": "outdoor",
+    "description": "A camping, insulated tent made of bamboo, designed for weekend projects.",
+    "tags": [
+      "camping",
+      "insulated",
+      "lightweight",
+      "waterproof"
+    ],
+    "price_cents": 93390,
+    "currency": "BRL",
+    "stock": 82,
+    "rating": 4.3
+  },
+  {
+    "id": "p-0180",
+    "name": "Ember Water Filter One",
+    "category": "outdoor",
+    "description": "A camping, hiking water filter made of cotton, designed for rainy days.",
+    "tags": [
+      "camping",
+      "hiking",
+      "lightweight",
+      "trail"
+    ],
+    "price_cents": 215990,
+    "currency": "BRL",
+    "stock": 161,
+    "rating": 3.3
+  },
+  {
+    "id": "p-0181",
+    "name": "Summit Headlamp Classic",
+    "category": "outdoor",
+    "description": "A camping, hiking headlamp made of oak, designed for everyday use.",
+    "tags": [
+      "camping",
+      "hiking",
+      "trail"
+    ],
+    "price_cents": 145990,
+    "currency": "BRL",
+    "stock": 210,
+    "rating": 2.9
+  },
+  {
+    "id": "p-0182",
+    "name": "Orion Sleeping Bag S2",
+    "category": "outdoor",
+    "description": "A camping, hiking sleeping bag made of nylon, designed for families.",
+    "tags": [
+      "camping",
+      "hiking",
+      "insulated",
+      "trail"
+    ],
+    "price_cents": 218890,
+    "currency": "BRL",
+    "stock": 0,
+    "rating": 3.4
+  },
+  {
+    "id": "p-0183",
+    "name": "Ember Sleeping Bag Pro",
+    "category": "outdoor",
+    "description": "A camping, hiking sleeping bag made of bamboo, designed for beginners.",
+    "tags": [
+      "camping",
+      "hiking",
+      "insulated",
+      "trail"
+    ],
+    "price_cents": 194590,
+    "currency": "BRL",
+    "stock": 25,
+    "rating": 3.1
+  },
+  {
+    "id": "p-0184",
+    "name": "Juniper Sleeping Bag X",
+    "category": "outdoor",
+    "description": "A hiking, waterproof sleeping bag made of steel, designed for weekend projects.",
+    "tags": [
+      "hiking",
+      "waterproof"
+    ],
+    "price_cents": 62890,
+    "currency": "BRL",
+    "stock": 3,
+    "rating": 2.8
+  },
+  {
+    "id": "p-0185",
+    "name": "Summit Water Filter Classic",
+    "category": "outdoor",
+    "description": "A trail, waterproof water filter made of silicone, designed for professionals.",
+    "tags": [
+      "trail",
+      "waterproof"
+    ],
+    "price_cents": 235390,
+    "currency": "BRL",
+    "stock": 29,
+    "rating": 3.9
+  },
+  {
+    "id": "p-0186",
+    "name": "Ridge Backpack Pro",
+    "category": "outdoor",
+    "description": "A camping, hiking backpack made of recycled plastic, designed for beginners.",
+    "tags": [
+      "camping",
+      "hiking",
+      "insulated",
+      "lightweight"
+    ],
+    "price_cents": 162090,
+    "currency": "BRL",
+    "stock": 216,
+    "rating": 4.0
+  },
+  {
+    "id": "p-0187",
+    "name": "Fjord Headlamp Mini",
+    "category": "outdoor",
+    "description": "A camping, hiking headlamp made of bamboo, designed for weekend projects.",
+    "tags": [
+      "camping",
+      "hiking",
+      "lightweight"
+    ],
+    "price_cents": 233390,
+    "currency": "BRL",
+    "stock": 40,
+    "rating": 3.1
+  },
+  {
+    "id": "p-0188",
+    "name": "Lumen Backpack S2",
+    "category": "outdoor",
+    "description": "A trail, waterproof backpack made of nylon, designed for long trips.",
+    "tags": [
+      "trail",
+      "waterproof"
+    ],
+    "price_cents": 7190,
+    "currency": "BRL",
+    "stock": 0,
+    "rating": 3.8
+  },
+  {
+    "id": "p-0189",
+    "name": "Aurora Tent Lite",
+    "category": "outdoor",
+    "description": "A camping, insulated tent made of recycled plastic, designed for everyday use.",
+    "tags": [
+      "camping",
+      "insulated",
+      "trail"
+    ],
+    "price_cents": 203390,
+    "currency": "BRL",
+    "stock": 241,
+    "rating": 3.9
+  },
+  {
+    "id": "p-0190",
+    "name": "Orion Tent Lite",
+    "category": "outdoor",
+    "description": "A hiking, insulated tent made of oak, designed for families.",
+    "tags": [
+      "hiking",
+      "insulated"
+    ],
+    "price_cents": 113090,
+    "currency": "BRL",
+    "stock": 209,
+    "rating": 3.4
+  },
+  {
+    "id": "p-0191",
+    "name": "Indigo Sleeping Bag One",
+    "category": "outdoor",
+    "description": "A camping, hiking sleeping bag made of silicone, designed for busy mornings.",
+    "tags": [
+      "camping",
+      "hiking",
+      "trail"
+    ],
+    "price_cents": 161190,
+    "currency": "BRL",
+    "stock": 0,
+    "rating": 3.4
+  },
+  {
+    "id": "p-0192",
+    "name": "Ridge Backpack Pro",
+    "category": "outdoor",
+    "description": "A camping, lightweight backpack made of cotton, designed for everyday use.",
+    "tags": [
+      "camping",
+      "lightweight",
+      "waterproof"
+    ],
+    "price_cents": 46590,
+    "currency": "BRL",
+    "stock": 172,
+    "rating": 3.1
+  },
+  {
+    "id": "p-0193",
+    "name": "Harbor Tent Mini",
+    "category": "outdoor",
+    "description": "A hiking, lightweight tent made of steel, designed for professionals.",
+    "tags": [
+      "hiking",
+      "lightweight",
+      "trail",
+      "waterproof"
+    ],
+    "price_cents": 119590,
+    "currency": "BRL",
+    "stock": 171,
+    "rating": 4.2
+  },
+  {
+    "id": "p-0194",
+    "name": "Basalt Headlamp Pro",
+    "category": "outdoor",
+    "description": "A trail, waterproof headlamp made of cotton, designed for small apartments.",
+    "tags": [
+      "trail",
+      "waterproof"
+    ],
+    "price_cents": 109190,
+    "currency": "BRL",
+    "stock": 109,
+    "rating": 2.6
+  },
+  {
+    "id": "p-0195",
+    "name": "Basalt Sleeping Bag X",
+    "category": "outdoor",
+    "description": "A camping, lightweight sleeping bag made of recycled plastic, designed for quiet evenings.",
+    "tags": [
+      "camping",
+      "lightweight",
+      "waterproof"
+    ],
+    "price_cents": 142290,
+    "currency": "BRL",
+    "stock": 250,
+    "rating": 3.3
+  },
+  {
+    "id": "p-0196",
+    "name": "Indigo Sleeping Bag X",
+    "category": "outdoor",
+    "description": "A insulated, lightweight sleeping bag made of nylon, designed for everyday use.",
+    "tags": [
+      "insulated",
+      "lightweight",
+      "trail",
+      "waterproof"
+    ],
+    "price_cents": 188990,
+    "currency": "BRL",
+    "stock": 7,
+    "rating": 4.1
+  },
+  {
+    "id": "p-0197",
+    "name": "Aurora Water Filter X",
+    "category": "outdoor",
+    "description": "A trail, waterproof water filter made of cotton, designed for beginners.",
+    "tags": [
+      "trail",
+      "waterproof"
+    ],
+    "price_cents": 228190,
+    "currency": "BRL",
+    "stock": 122,
+    "rating": 4.9
+  },
+  {
+    "id": "p-0198",
+    "name": "Granite Sleeping Bag Lite",
+    "category": "outdoor",
+    "description": "A camping, hiking sleeping bag made of aluminum, designed for busy mornings.",
+    "tags": [
+      "camping",
+      "hiking"
+    ],
+    "price_cents": 13490,
+    "currency": "BRL",
+    "stock": 218,
+    "rating": 4.3
+  },
+  {
+    "id": "p-0199",
+    "name": "Basalt Water Filter S2",
+    "category": "outdoor",
+    "description": "A hiking, insulated water filter made of bamboo, designed for beginners.",
+    "tags": [
+      "hiking",
+      "insulated"
+    ],
+    "price_cents": 36290,
+    "currency": "BRL",
+    "stock": 209,
+    "rating": 3.0
+  },
+  {
+    "id": "p-0200",
+    "name": "Orion Tent Pro",
+    "category": "outdoor",
+    "description": "A camping, insulated tent made of steel, designed for busy mornings.",
+    "tags": [
+      "camping",
+      "insulated",
+      "trail",
+      "waterproof"
+    ],
+    "price_cents": 3090,
+    "currency": "BRL",
+    "stock": 183,
+    "rating": 2.6
+  },
+  {
+    "id": "p-0201",
+    "name": "Juniper Foam Roller Lite",
+    "category": "fitness",
+    "description": "A adjustable, cardio foam roller made of cotton, designed for professionals.",
+    "tags": [
+      "adjustable",
+      "cardio"
+    ],
+    "price_cents": 9990,
+    "currency": "BRL",
+    "stock": 151,
+    "rating": 3.9
+  },
+  {
+    "id": "p-0202",
+    "name": "Ember Foam Roller One",
+    "category": "fitness",
+    "description": "A home-gym, non-slip foam roller made of oak, designed for small apartments.",
+    "tags": [
+      "home-gym",
+      "non-slip",
+      "recovery",
+      "strength"
+    ],
+    "price_cents": 82490,
+    "currency": "BRL",
+    "stock": 89,
+    "rating": 4.2
+  },
+  {
+    "id": "p-0203",
+    "name": "Harbor Yoga Mat Plus",
+    "category": "fitness",
+    "description": "A cardio, home-gym yoga mat made of silicone, designed for professionals.",
+    "tags": [
+      "cardio",
+      "home-gym",
+      "non-slip"
+    ],
+    "price_cents": 84490,
+    "currency": "BRL",
+    "stock": 181,
+    "rating": 3.4
+  },
+  {
+    "id": "p-0204",
+    "name": "Delta Yoga Mat Plus",
+    "category": "fitness",
+    "description": "A non-slip, recovery yoga mat made of silicone, designed for beginners.",
+    "tags": [
+      "non-slip",
+      "recovery",
+      "strength"
+    ],
+    "price_cents": 4390,
+    "currency": "BRL",
+    "stock": 2,
+    "rating": 2.7
+  },
+  {
+    "id": "p-0205",
+    "name": "Tidal Foam Roller X",
+    "category": "fitness",
+    "description": "A adjustable, home-gym foam roller made of recycled plastic, designed for busy mornings.",
+    "tags": [
+      "adjustable",
+      "home-gym",
+      "non-slip",
+      "recovery"
+    ],
+    "price_cents": 26190,
+    "currency": "BRL",
+    "stock": 138,
+    "rating": 4.2
+  },
+  {
+    "id": "p-0206",
+    "name": "Orion Dumbbell Set Classic",
+    "category": "fitness",
+    "description": "A cardio, home-gym dumbbell set made of silicone, designed for rainy days.",
+    "tags": [
+      "cardio",
+      "home-gym",
+      "recovery"
+    ],
+    "price_cents": 30490,
+    "currency": "BRL",
+    "stock": 232,
+    "rating": 4.4
+  },
+  {
+    "id": "p-0207",
+    "name": "Fjord Yoga Mat X",
+    "category": "fitness",
+    "description": "A adjustable, cardio yoga mat made of recycled plastic, designed for small apartments.",
+    "tags": [
+      "adjustable",
+      "cardio",
+      "home-gym"
+    ],
+    "price_cents": 81990,
+    "currency": "BRL",
+    "stock": 168,
+    "rating": 4.7
+  },
+  {
+    "id": "p-0208",
+    "name": "Basalt Jump Rope Pro",
+    "category": "fitness",
+    "description": "A home-gym, non-slip jump rope made of aluminum, designed for rainy days.",
+    "tags": [
+      "home-gym",
+      "non-slip",
+      "strength"
+    ],
+    "price_cents": 48190,
+    "currency": "BRL",
+    "stock": 188,
+    "rating": 3.1
+  },
+  {
+    "id": "p-0209",
+    "name": "Pioneer Foam Roller Max",
+    "category": "fitness",
+    "description": "A adjustable, cardio foam roller made of bamboo, designed for small apartments.",
+    "tags": [
+      "adjustable",
+      "cardio",
+      "strength"
+    ],
+    "price_cents": 34590,
+    "currency": "BRL",
+    "stock": 75,
+    "rating": 4.0
+  },
+  {
+    "id": "p-0210",
+    "name": "Willow Resistance Band Plus",
+    "category": "fitness",
+    "description": "A home-gym, non-slip resistance band made of cotton, designed for everyday use.",
+    "tags": [
+      "home-gym",
+      "non-slip",
+      "strength"
+    ],
+    "price_cents": 63790,
+    "currency": "BRL",
+    "stock": 32,
+    "rating": 2.6
+  },
+  {
+    "id": "p-0211",
+    "name": "Nimbus Yoga Mat Air",
+    "category": "fitness",
+    "description": "A cardio, strength yoga mat made of bamboo, designed for small apartments.",
+    "tags": [
+      "cardio",
+      "strength"
+    ],
+    "price_cents": 6290,
+    "currency": "BRL",
+    "stock": 100,
+    "rating": 4.3
+  },
+  {
+    "id": "p-0212",
+    "name": "Ridge Yoga Mat Max",
+    "category": "fitness",
+    "description": "A cardio, home-gym yoga mat made of nylon, designed for beginners.",
+    "tags": [
+      "cardio",
+      "home-gym",
+      "non-slip",
+      "recovery"
+    ],
+    "price_cents": 14890,
+    "currency": "BRL",
+    "stock": 132,
+    "rating": 4.1
+  },
+  {
+    "id": "p-0213",
+    "name": "Cedar Dumbbell Set Air",
+    "category": "fitness",
+    "description": "A adjustable, non-slip dumbbell set made of aluminum, designed for quiet evenings.",
+    "tags": [
+      "adjustable",
+      "non-slip"
+    ],
+    "price_cents": 12490,
+    "currency": "BRL",
+    "stock": 84,
+    "rating": 4.3
+  },
+  {
+    "id": "p-0214",
+    "name": "Kestrel Jump Rope Plus",
+    "category": "fitness",
+    "description": "A adjustable, strength jump rope made of steel, designed for weekend projects.",
+    "tags": [
+      "adjustable",
+      "strength"
+    ],
+    "price_cents": 68090,
+    "currency": "BRL",
+    "stock": 0,
+    "rating": 2.8
+  },
+  {
+    "id": "p-0215",
+    "name": "Ember Foam Roller Mini",
+    "category": "fitness",
+    "description": "A adjustable, cardio foam roller made of nylon, designed for weekend projects.",
+    "tags": [
+      "adjustable",
+      "cardio",
+      "home-gym",
+      "strength"
+    ],
+    "price_cents": 68890,
+    "currency": "BRL",
+    "stock": 69,
+    "rating": 3.8
+  },
+  {
+    "id": "p-0216",
+    "name": "Orion Foam Roller Plus",
+    "category": "fitness",
+    "description": "A non-slip, recovery foam roller made of cotton, designed for families.",
+    "tags": [
+      "non-slip",
+      "recovery"
+    ],
+    "price_cents": 19690,
+    "currency": "BRL",
+    "stock": 30,
+    "rating": 3.7
+  },
+  {
+    "id": "p-0217",
+    "name": "Basalt Jump Rope One",
+    "category": "fitness",
+    "description": "A cardio, home-gym jump rope made of oak, designed for professionals.",
+    "tags": [
+      "cardio",
+      "home-gym",
+      "non-slip",
+      "recovery"
+    ],
+    "price_cents": 72790,
+    "currency": "BRL",
+    "stock": 0,
+    "rating": 3.0
+  },
+  {
+    "id": "p-0218",
+    "name": "Juniper Dumbbell Set Plus",
+    "category": "fitness",
+    "description": "A cardio, non-slip dumbbell set made of aluminum, designed for small apartments.",
+    "tags": [
+      "cardio",
+      "non-slip",
+      "recovery"
+    ],
+    "price_cents": 76890,
+    "currency": "BRL",
+    "stock": 124,
+    "rating": 3.8
+  },
+  {
+    "id": "p-0219",
+    "name": "Quartz Foam Roller Air",
+    "category": "fitness",
+    "description": "A adjustable, recovery foam roller made of oak, designed for small apartments.",
+    "tags": [
+      "adjustable",
+      "recovery",
+      "strength"
+    ],
+    "price_cents": 8990,
+    "currency": "BRL",
+    "stock": 0,
+    "rating": 2.8
+  },
+  {
+    "id": "p-0220",
+    "name": "Fjord Jump Rope Plus",
+    "category": "fitness",
+    "description": "A cardio, non-slip jump rope made of aluminum, designed for professionals.",
+    "tags": [
+      "cardio",
+      "non-slip",
+      "recovery",
+      "strength"
+    ],
+    "price_cents": 55690,
+    "currency": "BRL",
+    "stock": 218,
+    "rating": 3.1
+  },
+  {
+    "id": "p-0221",
+    "name": "Harbor Jump Rope Plus",
+    "category": "fitness",
+    "description": "A home-gym, non-slip jump rope made of steel, designed for busy mornings.",
+    "tags": [
+      "home-gym",
+      "non-slip",
+      "strength"
+    ],
+    "price_cents": 84890,
+    "currency": "BRL",
+    "stock": 215,
+    "rating": 4.5
+  },
+  {
+    "id": "p-0222",
+    "name": "Lumen Jump Rope Mini",
+    "category": "fitness",
+    "description": "A adjustable, cardio jump rope made of cotton, designed for beginners.",
+    "tags": [
+      "adjustable",
+      "cardio",
+      "recovery",
+      "strength"
+    ],
+    "price_cents": 58190,
+    "currency": "BRL",
+    "stock": 99,
+    "rating": 4.1
+  },
+  {
+    "id": "p-0223",
+    "name": "Lumen Yoga Mat Lite",
+    "category": "fitness",
+    "description": "A cardio, home-gym yoga mat made of silicone, designed for small apartments.",
+    "tags": [
+      "cardio",
+      "home-gym",
+      "non-slip"
+    ],
+    "price_cents": 41690,
+    "currency": "BRL",
+    "stock": 60,
+    "rating": 3.5
+  },
+  {
+    "id": "p-0224",
+    "name": "Pioneer Yoga Mat Air",
+    "category": "fitness",
+    "description": "A adjustable, cardio yoga mat made of nylon, designed for busy mornings.",
+    "tags": [
+      "adjustable",
+      "cardio",
+      "recovery"
+    ],
+    "price_cents": 47690,
+    "currency": "BRL",
+    "stock": 17,
+    "rating": 4.1
+  },
+  {
+    "id": "p-0225",
+    "name": "Kestrel Dumbbell Set Lite",
+    "category": "fitness",
+    "description": "A adjustable, cardio dumbbell set made of bamboo, designed for rainy days.",
+    "tags": [
+      "adjustable",
+      "cardio",
+      "home-gym"
+    ],
+    "price_cents": 58090,
+    "currency": "BRL",
+    "stock": 30,
+    "rating": 4.3
+  },
+  {
+    "id": "p-0226",
+    "name": "Meridian Resistance Band S2",
+    "category": "fitness",
+    "description": "A cardio, home-gym resistance band made of bamboo, designed for beginners.",
+    "tags": [
+      "cardio",
+      "home-gym",
+      "recovery"
+    ],
+    "price_cents": 94090,
+    "currency": "BRL",
+    "stock": 240,
+    "rating": 2.8
+  },
+  {
+    "id": "p-0227",
+    "name": "Willow Foam Roller Plus",
+    "category": "fitness",
+    "description": "A adjustable, home-gym foam roller made of silicone, designed for rainy days.",
+    "tags": [
+      "adjustable",
+      "home-gym",
+      "non-slip",
+      "strength"
+    ],
+    "price_cents": 16890,
+    "currency": "BRL",
+    "stock": 69,
+    "rating": 4.4
+  },
+  {
+    "id": "p-0228",
+    "name": "Willow Foam Roller Lite",
+    "category": "fitness",
+    "description": "A adjustable, recovery foam roller made of nylon, designed for weekend projects.",
+    "tags": [
+      "adjustable",
+      "recovery"
+    ],
+    "price_cents": 50890,
+    "currency": "BRL",
+    "stock": 140,
+    "rating": 4.7
+  },
+  {
+    "id": "p-0229",
+    "name": "Basalt Dumbbell Set Plus",
+    "category": "fitness",
+    "description": "A adjustable, home-gym dumbbell set made of recycled plastic, designed for long trips.",
+    "tags": [
+      "adjustable",
+      "home-gym",
+      "recovery"
+    ],
+    "price_cents": 97190,
+    "currency": "BRL",
+    "stock": 228,
+    "rating": 2.9
+  },
+  {
+    "id": "p-0230",
+    "name": "Meridian Resistance Band X",
+    "category": "fitness",
+    "description": "A non-slip, recovery resistance band made of recycled plastic, designed for everyday use.",
+    "tags": [
+      "non-slip",
+      "recovery",
+      "strength"
+    ],
+    "price_cents": 23390,
+    "currency": "BRL",
+    "stock": 18,
+    "rating": 3.8
+  },
+  {
+    "id": "p-0231",
+    "name": "Summit Foam Roller Lite",
+    "category": "fitness",
+    "description": "A adjustable, home-gym foam roller made of steel, designed for small apartments.",
+    "tags": [
+      "adjustable",
+      "home-gym",
+      "non-slip"
+    ],
+    "price_cents": 27090,
+    "currency": "BRL",
+    "stock": 29,
+    "rating": 3.9
+  },
+  {
+    "id": "p-0232",
+    "name": "Aurora Foam Roller S2",
+    "category": "fitness",
+    "description": "A cardio, non-slip foam roller made of bamboo, designed for everyday use.",
+    "tags": [
+      "cardio",
+      "non-slip",
+      "recovery"
+    ],
+    "price_cents": 30890,
+    "currency": "BRL",
+    "stock": 0,
+    "rating": 4.4
+  },
+  {
+    "id": "p-0233",
+    "name": "Ember Resistance Band Lite",
+    "category": "fitness",
+    "description": "A adjustable, strength resistance band made of oak, designed for small apartments.",
+    "tags": [
+      "adjustable",
+      "strength"
+    ],
+    "price_cents": 66090,
+    "currency": "BRL",
+    "stock": 0,
+    "rating": 4.0
+  },
+  {
+    "id": "p-0234",
+    "name": "Summit Resistance Band One",
+    "category": "fitness",
+    "description": "A cardio, home-gym resistance band made of cotton, designed for quiet evenings.",
+    "tags": [
+      "cardio",
+      "home-gym",
+      "non-slip",
+      "recovery"
+    ],
+    "price_cents": 95390,
+    "currency": "BRL",
+    "stock": 165,
+    "rating": 2.7
+  },
+  {
+    "id": "p-0235",
+    "name": "Vertex Resistance Band Classic",
+    "category": "fitness",
+    "description": "A home-gym, strength resistance band made of cotton, designed for weekend projects.",
+    "tags": [
+      "home-gym",
+      "strength"
+    ],
+    "price_cents": 34490,
+    "currency": "BRL",
+    "stock": 52,
+    "rating": 4.9
+  },
+  {
+    "id": "p-0236",
+    "name": "Nimbus Jump Rope Max",
+    "category": "fitness",
+    "description": "A adjustable, cardio jump rope made of nylon, designed for rainy days.",
+    "tags": [
+      "adjustable",
+      "cardio",
+      "recovery",
+      "strength"
+    ],
+    "price_cents": 13790,
+    "currency": "BRL",
+    "stock": 135,
+    "rating": 3.7
+  },
+  {
+    "id": "p-0237",
+    "name": "Quartz Jump Rope Lite",
+    "category": "fitness",
+    "description": "A adjustable, cardio jump rope made of bamboo, designed for small apartments.",
+    "tags": [
+      "adjustable",
+      "cardio",
+      "home-gym",
+      "non-slip"
+    ],
+    "price_cents": 80590,
+    "currency": "BRL",
+    "stock": 129,
+    "rating": 3.2
+  },
+  {
+    "id": "p-0238",
+    "name": "Cedar Dumbbell Set Max",
+    "category": "fitness",
+    "description": "A home-gym, non-slip dumbbell set made of steel, designed for small apartments.",
+    "tags": [
+      "home-gym",
+      "non-slip",
+      "recovery",
+      "strength"
+    ],
+    "price_cents": 27890,
+    "currency": "BRL",
+    "stock": 189,
+    "rating": 3.5
+  },
+  {
+    "id": "p-0239",
+    "name": "Lumen Foam Roller Lite",
+    "category": "fitness",
+    "description": "A home-gym, recovery foam roller made of oak, designed for busy mornings.",
+    "tags": [
+      "home-gym",
+      "recovery"
+    ],
+    "price_cents": 62890,
+    "currency": "BRL",
+    "stock": 6,
+    "rating": 4.8
+  },
+  {
+    "id": "p-0240",
+    "name": "Summit Jump Rope Max",
+    "category": "fitness",
+    "description": "A adjustable, non-slip jump rope made of bamboo, designed for long trips.",
+    "tags": [
+      "adjustable",
+      "non-slip",
+      "recovery",
+      "strength"
+    ],
+    "price_cents": 87890,
+    "currency": "BRL",
+    "stock": 42,
+    "rating": 4.6
+  },
+  {
+    "id": "p-0241",
+    "name": "Indigo Yoga Mat Lite",
+    "category": "fitness",
+    "description": "A non-slip, strength yoga mat made of steel, designed for beginners.",
+    "tags": [
+      "non-slip",
+      "strength"
+    ],
+    "price_cents": 92490,
+    "currency": "BRL",
+    "stock": 182,
+    "rating": 4.2
+  },
+  {
+    "id": "p-0242",
+    "name": "Vertex Foam Roller Air",
+    "category": "fitness",
+    "description": "A cardio, home-gym foam roller made of recycled plastic, designed for everyday use.",
+    "tags": [
+      "cardio",
+      "home-gym",
+      "strength"
+    ],
+    "price_cents": 66890,
+    "currency": "BRL",
+    "stock": 77,
+    "rating": 3.6
+  },
+  {
+    "id": "p-0243",
+    "name": "Tidal Resistance Band S2",
+    "category": "fitness",
+    "description": "A adjustable, non-slip resistance band made of nylon, designed for rainy days.",
+    "tags": [
+      "adjustable",
+      "non-slip",
+      "strength"
+    ],
+    "price_cents": 83090,
+    "currency": "BRL",
+    "stock": 180,
+    "rating": 4.0
+  },
+  {
+    "id": "p-0244",
+    "name": "Ember Foam Roller Lite",
+    "category": "fitness",
+    "description": "A cardio, home-gym foam roller made of aluminum, designed for beginners.",
+    "tags": [
+      "cardio",
+      "home-gym",
+      "recovery"
+    ],
+    "price_cents": 26790,
+    "currency": "BRL",
+    "stock": 129,
+    "rating": 4.7
+  },
+  {
+    "id": "p-0245",
+    "name": "Granite Jump Rope X",
+    "category": "fitness",
+    "description": "A adjustable, recovery jump rope made of recycled plastic, designed for weekend projects.",
+    "tags": [
+      "adjustable",
+      "recovery"
+    ],
+    "price_cents": 85890,
+    "currency": "BRL",
+    "stock": 13,
+    "rating": 4.3
+  },
+  {
+    "id": "p-0246",
+    "name": "Granite Resistance Band S2",
+    "category": "fitness",
+    "description": "A adjustable, cardio resistance band made of cotton, designed for everyday use.",
+    "tags": [
+      "adjustable",
+      "cardio"
+    ],
+    "price_cents": 67890,
+    "currency": "BRL",
+    "stock": 245,
+    "rating": 4.6
+  },
+  {
+    "id": "p-0247",
+    "name": "Aurora Foam Roller S2",
+    "category": "fitness",
+    "description": "A adjustable, non-slip foam roller made of steel, designed for everyday use.",
+    "tags": [
+      "adjustable",
+      "non-slip",
+      "strength"
+    ],
+    "price_cents": 78290,
+    "currency": "BRL",
+    "stock": 193,
+    "rating": 3.3
+  },
+  {
+    "id": "p-0248",
+    "name": "Kestrel Resistance Band Pro",
+    "category": "fitness",
+    "description": "A adjustable, cardio resistance band made of nylon, designed for rainy days.",
+    "tags": [
+      "adjustable",
+      "cardio"
+    ],
+    "price_cents": 97090,
+    "currency": "BRL",
+    "stock": 189,
+    "rating": 4.2
+  },
+  {
+    "id": "p-0249",
+    "name": "Basalt Yoga Mat Max",
+    "category": "fitness",
+    "description": "A adjustable, cardio yoga mat made of steel, designed for busy mornings.",
+    "tags": [
+      "adjustable",
+      "cardio",
+      "non-slip",
+      "strength"
+    ],
+    "price_cents": 98190,
+    "currency": "BRL",
+    "stock": 207,
+    "rating": 3.2
+  },
+  {
+    "id": "p-0250",
+    "name": "Kestrel Yoga Mat Pro",
+    "category": "fitness",
+    "description": "A cardio, home-gym yoga mat made of cotton, designed for rainy days.",
+    "tags": [
+      "cardio",
+      "home-gym",
+      "strength"
+    ],
+    "price_cents": 14790,
+    "currency": "BRL",
+    "stock": 165,
+    "rating": 3.2
+  },
+  {
+    "id": "p-0251",
+    "name": "Indigo Novel Max",
+    "category": "books",
+    "description": "A bestseller, illustrated novel made of oak, designed for weekend projects.",
+    "tags": [
+      "bestseller",
+      "illustrated",
+      "learning",
+      "travel"
+    ],
+    "price_cents": 17590,
+    "currency": "BRL",
+    "stock": 249,
+    "rating": 2.5
+  },
+  {
+    "id": "p-0252",
+    "name": "Delta Atlas S2",
+    "category": "books",
+    "description": "A bestseller, hardcover atlas made of steel, designed for weekend projects.",
+    "tags": [
+      "bestseller",
+      "hardcover",
+      "illustrated",
+      "learning"
+    ],
+    "price_cents": 9490,
+    "currency": "BRL",
+    "stock": 129,
+    "rating": 2.8
+  },
+  {
+    "id": "p-0253",
+    "name": "Delta Field Guide Lite",
+    "category": "books",
+    "description": "A illustrated, learning field guide made of oak, designed for everyday use.",
+    "tags": [
+      "illustrated",
+      "learning"
+    ],
+    "price_cents": 19690,
+    "currency": "BRL",
+    "stock": 30,
+    "rating": 3.5
+  },
+  {
+    "id": "p-0254",
+    "name": "Quartz Field Guide Air",
+    "category": "books",
+    "description": "A bestseller, illustrated field guide made of cotton, designed for long trips.",
+    "tags": [
+      "bestseller",
+      "illustrated"
+    ],
+    "price_cents": 7990,
+    "currency": "BRL",
+    "stock": 230,
+    "rating": 4.1
+  },
+  {
+    "id": "p-0255",
+    "name": "Vertex Atlas Plus",
+    "category": "books",
+    "description": "A bestseller, hardcover atlas made of aluminum, designed for weekend projects.",
+    "tags": [
+      "bestseller",
+      "hardcover",
+      "learning",
+      "paperback"
+    ],
+    "price_cents": 6390,
+    "currency": "BRL",
+    "stock": 102,
+    "rating": 4.5
+  },
+  {
+    "id": "p-0256",
+    "name": "Pioneer Cookbook Air",
+    "category": "books",
+    "description": "A bestseller, travel cookbook made of aluminum, designed for rainy days.",
+    "tags": [
+      "bestseller",
+      "travel"
+    ],
+    "price_cents": 10290,
+    "currency": "BRL",
+    "stock": 169,
+    "rating": 4.8
+  },
+  {
+    "id": "p-0257",
+    "name": "Ridge Atlas Air",
+    "category": "books",
+    "description": "A bestseller, learning atlas made of oak, designed for weekend projects.",
+    "tags": [
+      "bestseller",
+      "learning",
+      "paperback"
+    ],
+    "price_cents": 18190,
+    "currency": "BRL",
+    "stock": 230,
+    "rating": 4.3
+  },
+  {
+    "id": "p-0258",
+    "name": "Indigo Novel Classic",
+    "category": "books",
+    "description": "A bestseller, hardcover novel made of nylon, designed for long trips.",
+    "tags": [
+      "bestseller",
+      "hardcover",
+      "travel"
+    ],
+    "price_cents": 9790,
+    "currency": "BRL",
+    "stock": 81,
+    "rating": 3.6
+  },
+  {
+    "id": "p-0259",
+    "name": "Meridian Atlas Classic",
+    "category": "books",
+    "description": "A learning, travel atlas made of silicone, designed for long trips.",
+    "tags": [
+      "learning",
+      "travel"
+    ],
+    "price_cents": 10990,
+    "currency": "BRL",
+    "stock": 184,
+    "rating": 2.6
+  },
+  {
+    "id": "p-0260",
+    "name": "Orion Atlas Plus",
+    "category": "books",
+    "description": "A bestseller, paperback atlas made of oak, designed for professionals.",
+    "tags": [
+      "bestseller",
+      "paperback",
+      "travel"
+    ],
+    "price_cents": 15490,
+    "currency": "BRL",
+    "stock": 138,
+    "rating": 2.6
+  },
+  {
+    "id": "p-0261",
+    "name": "Meridian Field Guide Max",
+    "category": "books",
+    "description": "A bestseller, learning field guide made of oak, designed for families.",
+    "tags": [
+      "bestseller",
+      "learning",
+      "paperback"
+    ],
+    "price_cents": 5590,
+    "currency": "BRL",
+    "stock": 102,
+    "rating": 4.6
+  },
+  {
+    "id": "p-0262",
+    "name": "Umber Novel X",
+    "category": "books",
+    "description": "A learning, travel novel made of recycled plastic, designed for long trips.",
+    "tags": [
+      "learning",
+      "travel"
+    ],
+    "price_cents": 3990,
+    "currency": "BRL",
+    "stock": 188,
+    "rating": 3.3
+  },
+  {
+    "id": "p-0263",
+    "name": "Basalt Field Guide S2",
+    "category": "books",
+    "description": "A illustrated, learning field guide made of aluminum, designed for busy mornings.",
+    "tags": [
+      "illustrated",
+      "learning",
+      "travel"
+    ],
+    "price_cents": 5690,
+    "currency": "BRL",
+    "stock": 110,
+    "rating": 4.2
+  },
+  {
+    "id": "p-0264",
+    "name": "Indigo Field Guide Pro",
+    "category": "books",
+    "description": "A bestseller, hardcover field guide made of recycled plastic, designed for quiet evenings.",
+    "tags": [
+      "bestseller",
+      "hardcover",
+      "illustrated",
+      "travel"
+    ],
+    "price_cents": 19090,
+    "currency": "BRL",
+    "stock": 91,
+    "rating": 3.0
+  },
+  {
+    "id": "p-0265",
+    "name": "Cedar Field Guide Air",
+    "category": "books",
+    "description": "A hardcover, illustrated field guide made of nylon, designed for long trips.",
+    "tags": [
+      "hardcover",
+      "illustrated",
+      "paperback",
+      "travel"
+    ],
+    "price_cents": 13490,
+    "currency": "BRL",
+    "stock": 97,
+    "rating": 4.2
+  },
+  {
+    "id": "p-0266",
+    "name": "Cedar Cookbook Plus",
+    "category": "books",
+    "description": "A bestseller, illustrated cookbook made of cotton, designed for professionals.",
+    "tags": [
+      "bestseller",
+      "illustrated",
+      "paperback",
+      "travel"
+    ],
+    "price_cents": 2990,
+    "currency": "BRL",
+    "stock": 102,
+    "rating": 4.2
+  },
+  {
+    "id": "p-0267",
+    "name": "Tidal Cookbook One",
+    "category": "books",
+    "description": "A hardcover, travel cookbook made of aluminum, designed for weekend projects.",
+    "tags": [
+      "hardcover",
+      "travel"
+    ],
+    "price_cents": 5890,
+    "currency": "BRL",
+    "stock": 159,
+    "rating": 2.6
+  },
+  {
+    "id": "p-0268",
+    "name": "Lumen Workbook Mini",
+    "category": "books",
+    "description": "A illustrated, paperback workbook made of steel, designed for weekend projects.",
+    "tags": [
+      "illustrated",
+      "paperback"
+    ],
+    "price_cents": 16890,
+    "currency": "BRL",
+    "stock": 125,
+    "rating": 3.4
+  },
+  {
+    "id": "p-0269",
+    "name": "Willow Novel X",
+    "category": "books",
+    "description": "A hardcover, illustrated novel made of oak, designed for quiet evenings.",
+    "tags": [
+      "hardcover",
+      "illustrated",
+      "travel"
+    ],
+    "price_cents": 12490,
+    "currency": "BRL",
+    "stock": 135,
+    "rating": 2.7
+  },
+  {
+    "id": "p-0270",
+    "name": "Umber Cookbook Lite",
+    "category": "books",
+    "description": "A illustrated, learning cookbook made of silicone, designed for long trips.",
+    "tags": [
+      "illustrated",
+      "learning",
+      "travel"
+    ],
+    "price_cents": 8390,
+    "currency": "BRL",
+    "stock": 241,
+    "rating": 4.8
+  },
+  {
+    "id": "p-0271",
+    "name": "Granite Atlas Plus",
+    "category": "books",
+    "description": "A hardcover, travel atlas made of silicone, designed for weekend projects.",
+    "tags": [
+      "hardcover",
+      "travel"
+    ],
+    "price_cents": 13790,
+    "currency": "BRL",
+    "stock": 14,
+    "rating": 3.5
+  },
+  {
+    "id": "p-0272",
+    "name": "Granite Cookbook Max",
+    "category": "books",
+    "description": "A bestseller, illustrated cookbook made of cotton, designed for professionals.",
+    "tags": [
+      "bestseller",
+      "illustrated",
+      "paperback",
+      "travel"
+    ],
+    "price_cents": 7790,
+    "currency": "BRL",
+    "stock": 164,
+    "rating": 3.8
+  },
+  {
+    "id": "p-0273",
+    "name": "Basalt Workbook Classic",
+    "category": "books",
+    "description": "A bestseller, hardcover workbook made of silicone, designed for beginners.",
+    "tags": [
+      "bestseller",
+      "hardcover",
+      "illustrated",
+      "paperback"
+    ],
+    "price_cents": 17390,
+    "currency": "BRL",
+    "stock": 42,
+    "rating": 3.3
+  },
+  {
+    "id": "p-0274",
+    "name": "Pioneer Atlas Pro",
+    "category": "books",
+    "description": "A bestseller, illustrated atlas made of nylon, designed for families.",
+    "tags": [
+      "bestseller",
+      "illustrated"
+    ],
+    "price_cents": 8590,
+    "currency": "BRL",
+    "stock": 47,
+    "rating": 2.6
+  },
+  {
+    "id": "p-0275",
+    "name": "Indigo Atlas Mini",
+    "category": "books",
+    "description": "A bestseller, hardcover atlas made of nylon, designed for busy mornings.",
+    "tags": [
+      "bestseller",
+      "hardcover",
+      "illustrated",
+      "travel"
+    ],
+    "price_cents": 7790,
+    "currency": "BRL",
+    "stock": 241,
+    "rating": 3.8
+  },
+  {
+    "id": "p-0276",
+    "name": "Granite Cookbook Pro",
+    "category": "books",
+    "description": "A bestseller, illustrated cookbook made of aluminum, designed for weekend projects.",
+    "tags": [
+      "bestseller",
+      "illustrated",
+      "learning",
+      "travel"
+    ],
+    "price_cents": 4690,
+    "currency": "BRL",
+    "stock": 122,
+    "rating": 4.9
+  },
+  {
+    "id": "p-0277",
+    "name": "Orion Workbook Plus",
+    "category": "books",
+    "description": "A hardcover, illustrated workbook made of oak, designed for quiet evenings.",
+    "tags": [
+      "hardcover",
+      "illustrated",
+      "paperback",
+      "travel"
+    ],
+    "price_cents": 11390,
+    "currency": "BRL",
+    "stock": 1,
+    "rating": 3.0
+  },
+  {
+    "id": "p-0278",
+    "name": "Granite Atlas Plus",
+    "category": "books",
+    "description": "A hardcover, learning atlas made of silicone, designed for weekend projects.",
+    "tags": [
+      "hardcover",
+      "learning"
+    ],
+    "price_cents": 19190,
+    "currency": "BRL",
+    "stock": 117,
+    "rating": 3.6
+  },
+  {
+    "id": "p-0279",
+    "name": "Basalt Novel Mini",
+    "category": "books",
+    "description": "A hardcover, learning novel made of nylon, designed for small apartments.",
+    "tags": [
+      "hardcover",
+      "learning",
+      "paperback",
+      "travel"
+    ],
+    "price_cents": 15990,
+    "currency": "BRL",
+    "stock": 232,
+    "rating": 4.8
+  },
+  {
+    "id": "p-0280",
+    "name": "Juniper Atlas X",
+    "category": "books",
+    "description": "A hardcover, travel atlas made of bamboo, designed for professionals.",
+    "tags": [
+      "hardcover",
+      "travel"
+    ],
+    "price_cents": 12590,
+    "currency": "BRL",
+    "stock": 114,
+    "rating": 2.9
+  },
+  {
+    "id": "p-0281",
+    "name": "Vertex Field Guide S2",
+    "category": "books",
+    "description": "A bestseller, illustrated field guide made of oak, designed for everyday use.",
+    "tags": [
+      "bestseller",
+      "illustrated",
+      "paperback"
+    ],
+    "price_cents": 5890,
+    "currency": "BRL",
+    "stock": 116,
+    "rating": 3.3
+  },
+  {
+    "id": "p-0282",
+    "name": "Granite Atlas X",
+    "category": "books",
+    "description": "A bestseller, hardcover atlas made of oak, designed for beginners.",
+    "tags": [
+      "bestseller",
+      "hardcover"
+    ],
+    "price_cents": 15790,
+    "currency": "BRL",
+    "stock": 224,
+    "rating": 4.2
+  },
+  {
+    "id": "p-0283",
+    "name": "Aurora Cookbook Max",
+    "category": "books",
+    "description": "A hardcover, illustrated cookbook made of nylon, designed for rainy days.",
+    "tags": [
+      "hardcover",
+      "illustrated",
+      "learning",
+      "travel"
+    ],
+    "price_cents": 8290,
+    "currency": "BRL",
+    "stock": 99,
+    "rating": 4.0
+  },
+  {
+    "id": "p-0284",
+    "name": "Ridge Field Guide One",
+    "category": "books",
+    "description": "A bestseller, learning field guide made of recycled plastic, designed for everyday use.",
+    "tags": [
+      "bestseller",
+      "learning",
+      "travel"
+    ],
+    "price_cents": 10790,
+    "currency": "BRL",
+    "stock": 15,
+    "rating": 3.2
+  },
+  {
+    "id": "p-0285",
+    "name": "Quartz Atlas S2",
+    "category": "books",
+    "description": "A bestseller, hardcover atlas made of recycled plastic, designed for weekend projects.",
+    "tags": [
+      "bestseller",
+      "hardcover",
+      "learning"
+    ],
+    "price_cents": 9790,
+    "currency": "BRL",
+    "stock": 0,
+    "rating": 2.7
+  },
+  {
+    "id": "p-0286",
+    "name": "Ridge Workbook Classic",
+    "category": "books",
+    "description": "A illustrated, learning workbook made of aluminum, designed for rainy days.",
+    "tags": [
+      "illustrated",
+      "learning",
+      "paperback",
+      "travel"
+    ],
+    "price_cents": 19490,
+    "currency": "BRL",
+    "stock": 245,
+    "rating": 3.1
+  },
+  {
+    "id": "p-0287",
+    "name": "Juniper Workbook Mini",
+    "category": "books",
+    "description": "A hardcover, illustrated workbook made of steel, designed for busy mornings.",
+    "tags": [
+      "hardcover",
+      "illustrated",
+      "learning"
+    ],
+    "price_cents": 2190,
+    "currency": "BRL",
+    "stock": 196,
+    "rating": 3.8
+  },
+  {
+    "id": "p-0288",
+    "name": "Indigo Field Guide Mini",
+    "category": "books",
+    "description": "A bestseller, paperback field guide made of oak, designed for busy mornings.",
+    "tags": [
+      "bestseller",
+      "paperback",
+      "travel"
+    ],
+    "price_cents": 11190,
+    "currency": "BRL",
+    "stock": 207,
+    "rating": 3.5
+  },
+  {
+    "id": "p-0289",
+    "name": "Willow Workbook Max",
+    "category": "books",
+    "description": "A bestseller, learning workbook made of nylon, designed for professionals.",
+    "tags": [
+      "bestseller",
+      "learning",
+      "travel"
+    ],
+    "price_cents": 3890,
+    "currency": "BRL",
+    "stock": 206,
+    "rating": 3.2
+  },
+  {
+    "id": "p-0290",
+    "name": "Aurora Cookbook Lite",
+    "category": "books",
+    "description": "A hardcover, learning cookbook made of bamboo, designed for small apartments.",
+    "tags": [
+      "hardcover",
+      "learning",
+      "travel"
+    ],
+    "price_cents": 13890,
+    "currency": "BRL",
+    "stock": 3,
+    "rating": 4.4
+  },
+  {
+    "id": "p-0291",
+    "name": "Umber Field Guide Plus",
+    "category": "books",
+    "description": "A bestseller, hardcover field guide made of recycled plastic, designed for everyday use.",
+    "tags": [
+      "bestseller",
+      "hardcover",
+      "learning"
+    ],
+    "price_cents": 16790,
+    "currency": "BRL",
+    "stock": 57,
+    "rating": 4.9
+  },
+  {
+    "id": "p-0292",
+    "name": "Meridian Atlas Classic",
+    "category": "books",
+    "description": "A illustrated, paperback atlas made of cotton, designed for families.",
+    "tags": [
+      "illustrated",
+      "paperback",
+      "travel"
+    ],
+    "price_cents": 4790,
+    "currency": "BRL",
+    "stock": 60,
+    "rating": 4.1
+  },
+  {
+    "id": "p-0293",
+    "name": "Basalt Novel Mini",
+    "category": "books",
+    "description": "A learning, travel novel made of nylon, designed for everyday use.",
+    "tags": [
+      "learning",
+      "travel"
+    ],
+    "price_cents": 17590,
+    "currency": "BRL",
+    "stock": 96,
+    "rating": 3.0
+  },
+  {
+    "id": "p-0294",
+    "name": "Basalt Workbook Pro",
+    "category": "books",
+    "description": "A bestseller, learning workbook made of cotton, designed for busy mornings.",
+    "tags": [
+      "bestseller",
+      "learning",
+      "travel"
+    ],
+    "price_cents": 10690,
+    "currency": "BRL",
+    "stock": 245,
+    "rating": 2.6
+  },
+  {
+    "id": "p-0295",
+    "name": "Orion Field Guide Pro",
+    "category": "books",
+    "description": "A hardcover, illustrated field guide made of steel, designed for weekend projects.",
+    "tags": [
+      "hardcover",
+      "illustrated",
+      "learning",
+      "paperback"
+    ],
+    "price_cents": 10690,
+    "currency": "BRL",
+    "stock": 116,
+    "rating": 4.5
+  },
+  {
+    "id": "p-0296",
+    "name": "Quartz Workbook Mini",
+    "category": "books",
+    "description": "A bestseller, hardcover workbook made of nylon, designed for beginners.",
+    "tags": [
+      "bestseller",
+      "hardcover",
+      "illustrated",
+      "travel"
+    ],
+    "price_cents": 16790,
+    "currency": "BRL",
+    "stock": 140,
+    "rating": 3.5
+  },
+  {
+    "id": "p-0297",
+    "name": "Nimbus Atlas Mini",
+    "category": "books",
+    "description": "A bestseller, hardcover atlas made of cotton, designed for long trips.",
+    "tags": [
+      "bestseller",
+      "hardcover",
+      "travel"
+    ],
+    "price_cents": 14590,
+    "currency": "BRL",
+    "stock": 60,
+    "rating": 3.3
+  },
+  {
+    "id": "p-0298",
+    "name": "Cedar Cookbook Lite",
+    "category": "books",
+    "description": "A hardcover, learning cookbook made of oak, designed for everyday use.",
+    "tags": [
+      "hardcover",
+      "learning",
+      "travel"
+    ],
+    "price_cents": 3090,
+    "currency": "BRL",
+    "stock": 8,
+    "rating": 3.6
+  },
+  {
+    "id": "p-0299",
+    "name": "Nimbus Novel Air",
+    "category": "books",
+    "description": "A bestseller, illustrated novel made of steel, designed for small apartments.",
+    "tags": [
+      "bestseller",
+      "illustrated",
+      "learning"
+    ],
+    "price_cents": 9890,
+    "currency": "BRL",
+    "stock": 27,
+    "rating": 4.7
+  },
+  {
+    "id": "p-0300",
+    "name": "Meridian Workbook Mini",
+    "category": "books",
+    "description": "A illustrated, learning workbook made of nylon, designed for beginners.",
+    "tags": [
+      "illustrated",
+      "learning",
+      "paperback",
+      "travel"
+    ],
+    "price_cents": 10690,
+    "currency": "BRL",
+    "stock": 157,
+    "rating": 3.0
+  },
+  {
+    "id": "p-0301",
+    "name": "Ridge Building Blocks One",
+    "category": "toys",
+    "description": "A creative, outdoor-play building blocks made of recycled plastic, designed for beginners.",
+    "tags": [
+      "creative",
+      "outdoor-play"
+    ],
+    "price_cents": 25190,
+    "currency": "BRL",
+    "stock": 216,
+    "rating": 3.2
+  },
+  {
+    "id": "p-0302",
+    "name": "Vertex Puzzle Classic",
+    "category": "toys",
+    "description": "A educational, stem puzzle made of oak, designed for long trips.",
+    "tags": [
+      "educational",
+      "stem"
+    ],
+    "price_cents": 36090,
+    "currency": "BRL",
+    "stock": 0,
+    "rating": 4.7
+  },
+  {
+    "id": "p-0303",
+    "name": "Juniper Building Blocks Classic",
+    "category": "toys",
+    "description": "A ages-8-plus, family building blocks made of recycled plastic, designed for families.",
+    "tags": [
+      "ages-8-plus",
+      "family",
+      "stem"
+    ],
+    "price_cents": 50990,
+    "currency": "BRL",
+    "stock": 70,
+    "rating": 3.0
+  },
+  {
+    "id": "p-0304",
+    "name": "Lumen Kite Pro",
+    "category": "toys",
+    "description": "A ages-8-plus, outdoor-play kite made of nylon, designed for quiet evenings.",
+    "tags": [
+      "ages-8-plus",
+      "outdoor-play"
+    ],
+    "price_cents": 17390,
+    "currency": "BRL",
+    "stock": 32,
+    "rating": 4.7
+  },
+  {
+    "id": "p-0305",
+    "name": "Indigo Board Game Classic",
+    "category": "toys",
+    "description": "A creative, outdoor-play board game made of oak, designed for quiet evenings.",
+    "tags": [
+      "creative",
+      "outdoor-play"
+    ],
+    "price_cents": 53390,
+    "currency": "BRL",
+    "stock": 137,
+    "rating": 3.6
+  },
+  {
+    "id": "p-0306",
+    "name": "Nimbus Robot Kit Lite",
+    "category": "toys",
+    "description": "A educational, stem robot kit made of oak, designed for small apartments.",
+    "tags": [
+      "educational",
+      "stem"
+    ],
+    "price_cents": 4390,
+    "currency": "BRL",
+    "stock": 208,
+    "rating": 4.6
+  },
+  {
+    "id": "p-0307",
+    "name": "Meridian Building Blocks Max",
+    "category": "toys",
+    "description": "A ages-8-plus, outdoor-play building blocks made of aluminum, designed for quiet evenings.",
+    "tags": [
+      "ages-8-plus",
+      "outdoor-play",
+      "stem"
+    ],
+    "price_cents": 29990,
+    "currency": "BRL",
+    "stock": 178,
+    "rating": 3.8
+  },
+  {
+    "id": "p-0308",
+    "name": "Ember Building Blocks One",
+    "category": "toys",
+    "description": "A ages-8-plus, educational building blocks made of bamboo, designed for everyday use.",
+    "tags": [
+      "ages-8-plus",
+      "educational",
+      "outdoor-play",
+      "stem"
+    ],
+    "price_cents": 13090,
+    "currency": "BRL",
+    "stock": 84,
+    "rating": 5.0
+  },
+  {
+    "id": "p-0309",
+    "name": "Pioneer Building Blocks Classic",
+    "category": "toys",
+    "description": "A ages-8-plus, family building blocks made of aluminum, designed for small apartments.",
+    "tags": [
+      "ages-8-plus",
+      "family"
+    ],
+    "price_cents": 54990,
+    "currency": "BRL",
+    "stock": 18,
+    "rating": 2.7
+  },
+  {
+    "id": "p-0310",
+    "name": "Umber Board Game Pro",
+    "category": "toys",
+    "description": "A educational, family board game made of recycled plastic, designed for quiet evenings.",
+    "tags": [
+      "educational",
+      "family",
+      "stem"
+    ],
+    "price_cents": 8390,
+    "currency": "BRL",
+    "stock": 98,
+    "rating": 4.7
+  },
+  {
+    "id": "p-0311",
+    "name": "Tidal Board Game Plus",
+    "category": "toys",
+    "description": "A ages-8-plus, creative board game made of oak, designed for weekend projects.",
+    "tags": [
+      "ages-8-plus",
+      "creative",
+      "educational",
+      "family"
+    ],
+    "price_cents": 37990,
+    "currency": "BRL",
+    "stock": 57,
+    "rating": 3.1
+  },
+  {
+    "id": "p-0312",
+    "name": "Willow Kite Classic",
+    "category": "toys",
+    "description": "A ages-8-plus, educational kite made of steel, designed for professionals.",
+    "tags": [
+      "ages-8-plus",
+      "educational",
+      "family",
+      "stem"
+    ],
+    "price_cents": 17190,
+    "currency": "BRL",
+    "stock": 126,
+    "rating": 4.3
+  },
+  {
+    "id": "p-0313",
+    "name": "Quartz Building Blocks Air",
+    "category": "toys",
+    "description": "A ages-8-plus, family building blocks made of bamboo, designed for small apartments.",
+    "tags": [
+      "ages-8-plus",
+      "family",
+      "outdoor-play",
+      "stem"
+    ],
+    "price_cents": 22790,
+    "currency": "BRL",
+    "stock": 237,
+    "rating": 3.3
+  },
+  {
+    "id": "p-0314",
+    "name": "Indigo Board Game Air",
+    "category": "toys",
+    "description": "A ages-8-plus, creative board game made of cotton, designed for professionals.",
+    "tags": [
+      "ages-8-plus",
+      "creative",
+      "educational",
+      "outdoor-play"
+    ],
+    "price_cents": 33690,
+    "currency": "BRL",
+    "stock": 66,
+    "rating": 3.6
+  },
+  {
+    "id": "p-0315",
+    "name": "Ridge Puzzle X",
+    "category": "toys",
+    "description": "A creative, stem puzzle made of nylon, designed for families.",
+    "tags": [
+      "creative",
+      "stem"
+    ],
+    "price_cents": 7490,
+    "currency": "BRL",
+    "stock": 116,
+    "rating": 4.6
+  },
+  {
+    "id": "p-0316",
+    "name": "Vertex Kite Classic",
+    "category": "toys",
+    "description": "A family, outdoor-play kite made of bamboo, designed for professionals.",
+    "tags": [
+      "family",
+      "outdoor-play"
+    ],
+    "price_cents": 44490,
+    "currency": "BRL",
+    "stock": 5,
+    "rating": 3.8
+  },
+  {
+    "id": "p-0317",
+    "name": "Summit Robot Kit Mini",
+    "category": "toys",
+    "description": "A creative, outdoor-play robot kit made of aluminum, designed for everyday use.",
+    "tags": [
+      "creative",
+      "outdoor-play"
+    ],
+    "price_cents": 18890,
+    "currency": "BRL",
+    "stock": 149,
+    "rating": 2.5
+  },
+  {
+    "id": "p-0318",
+    "name": "Kestrel Kite Mini",
+    "category": "toys",
+    "description": "A ages-8-plus, creative kite made of aluminum, designed for beginners.",
+    "tags": [
+      "ages-8-plus",
+      "creative",
+      "family",
+      "stem"
+    ],
+    "price_cents": 3690,
+    "currency": "BRL",
+    "stock": 0,
+    "rating": 4.7
+  },
+  {
+    "id": "p-0319",
+    "name": "Cedar Puzzle Classic",
+    "category": "toys",
+    "description": "A ages-8-plus, creative puzzle made of silicone, designed for small apartments.",
+    "tags": [
+      "ages-8-plus",
+      "creative",
+      "educational",
+      "stem"
+    ],
+    "price_cents": 59490,
+    "currency": "BRL",
+    "stock": 152,
+    "rating": 2.8
+  },
+  {
+    "id": "p-0320",
+    "name": "Indigo Building Blocks One",
+    "category": "toys",
+    "description": "A family, stem building blocks made of aluminum, designed for rainy days.",
+    "tags": [
+      "family",
+      "stem"
+    ],
+    "price_cents": 38990,
+    "currency": "BRL",
+    "stock": 205,
+    "rating": 4.4
+  },
+  {
+    "id": "p-0321",
+    "name": "Indigo Robot Kit S2",
+    "category": "toys",
+    "description": "A ages-8-plus, educational robot kit made of bamboo, designed for professionals.",
+    "tags": [
+      "ages-8-plus",
+      "educational",
+      "outdoor-play",
+      "stem"
+    ],
+    "price_cents": 52490,
+    "currency": "BRL",
+    "stock": 139,
+    "rating": 3.0
+  },
+  {
+    "id": "p-0322",
+    "name": "Ridge Puzzle Classic",
+    "category": "toys",
+    "description": "A creative, family puzzle made of oak, designed for families.",
+    "tags": [
+      "creative",
+      "family",
+      "outdoor-play",
+      "stem"
+    ],
+    "price_cents": 42990,
+    "currency": "BRL",
+    "stock": 103,
+    "rating": 4.2
+  },
+  {
+    "id": "p-0323",
+    "name": "Meridian Puzzle Mini",
+    "category": "toys",
+    "description": "A ages-8-plus, educational puzzle made of silicone, designed for everyday use.",
+    "tags": [
+      "ages-8-plus",
+      "educational",
+      "family",
+      "outdoor-play"
+    ],
+    "price_cents": 13190,
+    "currency": "BRL",
+    "stock": 225,
+    "rating": 2.9
+  },
+  {
+    "id": "p-0324",
+    "name": "Nimbus Puzzle One",
+    "category": "toys",
+    "description": "A ages-8-plus, creative puzzle made of recycled plastic, designed for families.",
+    "tags": [
+      "ages-8-plus",
+      "creative",
+      "outdoor-play"
+    ],
+    "price_cents": 38890,
+    "currency": "BRL",
+    "stock": 22,
+    "rating": 3.3
+  },
+  {
+    "id": "p-0325",
+    "name": "Orion Board Game Air",
+    "category": "toys",
+    "description": "A educational, outdoor-play board game made of aluminum, designed for everyday use.",
+    "tags": [
+      "educational",
+      "outdoor-play"
+    ],
+    "price_cents": 39690,
+    "currency": "BRL",
+    "stock": 0,
+    "rating": 3.2
+  },
+  {
+    "id": "p-0326",
+    "name": "Tidal Puzzle One",
+    "category": "toys",
+    "description": "A creative, family puzzle made of aluminum, designed for busy mornings.",
+    "tags": [
+      "creative",
+      "family"
+    ],
+    "price_cents": 17690,
+    "currency": "BRL",
+    "stock": 61,
+    "rating": 4.4
+  },
+  {
+    "id": "p-0327",
+    "name": "Pioneer Robot Kit Mini",
+    "category": "toys",
+    "description": "A ages-8-plus, educational robot kit made of aluminum, designed for long trips.",
+    "tags": [
+      "ages-8-plus",
+      "educational"
+    ],
+    "price_cents": 45690,
+    "currency": "BRL",
+    "stock": 59,
+    "rating": 2.7
+  },
+  {
+    "id": "p-0328",
+    "name": "Pioneer Robot Kit One",
+    "category": "toys",
+    "description": "A ages-8-plus, creative robot kit made of silicone, designed for professionals.",
+    "tags": [
+      "ages-8-plus",
+      "creative",
+      "educational",
+      "stem"
+    ],
+    "price_cents": 2290,
+    "currency": "BRL",
+    "stock": 37,
+    "rating": 3.3
+  },
+  {
+    "id": "p-0329",
+    "name": "Meridian Board Game S2",
+    "category": "toys",
+    "description": "A creative, family board game made of cotton, designed for busy mornings.",
+    "tags": [
+      "creative",
+      "family"
+    ],
+    "price_cents": 15390,
+    "currency": "BRL",
+    "stock": 247,
+    "rating": 3.2
+  },
+  {
+    "id": "p-0330",
+    "name": "Willow Building Blocks Classic",
+    "category": "toys",
+    "description": "A educational, family building blocks made of aluminum, designed for beginners.",
+    "tags": [
+      "educational",
+      "family",
+      "stem"
+    ],
+    "price_cents": 53590,
+    "currency": "BRL",
+    "stock": 190,
+    "rating": 3.1
+  },
+  {
+    "id": "p-0331",
+    "name": "Orion Board Game Mini",
+    "category": "toys",
+    "description": "A ages-8-plus, educational board game made of recycled plastic, designed for busy mornings.",
+    "tags": [
+      "ages-8-plus",
+      "educational",
+      "family",
+      "stem"
+    ],
+    "price_cents": 58090,
+    "currency": "BRL",
+    "stock": 12,
+    "rating": 3.9
+  },
+  {
+    "id": "p-0332",
+    "name": "Fjord Robot Kit Max",
+    "category": "toys",
+    "description": "A family, stem robot kit made of steel, designed for long trips.",
+    "tags": [
+      "family",
+      "stem"
+    ],
+    "price_cents": 33090,
+    "currency": "BRL",
+    "stock": 139,
+    "rating": 4.1
+  },
+  {
+    "id": "p-0333",
+    "name": "Aurora Building Blocks Pro",
+    "category": "toys",
+    "description": "A ages-8-plus, family building blocks made of steel, designed for rainy days.",
+    "tags": [
+      "ages-8-plus",
+      "family",
+      "outdoor-play",
+      "stem"
+    ],
+    "price_cents": 19190,
+    "currency": "BRL",
+    "stock": 100,
+    "rating": 3.0
+  },
+  {
+    "id": "p-0334",
+    "name": "Vertex Robot Kit Lite",
+    "category": "toys",
+    "description": "A family, stem robot kit made of nylon, designed for professionals.",
+    "tags": [
+      "family",
+      "stem"
+    ],
+    "price_cents": 40890,
+    "currency": "BRL",
+    "stock": 241,
+    "rating": 3.0
+  },
+  {
+    "id": "p-0335",
+    "name": "Ember Kite Max",
+    "category": "toys",
+    "description": "A ages-8-plus, creative kite made of oak, designed for quiet evenings.",
+    "tags": [
+      "ages-8-plus",
+      "creative",
+      "educational",
+      "outdoor-play"
+    ],
+    "price_cents": 57390,
+    "currency": "BRL",
+    "stock": 32,
+    "rating": 3.2
+  },
+  {
+    "id": "p-0336",
+    "name": "Juniper Board Game One",
+    "category": "toys",
+    "description": "A creative, family board game made of oak, designed for weekend projects.",
+    "tags": [
+      "creative",
+      "family"
+    ],
+    "price_cents": 44790,
+    "currency": "BRL",
+    "stock": 136,
+    "rating": 4.4
+  },
+  {
+    "id": "p-0337",
+    "name": "Nimbus Puzzle S2",
+    "category": "toys",
+    "description": "A ages-8-plus, educational puzzle made of cotton, designed for weekend projects.",
+    "tags": [
+      "ages-8-plus",
+      "educational",
+      "stem"
+    ],
+    "price_cents": 25990,
+    "currency": "BRL",
+    "stock": 79,
+    "rating": 3.4
+  },
+  {
+    "id": "p-0338",
+    "name": "Tidal Kite One",
+    "category": "toys",
+    "description": "A educational, family kite made of steel, designed for busy mornings.",
+    "tags": [
+      "educational",
+      "family",
+      "stem"
+    ],
+    "price_cents": 21590,
+    "currency": "BRL",
+    "stock": 170,
+    "rating": 3.1
+  },
+  {
+    "id": "p-0339",
+    "name": "Harbor Board Game Pro",
+    "category": "toys",
+    "description": "A family, outdoor-play board game made of steel, designed for beginners.",
+    "tags": [
+      "family",
+      "outdoor-play"
+    ],
+    "price_cents": 31290,
+    "currency": "BRL",
+    "stock": 55,
+    "rating": 4.9
+  },
+  {
+    "id": "p-0340",
+    "name": "Tidal Puzzle S2",
+    "category": "toys",
+    "description": "A educational, outdoor-play puzzle made of aluminum, designed for everyday use.",
+    "tags": [
+      "educational",
+      "outdoor-play",
+      "stem"
+    ],
+    "price_cents": 16590,
+    "currency": "BRL",
+    "stock": 0,
+    "rating": 3.7
+  },
+  {
+    "id": "p-0341",
+    "name": "Pioneer Kite Mini",
+    "category": "toys",
+    "description": "A creative, family kite made of recycled plastic, designed for weekend projects.",
+    "tags": [
+      "creative",
+      "family",
+      "outdoor-play",
+      "stem"
+    ],
+    "price_cents": 55290,
+    "currency": "BRL",
+    "stock": 161,
+    "rating": 4.7
+  },
+  {
+    "id": "p-0342",
+    "name": "Granite Robot Kit Plus",
+    "category": "toys",
+    "description": "A ages-8-plus, creative robot kit made of silicone, designed for everyday use.",
+    "tags": [
+      "ages-8-plus",
+      "creative",
+      "stem"
+    ],
+    "price_cents": 27490,
+    "currency": "BRL",
+    "stock": 39,
+    "rating": 3.3
+  },
+  {
+    "id": "p-0343",
+    "name": "Indigo Building Blocks Pro",
+    "category": "toys",
+    "description": "A creative, educational building blocks made of cotton, designed for small apartments.",
+    "tags": [
+      "creative",
+      "educational",
+      "family",
+      "stem"
+    ],
+    "price_cents": 23990,
+    "currency": "BRL",
+    "stock": 80,
+    "rating": 4.9
+  },
+  {
+    "id": "p-0344",
+    "name": "Harbor Building Blocks Plus",
+    "category": "toys",
+    "description": "A creative, educational building blocks made of oak, designed for professionals.",
+    "tags": [
+      "creative",
+      "educational",
+      "family"
+    ],
+    "price_cents": 35590,
+    "currency": "BRL",
+    "stock": 130,
+    "rating": 4.5
+  },
+  {
+    "id": "p-0345",
+    "name": "Lumen Kite Air",
+    "category": "toys",
+    "description": "A ages-8-plus, educational kite made of cotton, designed for weekend projects.",
+    "tags": [
+      "ages-8-plus",
+      "educational",
+      "outdoor-play"
+    ],
+    "price_cents": 9290,
+    "currency": "BRL",
+    "stock": 172,
+    "rating": 3.9
+  },
+  {
+    "id": "p-0346",
+    "name": "Cedar Puzzle One",
+    "category": "toys",
+    "description": "A educational, family puzzle made of cotton, designed for professionals.",
+    "tags": [
+      "educational",
+      "family",
+      "outdoor-play",
+      "stem"
+    ],
+    "price_cents": 51990,
+    "currency": "BRL",
+    "stock": 51,
+    "rating": 2.6
+  },
+  {
+    "id": "p-0347",
+    "name": "Nimbus Kite Mini",
+    "category": "toys",
+    "description": "A ages-8-plus, creative kite made of bamboo, designed for busy mornings.",
+    "tags": [
+      "ages-8-plus",
+      "creative",
+      "outdoor-play",
+      "stem"
+    ],
+    "price_cents": 35390,
+    "currency": "BRL",
+    "stock": 97,
+    "rating": 4.0
+  },
+  {
+    "id": "p-0348",
+    "name": "Willow Puzzle Pro",
+    "category": "toys",
+    "description": "A ages-8-plus, family puzzle made of recycled plastic, designed for professionals.",
+    "tags": [
+      "ages-8-plus",
+      "family",
+      "outdoor-play",
+      "stem"
+    ],
+    "price_cents": 38190,
+    "currency": "BRL",
+    "stock": 249,
+    "rating": 3.0
+  },
+  {
+    "id": "p-0349",
+    "name": "Quartz Board Game Air",
+    "category": "toys",
+    "description": "A educational, family board game made of silicone, designed for beginners.",
+    "tags": [
+      "educational",
+      "family",
+      "outdoor-play",
+      "stem"
+    ],
+    "price_cents": 43490,
+    "currency": "BRL",
+    "stock": 44,
+    "rating": 4.1
+  },
+  {
+    "id": "p-0350",
+    "name": "Ridge Kite Pro",
+    "category": "toys",
+    "description": "A outdoor-play, stem kite made of nylon, designed for weekend projects.",
+    "tags": [
+      "outdoor-play",
+      "stem"
+    ],
+    "price_cents": 29690,
+    "currency": "BRL",
+    "stock": 96,
+    "rating": 4.5
+  },
+  {
+    "id": "p-0351",
+    "name": "Pioneer Rug Lite",
+    "category": "home",
+    "description": "A cotton, decor rug made of cotton, designed for rainy days.",
+    "tags": [
+      "cotton",
+      "decor",
+      "eco",
+      "handmade"
+    ],
+    "price_cents": 110190,
+    "currency": "BRL",
+    "stock": 130,
+    "rating": 4.3
+  },
+  {
+    "id": "p-0352",
+    "name": "Summit Rug Plus",
+    "category": "home",
+    "description": "A cotton, decor rug made of steel, designed for rainy days.",
+    "tags": [
+      "cotton",
+      "decor",
+      "eco",
+      "minimalist"
+    ],
+    "price_cents": 62690,
+    "currency": "BRL",
+    "stock": 249,
+    "rating": 4.5
+  },
+  {
+    "id": "p-0353",
+    "name": "Umber Storage Box Mini",
+    "category": "home",
+    "description": "A cotton, decor storage box made of recycled plastic, designed for rainy days.",
+    "tags": [
+      "cotton",
+      "decor",
+      "handmade",
+      "led"
+    ],
+    "price_cents": 93690,
+    "currency": "BRL",
+    "stock": 99,
+    "rating": 2.6
+  },
+  {
+    "id": "p-0354",
+    "name": "Summit Storage Box X",
+    "category": "home",
+    "description": "A decor, handmade storage box made of recycled plastic, designed for quiet evenings.",
+    "tags": [
+      "decor",
+      "handmade",
+      "led",
+      "minimalist"
+    ],
+    "price_cents": 18190,
+    "currency": "BRL",
+    "stock": 244,
+    "rating": 2.8
+  },
+  {
+    "id": "p-0355",
+    "name": "Summit Wall Clock X",
+    "category": "home",
+    "description": "A decor, led wall clock made of nylon, designed for rainy days.",
+    "tags": [
+      "decor",
+      "led"
+    ],
+    "price_cents": 47090,
+    "currency": "BRL",
+    "stock": 140,
+    "rating": 4.9
+  },
+  {
+    "id": "p-0356",
+    "name": "Summit Throw Blanket Mini",
+    "category": "home",
+    "description": "A handmade, minimalist throw blanket made of steel, designed for quiet evenings.",
+    "tags": [
+      "handmade",
+      "minimalist"
+    ],
+    "price_cents": 2890,
+    "currency": "BRL",
+    "stock": 240,
+    "rating": 4.9
+  },
+  {
+    "id": "p-0357",
+    "name": "Summit Lamp Classic",
+    "category": "home",
+    "description": "A handmade, minimalist lamp made of oak, designed for busy mornings.",
+    "tags": [
+      "handmade",
+      "minimalist"
+    ],
+    "price_cents": 64890,
+    "currency": "BRL",
+    "stock": 9,
+    "rating": 2.7
+  },
+  {
+    "id": "p-0358",
+    "name": "Fjord Lamp S2",
+    "category": "home",
+    "description": "A led, minimalist lamp made of steel, designed for small apartments.",
+    "tags": [
+      "led",
+      "minimalist"
+    ],
+    "price_cents": 97590,
+    "currency": "BRL",
+    "stock": 35,
+    "rating": 3.5
+  },
+  {
+    "id": "p-0359",
+    "name": "Orion Storage Box Lite",
+    "category": "home",
+    "description": "A eco, led storage box made of bamboo, designed for small apartments.",
+    "tags": [
+      "eco",
+      "led"
+    ],
+    "price_cents": 94890,
+    "currency": "BRL",
+    "stock": 53,
+    "rating": 4.8
+  },
+  {
+    "id": "p-0360",
+    "name": "Umber Lamp Mini",
+    "category": "home",
+    "description": "A cotton, eco lamp made of oak, designed for beginners.",
+    "tags": [
+      "cotton",
+      "eco",
+      "handmade",
+      "led"
+    ],
+    "price_cents": 15290,
+    "currency": "BRL",
+    "stock": 160,
+    "rating": 3.5
+  },
+  {
+    "id": "p-0361",
+    "name": "Ember Throw Blanket X",
+    "category": "home",
+    "description": "A cotton, decor throw blanket made of bamboo, designed for beginners.",
+    "tags": [
+      "cotton",
+      "decor",
+      "handmade",
+      "minimalist"
+    ],
+    "price_cents": 63690,
+    "currency": "BRL",
+    "stock": 14,
+    "rating": 5.0
+  },
+  {
+    "id": "p-0362",
+    "name": "Granite Storage Box Mini",
+    "category": "home",
+    "description": "A handmade, minimalist storage box made of silicone, designed for quiet evenings.",
+    "tags": [
+      "handmade",
+      "minimalist"
+    ],
+    "price_cents": 51690,
+    "currency": "BRL",
+    "stock": 94,
+    "rating": 4.8
+  },
+  {
+    "id": "p-0363",
+    "name": "Umber Lamp S2",
+    "category": "home",
+    "description": "A decor, eco lamp made of bamboo, designed for weekend projects.",
+    "tags": [
+      "decor",
+      "eco",
+      "handmade",
+      "led"
+    ],
+    "price_cents": 115390,
+    "currency": "BRL",
+    "stock": 201,
+    "rating": 4.3
+  },
+  {
+    "id": "p-0364",
+    "name": "Harbor Wall Clock Air",
+    "category": "home",
+    "description": "A cotton, led wall clock made of silicone, designed for professionals.",
+    "tags": [
+      "cotton",
+      "led",
+      "minimalist"
+    ],
+    "price_cents": 76890,
+    "currency": "BRL",
+    "stock": 171,
+    "rating": 3.9
+  },
+  {
+    "id": "p-0365",
+    "name": "Quartz Throw Blanket Classic",
+    "category": "home",
+    "description": "A cotton, eco throw blanket made of silicone, designed for rainy days.",
+    "tags": [
+      "cotton",
+      "eco",
+      "led"
+    ],
+    "price_cents": 57890,
+    "currency": "BRL",
+    "stock": 206,
+    "rating": 3.6
+  },
+  {
+    "id": "p-0366",
+    "name": "Nimbus Throw Blanket Pro",
+    "category": "home",
+    "description": "A eco, led throw blanket made of steel, designed for families.",
+    "tags": [
+      "eco",
+      "led",
+      "minimalist"
+    ],
+    "price_cents": 50790,
+    "currency": "BRL",
+    "stock": 8,
+    "rating": 2.5
+  },
+  {
+    "id": "p-0367",
+    "name": "Pioneer Storage Box Max",
+    "category": "home",
+    "description": "A decor, eco storage box made of silicone, designed for everyday use.",
+    "tags": [
+      "decor",
+      "eco",
+      "handmade",
+      "minimalist"
+    ],
+    "price_cents": 58490,
+    "currency": "BRL",
+    "stock": 229,
+    "rating": 5.0
+  },
+  {
+    "id": "p-0368",
+    "name": "Juniper Throw Blanket Air",
+    "category": "home",
+    "description": "A cotton, decor throw blanket made of aluminum, designed for everyday use.",
+    "tags": [
+      "cotton",
+      "decor",
+      "handmade"
+    ],
+    "price_cents": 96290,
+    "currency": "BRL",
+    "stock": 166,
+    "rating": 4.6
+  },
+  {
+    "id": "p-0369",
+    "name": "Orion Rug Air",
+    "category": "home",
+    "description": "A decor, led rug made of nylon, designed for weekend projects.",
+    "tags": [
+      "decor",
+      "led"
+    ],
+    "price_cents": 39090,
+    "currency": "BRL",
+    "stock": 116,
+    "rating": 4.5
+  },
+  {
+    "id": "p-0370",
+    "name": "Willow Wall Clock X",
+    "category": "home",
+    "description": "A cotton, decor wall clock made of cotton, designed for beginners.",
+    "tags": [
+      "cotton",
+      "decor"
+    ],
+    "price_cents": 51490,
+    "currency": "BRL",
+    "stock": 75,
+    "rating": 3.5
+  },
+  {
+    "id": "p-0371",
+    "name": "Cedar Wall Clock Pro",
+    "category": "home",
+    "description": "A handmade, led wall clock made of steel, designed for families.",
+    "tags": [
+      "handmade",
+      "led",
+      "minimalist"
+    ],
+    "price_cents": 49390,
+    "currency": "BRL",
+    "stock": 114,
+    "rating": 4.7
+  },
+  {
+    "id": "p-0372",
+    "name": "Kestrel Rug Mini",
+    "category": "home",
+    "description": "A cotton, decor rug made of steel, designed for professionals.",
+    "tags": [
+      "cotton",
+      "decor",
+      "led",
+      "minimalist"
+    ],
+    "price_cents": 26490,
+    "currency": "BRL",
+    "stock": 43,
+    "rating": 3.3
+  },
+  {
+    "id": "p-0373",
+    "name": "Tidal Lamp Air",
+    "category": "home",
+    "description": "A cotton, decor lamp made of steel, designed for families.",
+    "tags": [
+      "cotton",
+      "decor"
+    ],
+    "price_cents": 41690,
+    "currency": "BRL",
+    "stock": 245,
+    "rating": 3.2
+  },
+  {
+    "id": "p-0374",
+    "name": "Harbor Storage Box Air",
+    "category": "home",
+    "description": "A eco, handmade storage box made of oak, designed for rainy days.",
+    "tags": [
+      "eco",
+      "handmade"
+    ],
+    "price_cents": 24190,
+    "currency": "BRL",
+    "stock": 140,
+    "rating": 3.5
+  },
+  {
+    "id": "p-0375",
+    "name": "Indigo Rug One",
+    "category": "home",
+    "description": "A decor, handmade rug made of silicone, designed for rainy days.",
+    "tags": [
+      "decor",
+      "handmade"
+    ],
+    "price_cents": 5890,
+    "currency": "BRL",
+    "stock": 23,
+    "rating": 3.1
+  },
+  {
+    "id": "p-0376",
+    "name": "Umber Lamp Air",
+    "category": "home",
+    "description": "A cotton, decor lamp made of silicone, designed for busy mornings.",
+    "tags": [
+      "cotton",
+      "decor",
+      "handmade"
+    ],
+    "price_cents": 110390,
+    "currency": "BRL",
+    "stock": 216,
+    "rating": 2.6
+  },
+  {
+    "id": "p-0377",
+    "name": "Juniper Lamp X",
+    "category": "home",
+    "description": "A cotton, eco lamp made of silicone, designed for quiet evenings.",
+    "tags": [
+      "cotton",
+      "eco",
+      "handmade",
+      "led"
+    ],
+    "price_cents": 38390,
+    "currency": "BRL",
+    "stock": 197,
+    "rating": 3.2
+  },
+  {
+    "id": "p-0378",
+    "name": "Kestrel Rug Max",
+    "category": "home",
+    "description": "A cotton, eco rug made of oak, designed for beginners.",
+    "tags": [
+      "cotton",
+      "eco",
+      "led"
+    ],
+    "price_cents": 91290,
+    "currency": "BRL",
+    "stock": 134,
+    "rating": 3.3
+  },
+  {
+    "id": "p-0379",
+    "name": "Meridian Storage Box Lite",
+    "category": "home",
+    "description": "A cotton, handmade storage box made of silicone, designed for small apartments.",
+    "tags": [
+      "cotton",
+      "handmade",
+      "minimalist"
+    ],
+    "price_cents": 101490,
+    "currency": "BRL",
+    "stock": 18,
+    "rating": 4.7
+  },
+  {
+    "id": "p-0380",
+    "name": "Pioneer Wall Clock Lite",
+    "category": "home",
+    "description": "A eco, minimalist wall clock made of aluminum, designed for professionals.",
+    "tags": [
+      "eco",
+      "minimalist"
+    ],
+    "price_cents": 95690,
+    "currency": "BRL",
+    "stock": 165,
+    "rating": 2.7
+  },
+  {
+    "id": "p-0381",
+    "name": "Summit Rug Air",
+    "category": "home",
+    "description": "A cotton, decor rug made of oak, designed for everyday use.",
+    "tags": [
+      "cotton",
+      "decor",
+      "eco",
+      "minimalist"
+    ],
+    "price_cents": 50590,
+    "currency": "BRL",
+    "stock": 214,
+    "rating": 2.8
+  },
+  {
+    "id": "p-0382",
+    "name": "Summit Rug One",
+    "category": "home",
+    "description": "A eco, led rug made of silicone, designed for busy mornings.",
+    "tags": [
+      "eco",
+      "led",
+      "minimalist"
+    ],
+    "price_cents": 100590,
+    "currency": "BRL",
+    "stock": 145,
+    "rating": 3.4
+  },
+  {
+    "id": "p-0383",
+    "name": "Indigo Lamp S2",
+    "category": "home",
+    "description": "A handmade, led lamp made of nylon, designed for families.",
+    "tags": [
+      "handmade",
+      "led"
+    ],
+    "price_cents": 5490,
+    "currency": "BRL",
+    "stock": 42,
+    "rating": 3.3
+  },
+  {
+    "id": "p-0384",
+    "name": "Lumen Wall Clock Mini",
+    "category": "home",
+    "description": "A eco, led wall clock made of bamboo, designed for small apartments.",
+    "tags": [
+      "eco",
+      "led"
+    ],
+    "price_cents": 31590,
+    "currency": "BRL",
+    "stock": 181,
+    "rating": 3.5
+  },
+  {
+    "id": "p-0385",
+    "name": "Quartz Rug Air",
+    "category": "home",
+    "description": "A decor, minimalist rug made of oak, designed for weekend projects.",
+    "tags": [
+      "decor",
+      "minimalist"
+    ],
+    "price_cents": 100490,
+    "currency": "BRL",
+    "stock": 98,
+    "rating": 4.0
+  },
+  {
+    "id": "p-0386",
+    "name": "Granite Storage Box Classic",
+    "category": "home",
+    "description": "A decor, eco storage box made of bamboo, designed for beginners.",
+    "tags": [
+      "decor",
+      "eco"
+    ],
+    "price_cents": 61490,
+    "currency": "BRL",
+    "stock": 132,
+    "rating": 3.6
+  },
+  {
+    "id": "p-0387",
+    "name": "Harbor Storage Box Plus",
+    "category": "home",
+    "description": "A handmade, led storage box made of bamboo, designed for busy mornings.",
+    "tags": [
+      "handmade",
+      "led",
+      "minimalist"
+    ],
+    "price_cents": 84790,
+    "currency": "BRL",
+    "stock": 193,
+    "rating": 4.9
+  },
+  {
+    "id": "p-0388",
+    "name": "Quartz Rug Pro",
+    "category": "home",
+    "description": "A decor, handmade rug made of oak, designed for families.",
+    "tags": [
+      "decor",
+      "handmade",
+      "led",
+      "minimalist"
+    ],
+    "price_cents": 21790,
+    "currency": "BRL",
+    "stock": 155,
+    "rating": 2.6
+  },
+  {
+    "id": "p-0389",
+    "name": "Juniper Lamp One",
+    "category": "home",
+    "description": "A cotton, handmade lamp made of cotton, designed for small apartments.",
+    "tags": [
+      "cotton",
+      "handmade"
+    ],
+    "price_cents": 44290,
+    "currency": "BRL",
+    "stock": 135,
+    "rating": 3.5
+  },
+  {
+    "id": "p-0390",
+    "name": "Meridian Storage Box Lite",
+    "category": "home",
+    "description": "A cotton, handmade storage box made of aluminum, designed for rainy days.",
+    "tags": [
+      "cotton",
+      "handmade",
+      "led",
+      "minimalist"
+    ],
+    "price_cents": 65290,
+    "currency": "BRL",
+    "stock": 0,
+    "rating": 2.6
+  },
+  {
+    "id": "p-0391",
+    "name": "Harbor Wall Clock X",
+    "category": "home",
+    "description": "A decor, led wall clock made of bamboo, designed for families.",
+    "tags": [
+      "decor",
+      "led"
+    ],
+    "price_cents": 13390,
+    "currency": "BRL",
+    "stock": 187,
+    "rating": 3.0
+  },
+  {
+    "id": "p-0392",
+    "name": "Aurora Throw Blanket One",
+    "category": "home",
+    "description": "A eco, handmade throw blanket made of aluminum, designed for beginners.",
+    "tags": [
+      "eco",
+      "handmade",
+      "led",
+      "minimalist"
+    ],
+    "price_cents": 56190,
+    "currency": "BRL",
+    "stock": 0,
+    "rating": 3.9
+  },
+  {
+    "id": "p-0393",
+    "name": "Lumen Rug Mini",
+    "category": "home",
+    "description": "A cotton, decor rug made of silicone, designed for professionals.",
+    "tags": [
+      "cotton",
+      "decor",
+      "eco",
+      "minimalist"
+    ],
+    "price_cents": 53290,
+    "currency": "BRL",
+    "stock": 92,
+    "rating": 3.7
+  },
+  {
+    "id": "p-0394",
+    "name": "Delta Wall Clock Pro",
+    "category": "home",
+    "description": "A cotton, decor wall clock made of nylon, designed for everyday use.",
+    "tags": [
+      "cotton",
+      "decor",
+      "eco",
+      "minimalist"
+    ],
+    "price_cents": 77890,
+    "currency": "BRL",
+    "stock": 31,
+    "rating": 3.2
+  },
+  {
+    "id": "p-0395",
+    "name": "Juniper Throw Blanket S2",
+    "category": "home",
+    "description": "A cotton, eco throw blanket made of silicone, designed for rainy days.",
+    "tags": [
+      "cotton",
+      "eco",
+      "handmade",
+      "led"
+    ],
+    "price_cents": 48390,
+    "currency": "BRL",
+    "stock": 10,
+    "rating": 3.0
+  },
+  {
+    "id": "p-0396",
+    "name": "Aurora Lamp S2",
+    "category": "home",
+    "description": "A cotton, decor lamp made of silicone, designed for professionals.",
+    "tags": [
+      "cotton",
+      "decor",
+      "eco",
+      "led"
+    ],
+    "price_cents": 96490,
+    "currency": "BRL",
+    "stock": 33,
+    "rating": 4.1
+  },
+  {
+    "id": "p-0397",
+    "name": "Delta Wall Clock X",
+    "category": "home",
+    "description": "A cotton, eco wall clock made of oak, designed for small apartments.",
+    "tags": [
+      "cotton",
+      "eco",
+      "handmade",
+      "minimalist"
+    ],
+    "price_cents": 5490,
+    "currency": "BRL",
+    "stock": 115,
+    "rating": 4.9
+  },
+  {
+    "id": "p-0398",
+    "name": "Harbor Throw Blanket Air",
+    "category": "home",
+    "description": "A cotton, decor throw blanket made of silicone, designed for quiet evenings.",
+    "tags": [
+      "cotton",
+      "decor",
+      "handmade"
+    ],
+    "price_cents": 127990,
+    "currency": "BRL",
+    "stock": 8,
+    "rating": 4.3
+  },
+  {
+    "id": "p-0399",
+    "name": "Fjord Storage Box Plus",
+    "category": "home",
+    "description": "A eco, led storage box made of cotton, designed for rainy days.",
+    "tags": [
+      "eco",
+      "led"
+    ],
+    "price_cents": 86090,
+    "currency": "BRL",
+    "stock": 0,
+    "rating": 4.0
+  },
+  {
+    "id": "p-0400",
+    "name": "Cedar Throw Blanket S2",
+    "category": "home",
+    "description": "A decor, eco throw blanket made of aluminum, designed for busy mornings.",
+    "tags": [
+      "decor",
+      "eco",
+      "minimalist"
+    ],
+    "price_cents": 92490,
+    "currency": "BRL",
+    "stock": 74,
+    "rating": 3.4
+  },
+  {
+    "id": "p-0401",
+    "name": "Tidal Compost Bin Pro",
+    "category": "garden",
+    "description": "A beginner, organic compost bin made of cotton, designed for small apartments.",
+    "tags": [
+      "beginner",
+      "organic"
+    ],
+    "price_cents": 71490,
+    "currency": "BRL",
+    "stock": 6,
+    "rating": 3.1
+  },
+  {
+    "id": "p-0402",
+    "name": "Ember Seed Kit Classic",
+    "category": "garden",
+    "description": "A beginner, durable seed kit made of cotton, designed for weekend projects.",
+    "tags": [
+      "beginner",
+      "durable"
+    ],
+    "price_cents": 38790,
+    "currency": "BRL",
+    "stock": 141,
+    "rating": 3.9
+  },
+  {
+    "id": "p-0403",
+    "name": "Lumen Pruning Shears Classic",
+    "category": "garden",
+    "description": "A balcony, beginner pruning shears made of cotton, designed for rainy days.",
+    "tags": [
+      "balcony",
+      "beginner",
+      "durable",
+      "irrigation"
+    ],
+    "price_cents": 79990,
+    "currency": "BRL",
+    "stock": 228,
+    "rating": 4.1
+  },
+  {
+    "id": "p-0404",
+    "name": "Kestrel Planter One",
+    "category": "garden",
+    "description": "A durable, organic planter made of nylon, designed for professionals.",
+    "tags": [
+      "durable",
+      "organic"
+    ],
+    "price_cents": 65890,
+    "currency": "BRL",
+    "stock": 146,
+    "rating": 3.5
+  },
+  {
+    "id": "p-0405",
+    "name": "Kestrel Planter Mini",
+    "category": "garden",
+    "description": "A beginner, durable planter made of cotton, designed for rainy days.",
+    "tags": [
+      "beginner",
+      "durable"
+    ],
+    "price_cents": 4390,
+    "currency": "BRL",
+    "stock": 134,
+    "rating": 5.0
+  },
+  {
+    "id": "p-0406",
+    "name": "Nimbus Seed Kit One",
+    "category": "garden",
+    "description": "A durable, irrigation seed kit made of silicone, designed for weekend projects.",
+    "tags": [
+      "durable",
+      "irrigation"
+    ],
+    "price_cents": 32490,
+    "currency": "BRL",
+    "stock": 72,
+    "rating": 3.1
+  },
+  {
+    "id": "p-0407",
+    "name": "Lumen Compost Bin S2",
+    "category": "garden",
+    "description": "A balcony, beginner compost bin made of oak, designed for weekend projects.",
+    "tags": [
+      "balcony",
+      "beginner",
+      "drought-tolerant",
+      "irrigation"
+    ],
+    "price_cents": 87490,
+    "currency": "BRL",
+    "stock": 28,
+    "rating": 2.6
+  },
+  {
+    "id": "p-0408",
+    "name": "Aurora Planter X",
+    "category": "garden",
+    "description": "A drought-tolerant, durable planter made of nylon, designed for small apartments.",
+    "tags": [
+      "drought-tolerant",
+      "durable"
+    ],
+    "price_cents": 69990,
+    "currency": "BRL",
+    "stock": 0,
+    "rating": 4.9
+  },
+  {
+    "id": "p-0409",
+    "name": "Nimbus Pruning Shears S2",
+    "category": "garden",
+    "description": "A balcony, organic pruning shears made of steel, designed for rainy days.",
+    "tags": [
+      "balcony",
+      "organic"
+    ],
+    "price_cents": 85590,
+    "currency": "BRL",
+    "stock": 159,
+    "rating": 2.6
+  },
+  {
+    "id": "p-0410",
+    "name": "Willow Pruning Shears Air",
+    "category": "garden",
+    "description": "A balcony, durable pruning shears made of silicone, designed for small apartments.",
+    "tags": [
+      "balcony",
+      "durable",
+      "irrigation",
+      "organic"
+    ],
+    "price_cents": 66490,
+    "currency": "BRL",
+    "stock": 0,
+    "rating": 2.6
+  },
+  {
+    "id": "p-0411",
+    "name": "Juniper Pruning Shears Max",
+    "category": "garden",
+    "description": "A balcony, beginner pruning shears made of oak, designed for everyday use.",
+    "tags": [
+      "balcony",
+      "beginner",
+      "drought-tolerant",
+      "irrigation"
+    ],
+    "price_cents": 7790,
+    "currency": "BRL",
+    "stock": 165,
+    "rating": 3.2
+  },
+  {
+    "id": "p-0412",
+    "name": "Willow Compost Bin Plus",
+    "category": "garden",
+    "description": "A balcony, organic compost bin made of silicone, designed for beginners.",
+    "tags": [
+      "balcony",
+      "organic"
+    ],
+    "price_cents": 89290,
+    "currency": "BRL",
+    "stock": 107,
+    "rating": 4.3
+  },
+  {
+    "id": "p-0413",
+    "name": "Nimbus Planter One",
+    "category": "garden",
+    "description": "A balcony, durable planter made of oak, designed for quiet evenings.",
+    "tags": [
+      "balcony",
+      "durable"
+    ],
+    "price_cents": 84090,
+    "currency": "BRL",
+    "stock": 73,
+    "rating": 4.4
+  },
+  {
+    "id": "p-0414",
+    "name": "Basalt Planter Classic",
+    "category": "garden",
+    "description": "A beginner, drought-tolerant planter made of aluminum, designed for everyday use.",
+    "tags": [
+      "beginner",
+      "drought-tolerant"
+    ],
+    "price_cents": 11190,
+    "currency": "BRL",
+    "stock": 0,
+    "rating": 4.3
+  },
+  {
+    "id": "p-0415",
+    "name": "Lumen Compost Bin One",
+    "category": "garden",
+    "description": "A balcony, beginner compost bin made of oak, designed for small apartments.",
+    "tags": [
+      "balcony",
+      "beginner",
+      "drought-tolerant",
+      "irrigation"
+    ],
+    "price_cents": 62190,
+    "currency": "BRL",
+    "stock": 27,
+    "rating": 2.5
+  },
+  {
+    "id": "p-0416",
+    "name": "Nimbus Hose Max",
+    "category": "garden",
+    "description": "A balcony, drought-tolerant hose made of silicone, designed for quiet evenings.",
+    "tags": [
+      "balcony",
+      "drought-tolerant",
+      "irrigation",
+      "organic"
+    ],
+    "price_cents": 6390,
+    "currency": "BRL",
+    "stock": 15,
+    "rating": 4.8
+  },
+  {
+    "id": "p-0417",
+    "name": "Quartz Hose One",
+    "category": "garden",
+    "description": "A beginner, drought-tolerant hose made of silicone, designed for quiet evenings.",
+    "tags": [
+      "beginner",
+      "drought-tolerant",
+      "durable",
+      "irrigation"
+    ],
+    "price_cents": 63290,
+    "currency": "BRL",
+    "stock": 79,
+    "rating": 2.9
+  },
+  {
+    "id": "p-0418",
+    "name": "Indigo Compost Bin Plus",
+    "category": "garden",
+    "description": "A beginner, drought-tolerant compost bin made of oak, designed for beginners.",
+    "tags": [
+      "beginner",
+      "drought-tolerant"
+    ],
+    "price_cents": 82490,
+    "currency": "BRL",
+    "stock": 234,
+    "rating": 4.2
+  },
+  {
+    "id": "p-0419",
+    "name": "Indigo Planter Air",
+    "category": "garden",
+    "description": "A balcony, irrigation planter made of bamboo, designed for busy mornings.",
+    "tags": [
+      "balcony",
+      "irrigation",
+      "organic"
+    ],
+    "price_cents": 43890,
+    "currency": "BRL",
+    "stock": 143,
+    "rating": 2.5
+  },
+  {
+    "id": "p-0420",
+    "name": "Vertex Hose Mini",
+    "category": "garden",
+    "description": "A balcony, beginner hose made of aluminum, designed for professionals.",
+    "tags": [
+      "balcony",
+      "beginner",
+      "drought-tolerant",
+      "organic"
+    ],
+    "price_cents": 46590,
+    "currency": "BRL",
+    "stock": 227,
+    "rating": 3.8
+  },
+  {
+    "id": "p-0421",
+    "name": "Nimbus Compost Bin Air",
+    "category": "garden",
+    "description": "A balcony, beginner compost bin made of bamboo, designed for busy mornings.",
+    "tags": [
+      "balcony",
+      "beginner",
+      "drought-tolerant",
+      "durable"
+    ],
+    "price_cents": 70390,
+    "currency": "BRL",
+    "stock": 171,
+    "rating": 2.8
+  },
+  {
+    "id": "p-0422",
+    "name": "Orion Planter Air",
+    "category": "garden",
+    "description": "A balcony, durable planter made of recycled plastic, designed for small apartments.",
+    "tags": [
+      "balcony",
+      "durable",
+      "irrigation",
+      "organic"
+    ],
+    "price_cents": 73390,
+    "currency": "BRL",
+    "stock": 65,
+    "rating": 2.6
+  },
+  {
+    "id": "p-0423",
+    "name": "Vertex Seed Kit Max",
+    "category": "garden",
+    "description": "A beginner, drought-tolerant seed kit made of cotton, designed for families.",
+    "tags": [
+      "beginner",
+      "drought-tolerant",
+      "irrigation",
+      "organic"
+    ],
+    "price_cents": 70990,
+    "currency": "BRL",
+    "stock": 196,
+    "rating": 3.9
+  },
+  {
+    "id": "p-0424",
+    "name": "Granite Compost Bin Plus",
+    "category": "garden",
+    "description": "A balcony, drought-tolerant compost bin made of steel, designed for long trips.",
+    "tags": [
+      "balcony",
+      "drought-tolerant"
+    ],
+    "price_cents": 63290,
+    "currency": "BRL",
+    "stock": 26,
+    "rating": 3.0
+  },
+  {
+    "id": "p-0425",
+    "name": "Meridian Hose Lite",
+    "category": "garden",
+    "description": "A durable, irrigation hose made of aluminum, designed for busy mornings.",
+    "tags": [
+      "durable",
+      "irrigation"
+    ],
+    "price_cents": 46590,
+    "currency": "BRL",
+    "stock": 179,
+    "rating": 3.3
+  },
+  {
+    "id": "p-0426",
+    "name": "Summit Pruning Shears X",
+    "category": "garden",
+    "description": "A beginner, drought-tolerant pruning shears made of recycled plastic, designed for beginners.",
+    "tags": [
+      "beginner",
+      "drought-tolerant",
+      "durable",
+      "irrigation"
+    ],
+    "price_cents": 10290,
+    "currency": "BRL",
+    "stock": 232,
+    "rating": 2.9
+  },
+  {
+    "id": "p-0427",
+    "name": "Orion Pruning Shears Mini",
+    "category": "garden",
+    "description": "A beginner, irrigation pruning shears made of silicone, designed for long trips.",
+    "tags": [
+      "beginner",
+      "irrigation",
+      "organic"
+    ],
+    "price_cents": 22290,
+    "currency": "BRL",
+    "stock": 234,
+    "rating": 3.1
+  },
+  {
+    "id": "p-0428",
+    "name": "Juniper Planter Mini",
+    "category": "garden",
+    "description": "A beginner, drought-tolerant planter made of nylon, designed for beginners.",
+    "tags": [
+      "beginner",
+      "drought-tolerant",
+      "durable",
+      "organic"
+    ],
+    "price_cents": 12990,
+    "currency": "BRL",
+    "stock": 97,
+    "rating": 2.7
+  },
+  {
+    "id": "p-0429",
+    "name": "Umber Planter S2",
+    "category": "garden",
+    "description": "A balcony, drought-tolerant planter made of oak, designed for weekend projects.",
+    "tags": [
+      "balcony",
+      "drought-tolerant",
+      "irrigation",
+      "organic"
+    ],
+    "price_cents": 66790,
+    "currency": "BRL",
+    "stock": 78,
+    "rating": 3.5
+  },
+  {
+    "id": "p-0430",
+    "name": "Granite Hose S2",
+    "category": "garden",
+    "description": "A drought-tolerant, organic hose made of cotton, designed for beginners.",
+    "tags": [
+      "drought-tolerant",
+      "organic"
+    ],
+    "price_cents": 30390,
+    "currency": "BRL",
+    "stock": 207,
+    "rating": 4.0
+  },
+  {
+    "id": "p-0431",
+    "name": "Willow Pruning Shears Mini",
+    "category": "garden",
+    "description": "A drought-tolerant, durable pruning shears made of bamboo, designed for rainy days.",
+    "tags": [
+      "drought-tolerant",
+      "durable"
+    ],
+    "price_cents": 24490,
+    "currency": "BRL",
+    "stock": 171,
+    "rating": 3.1
+  },
+  {
+    "id": "p-0432",
+    "name": "Cedar Seed Kit X",
+    "category": "garden",
+    "description": "A balcony, beginner seed kit made of recycled plastic, designed for small apartments.",
+    "tags": [
+      "balcony",
+      "beginner",
+      "drought-tolerant",
+      "organic"
+    ],
+    "price_cents": 2990,
+    "currency": "BRL",
+    "stock": 193,
+    "rating": 3.4
+  },
+  {
+    "id": "p-0433",
+    "name": "Summit Hose Pro",
+    "category": "garden",
+    "description": "A balcony, durable hose made of cotton, designed for families.",
+    "tags": [
+      "balcony",
+      "durable",
+      "irrigation",
+      "organic"
+    ],
+    "price_cents": 44390,
+    "currency": "BRL",
+    "stock": 164,
+    "rating": 4.2
+  },
+  {
+    "id": "p-0434",
+    "name": "Lumen Seed Kit Pro",
+    "category": "garden",
+    "description": "A balcony, beginner seed kit made of oak, designed for everyday use.",
+    "tags": [
+      "balcony",
+      "beginner",
+      "drought-tolerant",
+      "irrigation"
+    ],
+    "price_cents": 88690,
+    "currency": "BRL",
+    "stock": 224,
+    "rating": 3.3
+  },
+  {
+    "id": "p-0435",
+    "name": "Ridge Planter Air",
+    "category": "garden",
+    "description": "A balcony, irrigation planter made of bamboo, designed for families.",
+    "tags": [
+      "balcony",
+      "irrigation",
+      "organic"
+    ],
+    "price_cents": 49090,
+    "currency": "BRL",
+    "stock": 0,
+    "rating": 4.2
+  },
+  {
+    "id": "p-0436",
+    "name": "Aurora Pruning Shears Pro",
+    "category": "garden",
+    "description": "A beginner, drought-tolerant pruning shears made of bamboo, designed for busy mornings.",
+    "tags": [
+      "beginner",
+      "drought-tolerant",
+      "durable"
+    ],
+    "price_cents": 81290,
+    "currency": "BRL",
+    "stock": 67,
+    "rating": 3.0
+  },
+  {
+    "id": "p-0437",
+    "name": "Meridian Planter Classic",
+    "category": "garden",
+    "description": "A balcony, durable planter made of recycled plastic, designed for families.",
+    "tags": [
+      "balcony",
+      "durable",
+      "irrigation",
+      "organic"
+    ],
+    "price_cents": 51190,
+    "currency": "BRL",
+    "stock": 67,
+    "rating": 3.7
+  },
+  {
+    "id": "p-0438",
+    "name": "Granite Planter Air",
+    "category": "garden",
+    "description": "A balcony, drought-tolerant planter made of aluminum, designed for long trips.",
+    "tags": [
+      "balcony",
+      "drought-tolerant",
+      "irrigation",
+      "organic"
+    ],
+    "price_cents": 36990,
+    "currency": "BRL",
+    "stock": 96,
+    "rating": 4.9
+  },
+  {
+    "id": "p-0439",
+    "name": "Orion Pruning Shears Air",
+    "category": "garden",
+    "description": "A drought-tolerant, durable pruning shears made of oak, designed for professionals.",
+    "tags": [
+      "drought-tolerant",
+      "durable",
+      "irrigation",
+      "organic"
+    ],
+    "price_cents": 39590,
+    "currency": "BRL",
+    "stock": 91,
+    "rating": 2.8
+  },
+  {
+    "id": "p-0440",
+    "name": "Meridian Compost Bin Classic",
+    "category": "garden",
+    "description": "A balcony, beginner compost bin made of bamboo, designed for long trips.",
+    "tags": [
+      "balcony",
+      "beginner",
+      "drought-tolerant",
+      "durable"
+    ],
+    "price_cents": 43090,
+    "currency": "BRL",
+    "stock": 168,
+    "rating": 4.2
+  },
+  {
+    "id": "p-0441",
+    "name": "Ember Pruning Shears X",
+    "category": "garden",
+    "description": "A beginner, drought-tolerant pruning shears made of bamboo, designed for small apartments.",
+    "tags": [
+      "beginner",
+      "drought-tolerant",
+      "irrigation"
+    ],
+    "price_cents": 51490,
+    "currency": "BRL",
+    "stock": 173,
+    "rating": 3.9
+  },
+  {
+    "id": "p-0442",
+    "name": "Willow Compost Bin Air",
+    "category": "garden",
+    "description": "A drought-tolerant, durable compost bin made of nylon, designed for professionals.",
+    "tags": [
+      "drought-tolerant",
+      "durable",
+      "irrigation",
+      "organic"
+    ],
+    "price_cents": 81790,
+    "currency": "BRL",
+    "stock": 117,
+    "rating": 4.0
+  },
+  {
+    "id": "p-0443",
+    "name": "Vertex Seed Kit Max",
+    "category": "garden",
+    "description": "A balcony, beginner seed kit made of nylon, designed for busy mornings.",
+    "tags": [
+      "balcony",
+      "beginner",
+      "durable"
+    ],
+    "price_cents": 15790,
+    "currency": "BRL",
+    "stock": 158,
+    "rating": 4.9
+  },
+  {
+    "id": "p-0444",
+    "name": "Aurora Planter Plus",
+    "category": "garden",
+    "description": "A durable, irrigation planter made of recycled plastic, designed for quiet evenings.",
+    "tags": [
+      "durable",
+      "irrigation"
+    ],
+    "price_cents": 15890,
+    "currency": "BRL",
+    "stock": 0,
+    "rating": 3.1
+  },
+  {
+    "id": "p-0445",
+    "name": "Cedar Hose Classic",
+    "category": "garden",
+    "description": "A balcony, organic hose made of recycled plastic, designed for everyday use.",
+    "tags": [
+      "balcony",
+      "organic"
+    ],
+    "price_cents": 80590,
+    "currency": "BRL",
+    "stock": 170,
+    "rating": 4.5
+  },
+  {
+    "id": "p-0446",
+    "name": "Cedar Pruning Shears One",
+    "category": "garden",
+    "description": "A beginner, durable pruning shears made of oak, designed for everyday use.",
+    "tags": [
+      "beginner",
+      "durable",
+      "irrigation",
+      "organic"
+    ],
+    "price_cents": 74290,
+    "currency": "BRL",
+    "stock": 79,
+    "rating": 2.8
+  },
+  {
+    "id": "p-0447",
+    "name": "Delta Planter One",
+    "category": "garden",
+    "description": "A balcony, durable planter made of oak, designed for quiet evenings.",
+    "tags": [
+      "balcony",
+      "durable"
+    ],
+    "price_cents": 45490,
+    "currency": "BRL",
+    "stock": 109,
+    "rating": 4.1
+  },
+  {
+    "id": "p-0448",
+    "name": "Granite Planter Air",
+    "category": "garden",
+    "description": "A balcony, durable planter made of recycled plastic, designed for quiet evenings.",
+    "tags": [
+      "balcony",
+      "durable"
+    ],
+    "price_cents": 75690,
+    "currency": "BRL",
+    "stock": 169,
+    "rating": 3.6
+  },
+  {
+    "id": "p-0449",
+    "name": "Ember Hose Mini",
+    "category": "garden",
+    "description": "A balcony, drought-tolerant hose made of oak, designed for long trips.",
+    "tags": [
+      "balcony",
+      "drought-tolerant",
+      "durable",
+      "irrigation"
+    ],
+    "price_cents": 88990,
+    "currency": "BRL",
+    "stock": 189,
+    "rating": 2.6
+  },
+  {
+    "id": "p-0450",
+    "name": "Umber Hose S2",
+    "category": "garden",
+    "description": "A balcony, drought-tolerant hose made of bamboo, designed for small apartments.",
+    "tags": [
+      "balcony",
+      "drought-tolerant"
+    ],
+    "price_cents": 77090,
+    "currency": "BRL",
+    "stock": 211,
+    "rating": 4.8
+  },
+  {
+    "id": "p-0451",
+    "name": "Nimbus Chew Toy S2",
+    "category": "pet",
+    "description": "A dog, travel chew toy made of steel, designed for beginners.",
+    "tags": [
+      "dog",
+      "travel"
+    ],
+    "price_cents": 52890,
+    "currency": "BRL",
+    "stock": 12,
+    "rating": 4.0
+  },
+  {
+    "id": "p-0452",
+    "name": "Tidal Cat Tree S2",
+    "category": "pet",
+    "description": "A chew-proof, washable cat tree made of cotton, designed for quiet evenings.",
+    "tags": [
+      "chew-proof",
+      "washable"
+    ],
+    "price_cents": 59690,
+    "currency": "BRL",
+    "stock": 149,
+    "rating": 2.9
+  },
+  {
+    "id": "p-0453",
+    "name": "Cedar Leash X",
+    "category": "pet",
+    "description": "A automatic, chew-proof leash made of recycled plastic, designed for busy mornings.",
+    "tags": [
+      "automatic",
+      "chew-proof",
+      "dog",
+      "travel"
+    ],
+    "price_cents": 57190,
+    "currency": "BRL",
+    "stock": 249,
+    "rating": 3.2
+  },
+  {
+    "id": "p-0454",
+    "name": "Ridge Leash Lite",
+    "category": "pet",
+    "description": "A automatic, cat leash made of nylon, designed for professionals.",
+    "tags": [
+      "automatic",
+      "cat",
+      "dog"
+    ],
+    "price_cents": 66090,
+    "currency": "BRL",
+    "stock": 10,
+    "rating": 3.9
+  },
+  {
+    "id": "p-0455",
+    "name": "Basalt Cat Tree Pro",
+    "category": "pet",
+    "description": "A automatic, cat cat tree made of bamboo, designed for quiet evenings.",
+    "tags": [
+      "automatic",
+      "cat",
+      "travel"
+    ],
+    "price_cents": 20290,
+    "currency": "BRL",
+    "stock": 240,
+    "rating": 4.8
+  },
+  {
+    "id": "p-0456",
+    "name": "Nimbus Cat Tree Lite",
+    "category": "pet",
+    "description": "A automatic, chew-proof cat tree made of recycled plastic, designed for beginners.",
+    "tags": [
+      "automatic",
+      "chew-proof",
+      "dog"
+    ],
+    "price_cents": 52690,
+    "currency": "BRL",
+    "stock": 132,
+    "rating": 4.4
+  },
+  {
+    "id": "p-0457",
+    "name": "Pioneer Chew Toy Classic",
+    "category": "pet",
+    "description": "A automatic, cat chew toy made of nylon, designed for everyday use.",
+    "tags": [
+      "automatic",
+      "cat",
+      "washable"
+    ],
+    "price_cents": 42490,
+    "currency": "BRL",
+    "stock": 0,
+    "rating": 3.4
+  },
+  {
+    "id": "p-0458",
+    "name": "Willow Dog Bed Lite",
+    "category": "pet",
+    "description": "A cat, chew-proof dog bed made of steel, designed for professionals.",
+    "tags": [
+      "cat",
+      "chew-proof",
+      "dog"
+    ],
+    "price_cents": 55390,
+    "currency": "BRL",
+    "stock": 209,
+    "rating": 4.5
+  },
+  {
+    "id": "p-0459",
+    "name": "Kestrel Chew Toy Max",
+    "category": "pet",
+    "description": "A automatic, cat chew toy made of bamboo, designed for beginners.",
+    "tags": [
+      "automatic",
+      "cat",
+      "dog"
+    ],
+    "price_cents": 27490,
+    "currency": "BRL",
+    "stock": 181,
+    "rating": 4.5
+  },
+  {
+    "id": "p-0460",
+    "name": "Granite Leash Lite",
+    "category": "pet",
+    "description": "A automatic, cat leash made of aluminum, designed for families.",
+    "tags": [
+      "automatic",
+      "cat",
+      "dog",
+      "travel"
+    ],
+    "price_cents": 69490,
+    "currency": "BRL",
+    "stock": 93,
+    "rating": 4.0
+  },
+  {
+    "id": "p-0461",
+    "name": "Umber Feeder Lite",
+    "category": "pet",
+    "description": "A chew-proof, dog feeder made of bamboo, designed for busy mornings.",
+    "tags": [
+      "chew-proof",
+      "dog"
+    ],
+    "price_cents": 24790,
+    "currency": "BRL",
+    "stock": 113,
+    "rating": 3.5
+  },
+  {
+    "id": "p-0462",
+    "name": "Ridge Feeder S2",
+    "category": "pet",
+    "description": "A cat, chew-proof feeder made of aluminum, designed for families.",
+    "tags": [
+      "cat",
+      "chew-proof",
+      "dog",
+      "washable"
+    ],
+    "price_cents": 4190,
+    "currency": "BRL",
+    "stock": 182,
+    "rating": 4.1
+  },
+  {
+    "id": "p-0463",
+    "name": "Umber Chew Toy X",
+    "category": "pet",
+    "description": "A automatic, cat chew toy made of bamboo, designed for rainy days.",
+    "tags": [
+      "automatic",
+      "cat",
+      "chew-proof",
+      "washable"
+    ],
+    "price_cents": 61690,
+    "currency": "BRL",
+    "stock": 120,
+    "rating": 3.8
+  },
+  {
+    "id": "p-0464",
+    "name": "Tidal Chew Toy X",
+    "category": "pet",
+    "description": "A automatic, chew-proof chew toy made of aluminum, designed for rainy days.",
+    "tags": [
+      "automatic",
+      "chew-proof"
+    ],
+    "price_cents": 6890,
+    "currency": "BRL",
+    "stock": 167,
+    "rating": 4.1
+  },
+  {
+    "id": "p-0465",
+    "name": "Granite Feeder Mini",
+    "category": "pet",
+    "description": "A automatic, cat feeder made of steel, designed for rainy days.",
+    "tags": [
+      "automatic",
+      "cat",
+      "chew-proof",
+      "dog"
+    ],
+    "price_cents": 67290,
+    "currency": "BRL",
+    "stock": 131,
+    "rating": 3.9
+  },
+  {
+    "id": "p-0466",
+    "name": "Lumen Chew Toy Pro",
+    "category": "pet",
+    "description": "A automatic, chew-proof chew toy made of cotton, designed for weekend projects.",
+    "tags": [
+      "automatic",
+      "chew-proof",
+      "travel",
+      "washable"
+    ],
+    "price_cents": 22390,
+    "currency": "BRL",
+    "stock": 244,
+    "rating": 2.7
+  },
+  {
+    "id": "p-0467",
+    "name": "Orion Chew Toy One",
+    "category": "pet",
+    "description": "A automatic, dog chew toy made of aluminum, designed for everyday use.",
+    "tags": [
+      "automatic",
+      "dog",
+      "travel"
+    ],
+    "price_cents": 49790,
+    "currency": "BRL",
+    "stock": 58,
+    "rating": 4.7
+  },
+  {
+    "id": "p-0468",
+    "name": "Ridge Feeder Lite",
+    "category": "pet",
+    "description": "A automatic, cat feeder made of oak, designed for beginners.",
+    "tags": [
+      "automatic",
+      "cat",
+      "chew-proof",
+      "dog"
+    ],
+    "price_cents": 30690,
+    "currency": "BRL",
+    "stock": 48,
+    "rating": 4.4
+  },
+  {
+    "id": "p-0469",
+    "name": "Umber Leash Classic",
+    "category": "pet",
+    "description": "A automatic, dog leash made of nylon, designed for small apartments.",
+    "tags": [
+      "automatic",
+      "dog",
+      "washable"
+    ],
+    "price_cents": 25090,
+    "currency": "BRL",
+    "stock": 0,
+    "rating": 3.3
+  },
+  {
+    "id": "p-0470",
+    "name": "Basalt Feeder One",
+    "category": "pet",
+    "description": "A dog, washable feeder made of aluminum, designed for beginners.",
+    "tags": [
+      "dog",
+      "washable"
+    ],
+    "price_cents": 12690,
+    "currency": "BRL",
+    "stock": 93,
+    "rating": 3.2
+  },
+  {
+    "id": "p-0471",
+    "name": "Vertex Leash Max",
+    "category": "pet",
+    "description": "A chew-proof, travel leash made of silicone, designed for busy mornings.",
+    "tags": [
+      "chew-proof",
+      "travel"
+    ],
+    "price_cents": 67090,
+    "currency": "BRL",
+    "stock": 193,
+    "rating": 3.8
+  },
+  {
+    "id": "p-0472",
+    "name": "Harbor Leash One",
+    "category": "pet",
+    "description": "A cat, dog leash made of aluminum, designed for families.",
+    "tags": [
+      "cat",
+      "dog",
+      "washable"
+    ],
+    "price_cents": 66790,
+    "currency": "BRL",
+    "stock": 136,
+    "rating": 3.3
+  },
+  {
+    "id": "p-0473",
+    "name": "Fjord Dog Bed Mini",
+    "category": "pet",
+    "description": "A cat, chew-proof dog bed made of aluminum, designed for weekend projects.",
+    "tags": [
+      "cat",
+      "chew-proof",
+      "travel",
+      "washable"
+    ],
+    "price_cents": 2090,
+    "currency": "BRL",
+    "stock": 45,
+    "rating": 4.8
+  },
+  {
+    "id": "p-0474",
+    "name": "Orion Cat Tree Classic",
+    "category": "pet",
+    "description": "A automatic, dog cat tree made of aluminum, designed for weekend projects.",
+    "tags": [
+      "automatic",
+      "dog",
+      "travel"
+    ],
+    "price_cents": 18290,
+    "currency": "BRL",
+    "stock": 244,
+    "rating": 3.0
+  },
+  {
+    "id": "p-0475",
+    "name": "Nimbus Leash Pro",
+    "category": "pet",
+    "description": "A automatic, chew-proof leash made of bamboo, designed for professionals.",
+    "tags": [
+      "automatic",
+      "chew-proof"
+    ],
+    "price_cents": 35490,
+    "currency": "BRL",
+    "stock": 175,
+    "rating": 3.2
+  },
+  {
+    "id": "p-0476",
+    "name": "Tidal Cat Tree Mini",
+    "category": "pet",
+    "description": "A chew-proof, dog cat tree made of cotton, designed for small apartments.",
+    "tags": [
+      "chew-proof",
+      "dog",
+      "travel",
+      "washable"
+    ],
+    "price_cents": 33590,
+    "currency": "BRL",
+    "stock": 158,
+    "rating": 5.0
+  },
+  {
+    "id": "p-0477",
+    "name": "Umber Dog Bed Plus",
+    "category": "pet",
+    "description": "A dog, washable dog bed made of recycled plastic, designed for rainy days.",
+    "tags": [
+      "dog",
+      "washable"
+    ],
+    "price_cents": 31290,
+    "currency": "BRL",
+    "stock": 7,
+    "rating": 3.0
+  },
+  {
+    "id": "p-0478",
+    "name": "Harbor Leash X",
+    "category": "pet",
+    "description": "A chew-proof, dog leash made of silicone, designed for busy mornings.",
+    "tags": [
+      "chew-proof",
+      "dog",
+      "travel",
+      "washable"
+    ],
+    "price_cents": 5790,
+    "currency": "BRL",
+    "stock": 198,
+    "rating": 3.2
+  },
+  {
+    "id": "p-0479",
+    "name": "Quartz Cat Tree X",
+    "category": "pet",
+    "description": "A chew-proof, dog cat tree made of bamboo, designed for busy mornings.",
+    "tags": [
+      "chew-proof",
+      "dog"
+    ],
+    "price_cents": 68390,
+    "currency": "BRL",
+    "stock": 215,
+    "rating": 4.5
+  },
+  {
+    "id": "p-0480",
+    "name": "Granite Feeder S2",
+    "category": "pet",
+    "description": "A cat, travel feeder made of silicone, designed for beginners.",
+    "tags": [
+      "cat",
+      "travel",
+      "washable"
+    ],
+    "price_cents": 5990,
+    "currency": "BRL",
+    "stock": 63,
+    "rating": 3.2
+  },
+  {
+    "id": "p-0481",
+    "name": "Indigo Chew Toy Max",
+    "category": "pet",
+    "description": "A automatic, travel chew toy made of steel, designed for beginners.",
+    "tags": [
+      "automatic",
+      "travel"
+    ],
+    "price_cents": 18190,
+    "currency": "BRL",
+    "stock": 87,
+    "rating": 3.4
+  },
+  {
+    "id": "p-0482",
+    "name": "Umber Chew Toy S2",
+    "category": "pet",
+    "description": "A cat, chew-proof chew toy made of bamboo, designed for weekend projects.",
+    "tags": [
+      "cat",
+      "chew-proof",
+      "travel"
+    ],
+    "price_cents": 52190,
+    "currency": "BRL",
+    "stock": 200,
+    "rating": 3.9
+  },
+  {
+    "id": "p-0483",
+    "name": "Basalt Leash Plus",
+    "category": "pet",
+    "description": "A chew-proof, dog leash made of oak, designed for long trips.",
+    "tags": [
+      "chew-proof",
+      "dog",
+      "travel",
+      "washable"
+    ],
+    "price_cents": 16390,
+    "currency": "BRL",
+    "stock": 148,
+    "rating": 3.7
+  },
+  {
+    "id": "p-0484",
+    "name": "Ridge Cat Tree Classic",
+    "category": "pet",
+    "description": "A automatic, cat cat tree made of oak, designed for weekend projects.",
+    "tags": [
+      "automatic",
+      "cat",
+      "dog"
+    ],
+    "price_cents": 27190,
+    "currency": "BRL",
+    "stock": 168,
+    "rating": 3.3
+  },
+  {
+    "id": "p-0485",
+    "name": "Basalt Cat Tree Max",
+    "category": "pet",
+    "description": "A automatic, cat cat tree made of nylon, designed for rainy days.",
+    "tags": [
+      "automatic",
+      "cat",
+      "dog"
+    ],
+    "price_cents": 56990,
+    "currency": "BRL",
+    "stock": 230,
+    "rating": 4.7
+  },
+  {
+    "id": "p-0486",
+    "name": "Ridge Cat Tree Max",
+    "category": "pet",
+    "description": "A automatic, cat cat tree made of nylon, designed for quiet evenings.",
+    "tags": [
+      "automatic",
+      "cat",
+      "chew-proof"
+    ],
+    "price_cents": 50690,
+    "currency": "BRL",
+    "stock": 228,
+    "rating": 2.6
+  },
+  {
+    "id": "p-0487",
+    "name": "Granite Dog Bed Max",
+    "category": "pet",
+    "description": "A cat, chew-proof dog bed made of aluminum, designed for families.",
+    "tags": [
+      "cat",
+      "chew-proof",
+      "dog",
+      "travel"
+    ],
+    "price_cents": 41090,
+    "currency": "BRL",
+    "stock": 71,
+    "rating": 4.6
+  },
+  {
+    "id": "p-0488",
+    "name": "Harbor Leash Pro",
+    "category": "pet",
+    "description": "A automatic, chew-proof leash made of bamboo, designed for professionals.",
+    "tags": [
+      "automatic",
+      "chew-proof",
+      "dog",
+      "washable"
+    ],
+    "price_cents": 48490,
+    "currency": "BRL",
+    "stock": 121,
+    "rating": 4.0
+  },
+  {
+    "id": "p-0489",
+    "name": "Meridian Feeder Lite",
+    "category": "pet",
+    "description": "A cat, chew-proof feeder made of aluminum, designed for quiet evenings.",
+    "tags": [
+      "cat",
+      "chew-proof",
+      "dog",
+      "travel"
+    ],
+    "price_cents": 19090,
+    "currency": "BRL",
+    "stock": 0,
+    "rating": 3.7
+  },
+  {
+    "id": "p-0490",
+    "name": "Umber Cat Tree Max",
+    "category": "pet",
+    "description": "A chew-proof, dog cat tree made of oak, designed for quiet evenings.",
+    "tags": [
+      "chew-proof",
+      "dog",
+      "travel",
+      "washable"
+    ],
+    "price_cents": 31690,
+    "currency": "BRL",
+    "stock": 183,
+    "rating": 3.7
+  },
+  {
+    "id": "p-0491",
+    "name": "Ridge Chew Toy Plus",
+    "category": "pet",
+    "description": "A chew-proof, travel chew toy made of oak, designed for long trips.",
+    "tags": [
+      "chew-proof",
+      "travel",
+      "washable"
+    ],
+    "price_cents": 20090,
+    "currency": "BRL",
+    "stock": 187,
+    "rating": 2.5
+  },
+  {
+    "id": "p-0492",
+    "name": "Cedar Leash Max",
+    "category": "pet",
+    "description": "A chew-proof, travel leash made of nylon, designed for professionals.",
+    "tags": [
+      "chew-proof",
+      "travel",
+      "washable"
+    ],
+    "price_cents": 22290,
+    "currency": "BRL",
+    "stock": 170,
+    "rating": 3.9
+  },
+  {
+    "id": "p-0493",
+    "name": "Lumen Cat Tree X",
+    "category": "pet",
+    "description": "A automatic, cat cat tree made of steel, designed for weekend projects.",
+    "tags": [
+      "automatic",
+      "cat"
+    ],
+    "price_cents": 66290,
+    "currency": "BRL",
+    "stock": 187,
+    "rating": 3.1
+  },
+  {
+    "id": "p-0494",
+    "name": "Fjord Leash X",
+    "category": "pet",
+    "description": "A chew-proof, dog leash made of silicone, designed for rainy days.",
+    "tags": [
+      "chew-proof",
+      "dog",
+      "travel",
+      "washable"
+    ],
+    "price_cents": 56690,
+    "currency": "BRL",
+    "stock": 183,
+    "rating": 2.8
+  },
+  {
+    "id": "p-0495",
+    "name": "Pioneer Chew Toy X",
+    "category": "pet",
+    "description": "A cat, chew-proof chew toy made of oak, designed for everyday use.",
+    "tags": [
+      "cat",
+      "chew-proof",
+      "travel",
+      "washable"
+    ],
+    "price_cents": 33090,
+    "currency": "BRL",
+    "stock": 202,
+    "rating": 3.9
+  },
+  {
+    "id": "p-0496",
+    "name": "Summit Dog Bed X",
+    "category": "pet",
+    "description": "A automatic, cat dog bed made of silicone, designed for families.",
+    "tags": [
+      "automatic",
+      "cat",
+      "dog",
+      "travel"
+    ],
+    "price_cents": 3690,
+    "currency": "BRL",
+    "stock": 118,
+    "rating": 4.5
+  },
+  {
+    "id": "p-0497",
+    "name": "Tidal Chew Toy One",
+    "category": "pet",
+    "description": "A dog, travel chew toy made of steel, designed for beginners.",
+    "tags": [
+      "dog",
+      "travel"
+    ],
+    "price_cents": 15190,
+    "currency": "BRL",
+    "stock": 217,
+    "rating": 3.6
+  },
+  {
+    "id": "p-0498",
+    "name": "Granite Chew Toy Pro",
+    "category": "pet",
+    "description": "A cat, travel chew toy made of cotton, designed for weekend projects.",
+    "tags": [
+      "cat",
+      "travel",
+      "washable"
+    ],
+    "price_cents": 4390,
+    "currency": "BRL",
+    "stock": 238,
+    "rating": 3.7
+  },
+  {
+    "id": "p-0499",
+    "name": "Pioneer Leash Mini",
+    "category": "pet",
+    "description": "A automatic, cat leash made of oak, designed for quiet evenings.",
+    "tags": [
+      "automatic",
+      "cat",
+      "travel"
+    ],
+    "price_cents": 21890,
+    "currency": "BRL",
+    "stock": 2,
+    "rating": 3.9
+  },
+  {
+    "id": "p-0500",
+    "name": "Meridian Dog Bed Plus",
+    "category": "pet",
+    "description": "A chew-proof, travel dog bed made of silicone, designed for quiet evenings.",
+    "tags": [
+      "chew-proof",
+      "travel"
+    ],
+    "price_cents": 50190,
+    "currency": "BRL",
+    "stock": 199,
+    "rating": 3.7
+  }
+]

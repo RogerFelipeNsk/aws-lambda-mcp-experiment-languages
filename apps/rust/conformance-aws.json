@@ -1,0 +1,156 @@
+{
+  "app": "rust",
+  "mode": "aws",
+  "base_url": "(aws endpoint)",
+  "started_at": "2026-12-16T05:55:38.749Z",
+  "finished_at": "2026-12-16T05:55:50.525Z",
+  "passed": 21,
+  "failed": 0,
+  "total": 21,
+  "server": {
+    "lang": "rust",
+    "lang_version": "rustc1.100.1",
+    "mcp_sdk": "rmcp 3.15.0",
+    "boot_id": "8e4ef6b439afd370709cd0daa271168e",
+    "pid": 13,
+    "uptime_ms": 15384,
+    "init_ms": 24.709,
+    "in_flight": 1,
+    "peak_in_flight": 2,
+    "rss_bytes": 29888512,
+    "app_mode": "aws",
+    "adapters": {
+      "products": "dynamodb",
+      "vectors": "s3vectors",
+      "embedder": "bedrock"
+    }
+  },
+  "results": [
+    {
+      "id": "C01",
+      "name": "GET /healthz + headers de instrumentacao",
+      "pass": true,
+      "ms": 556.7
+    },
+    {
+      "id": "C02",
+      "name": "GET /meta",
+      "pass": true,
+      "ms": 502.4
+    },
+    {
+      "id": "C03",
+      "name": "POST /mcp sem token -> 401",
+      "pass": true,
+      "ms": 156.7
+    },
+    {
+      "id": "C04",
+      "name": "token errado -> 401",
+      "pass": true,
+      "ms": 153.2
+    },
+    {
+      "id": "C05",
+      "name": "initialize stateless",
+      "pass": true,
+      "ms": 146.7
+    },
+    {
+      "id": "C06",
+      "name": "notifications/initialized -> 202",
+      "pass": true,
+      "ms": 150.1
+    },
+    {
+      "id": "C07",
+      "name": "tools/list sem initialize",
+      "pass": true,
+      "ms": 152.1
+    },
+    {
+      "id": "C08",
+      "name": "search_products x12 == referencia",
+      "pass": true,
+      "ms": 1979
+    },
+    {
+      "id": "C09",
+      "name": "search_products argumentos invalidos",
+      "pass": true,
+      "ms": 748.9
+    },
+    {
+      "id": "C10",
+      "name": "get_product existente",
+      "pass": true,
+      "ms": 479.1
+    },
+    {
+      "id": "C11",
+      "name": "get_product inexistente -> not found",
+      "pass": true,
+      "ms": 149.4
+    },
+    {
+      "id": "C12a",
+      "name": "search_knowledge bedrock x6 (top-3)",
+      "pass": true,
+      "ms": 2071
+    },
+    {
+      "id": "C13",
+      "name": "search_knowledge argumentos invalidos",
+      "pass": true,
+      "ms": 617.3
+    },
+    {
+      "id": "C14",
+      "name": "price_simulation golden + aleatorias",
+      "pass": true,
+      "ms": 682.3
+    },
+    {
+      "id": "C15",
+      "name": "price_simulation iterations fora da faixa",
+      "pass": true,
+      "ms": 459.8
+    },
+    {
+      "id": "C16",
+      "name": "runtime_info",
+      "pass": true,
+      "ms": 150.3
+    },
+    {
+      "id": "C17",
+      "name": "tool inexistente",
+      "pass": true,
+      "ms": 301.8
+    },
+    {
+      "id": "C18",
+      "name": "JSON invalido",
+      "pass": true,
+      "ms": 298.3
+    },
+    {
+      "id": "C19",
+      "name": "32 tools/call concorrentes corretas",
+      "pass": true,
+      "ms": 649.7
+    },
+    {
+      "id": "C20",
+      "name": "/busy?ms=300 x20 empilham + x-in-flight/x-peak",
+      "pass": true,
+      "ms": 910.5
+    },
+    {
+      "id": "C21",
+      "name": "/fail?mode=http500 nao derruba",
+      "pass": true,
+      "ms": 296.4
+    }
+  ]
+}

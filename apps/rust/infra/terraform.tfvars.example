@@ -1,0 +1,6 @@
+aws_profile                     = "roger-labs"
+aws_region                      = "us-east-1"
+max_environments                = 2
+max_concurrency_per_environment = 128
+timeout_seconds                 = 30
+allow_fault_injection           = false

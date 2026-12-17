@@ -1,0 +1,41 @@
+# segredos e env local: nunca no Git
+.env
+.env.*
+!.env.example
+*.pem
+credentials
+credentials.json
+
+# OpenTofu
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+**/tfplan
+crash.log
+override.tf
+*_override.tf
+
+# build / pacote
+dist/
+**/target/
+apps/go/bin/
+*.zip
+
+# Node / Python
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+
+# resultados com URL viva / tokens
+results/*.json
+results/*.jsonl
+!results/.gitkeep
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp

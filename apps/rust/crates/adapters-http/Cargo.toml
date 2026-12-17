@@ -1,0 +1,26 @@
+[package]
+name = "adapters-http"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+domain.workspace = true
+application.workspace = true
+axum = { version = "0.8", default-features = false, features = ["http1", "json", "query", "tokio"] }
+tokio = { version = "1", features = ["rt", "time", "sync"] }
+tower-http = { version = "0.7", features = ["catch-panic"] }
+rmcp = { version = "3.15", default-features = false, features = ["server", "macros", "schemars", "transport-streamable-http-server"] }
+schemars = "1"
+serde = { version = "1", features = ["derive"] }
+# preserve_order: o harness compara JSON.stringify, então a ordem das chaves do
+# structuredContent precisa seguir a ordem dos campos (igual ao seed/referência).
+serde_json = { version = "1", features = ["preserve_order"] }
+futures = { version = "0.3", default-features = false, features = ["std"] }
+tokio-util = { version = "0.7", default-features = false }
+
+[dev-dependencies]
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "net", "time"] }
+tower = { version = "0.5", features = ["util"] }
+http-body-util = "0.1"
